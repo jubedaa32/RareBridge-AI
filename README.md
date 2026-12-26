@@ -38,19 +38,36 @@ js/services/      Databases, Wikipedia, translation, speech
 js/model/         Turns database records into a page model
 js/data/          Fabry example page, list of often searched conditions
 js/views/         Builds what is on screen
-tests/            Unit tests
+data/i18n/        Translations of every condition, made by tools/build-library
+tools/            Rebuilds data/i18n (not needed to run the site)
+tests/            Unit tests, including one that fails when a condition lacks a translation
 ```
 
 ## Languages
 
 English, Spanish, Simplified Chinese, Hindi, Arabic (right to left) and Bengali.
 
-- **Interface, safety advice, doctor phrases and the Alzheimer's guide** are stored in `js/i18n/`.
-  They were drafted with AI and **still need review by fluent speakers**, ideally medical translators.
-- **Introductions** come from Wikipedia in the reader's language.
-- **Everything else** exists only in English in the databases. It is translated by the browser when
-  a model is already on the device, or else by [MyMemory](https://mymemory.translated.net/). MyMemory's
-  free service has a small daily limit. Past it, text stays in English and the page says so.
+Every condition page works in all six. Where each part comes from:
+
+- **Interface, sentences around the data, safety advice, doctor phrases and the Alzheimer's guide:**
+  `js/i18n/`. Drafted with AI and **still need review by fluent speakers**, ideally medical translators.
+- **Condition names, descriptions, symptoms and areas of medicine:** `data/i18n/`, stored with the site,
+  so they need no online translator. Translations by people are used first: Orphanet (Spanish), the
+  official Human Phenotype Ontology translations (Spanish, Chinese, Arabic) and Wikidata. The rest is
+  machine translated, and the page says so. Descriptions are shortened to their first sentences.
+- **Introductions for patients:** Wikipedia in the reader's language when it has an article.
+- **Study and paper titles** change daily, so they are translated when they scroll into view, by the
+  browser or by [MyMemory](https://mymemory.translated.net/), which has a small free daily limit. Past
+  it they stay in English and the page says so.
+- **Left as scientists write them:** gene symbols, protein names, medicine names and authors.
+
+### Rebuilding data/i18n
+
+`fetch.py`, `plan.py`, `translate.py` and `pack.py` in `tools/build-library/` run in that order; each
+explains itself at the top. `glossary.tsv` lists critical medical words with their accepted
+translations. A machine translation is thrown away if one is missing or wrong, if a number or a "not"
+is lost, or if it is half in English. These checks do not replace a fluent medical reader.
+**To correct a name**, add it to `corrections.tsv`, which overrides everything else, and run `pack.py`.
 
 To add a language, copy `js/i18n/en.js`, translate it, and add it to both lists in `js/i18n/index.js`.
 The tests fail if a string is missing.
@@ -63,5 +80,8 @@ The tests fail if a string is missing.
 ## Data sources
 
 Open Targets, Human Phenotype Ontology, Europe PMC, ClinicalTrials.gov, Wikipedia and Wikidata.
+Spanish rare disease names and definitions: Orphadata, © Orphanet (INSERM), CC BY 4.0, shortened.
+Machine translation: Helsinki-NLP OPUS-MT (CC BY 4.0, Apache 2.0), Tencent Hy-MT3 (Apache 2.0) and, for
+some Hindi and Bengali names, Meta NLLB-200, whose licence does not allow commercial use.
 
 RareBridge AI is for education only. It is not medical advice, and its text has not been clinically reviewed.

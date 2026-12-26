@@ -41,10 +41,22 @@ export default {
     steps: ['See a doctor for a memory check. Some causes of memory loss can be treated, such as low vitamin B12, thyroid problems or the effects of a medicine.', 'Tell someone you trust what matters to you, and choose who can help with health and money decisions.', 'Keep a simple routine. A calendar, labels and a pill box can help.', 'Ask the doctor whether it is still safe to drive, cook or live alone.'],
     caring: ['Speak calmly in short sentences and ask one question at a time.', 'Do not argue about a mistaken memory. Comfort the person and gently change the subject.', 'Make the home safer: good light, no loose rugs, and medicines locked away.', 'Have the person carry a name and phone number in case they get lost.']
   },
+  story: {
+    area: 'Area of medicine', genes: 'Linked genes', id: 'Database ID',
+    geneIs: 'A gene is a set of instructions in your cells.',
+    noDefinition: 'The database has no description of this condition yet.',
+    inherited: { dominant: 'One changed copy of the gene is enough to cause the condition.', recessive: 'A person usually needs a changed copy of the gene from each parent.', xRecessive: 'The gene is on the X chromosome, and the condition is seen more often in males.', x: 'The gene is on the X chromosome.', mitochondrial: 'The gene is in the mitochondria, which are passed down from mothers.' },
+    symptomsIntro: 'These signs are recorded for this condition. The label shows how often each one occurs, when that is known.',
+    counts: 'The database lists {a} medicines or candidates. {b} are approved.',
+    types: 'Types of medicine', type: { 'small molecule': 'Small-molecule drug', protein: 'Protein', antibody: 'Antibody', enzyme: 'Enzyme', oligonucleotide: 'Oligonucleotide (short genetic material)', gene: 'Gene therapy', cell: 'Cell therapy', oligosaccharide: 'Sugar-based drug', vaccine: 'Vaccine', other: 'Other or not recorded' },
+    targets: 'What the medicines act on',
+    action: { inhibits: 'Slows or stops', blocks: 'Blocks', activates: 'Activates', opens: 'Opens', adjusts: 'Adjusts', binds: 'Binds to', stabilizes: 'Stabilizes', releases: 'Causes the release of', breaks: 'Breaks down', removes: 'Removes', replaces: 'Supplies', trains: 'Trains the immune system against', acts: 'Acts on' },
+    published: 'Published in {journal}, {year}.', cited: 'Cited by {n} papers.', earliest: 'This is the earliest match in this search.'
+  },
   treatmentsPlain: 'The database links these approved medicines to this condition. Some may be older or used only in special cases. A doctor can tell you whether one is right for you.',
   approved: 'Approved medicines', investigational: 'Still being tested', investigationalText: 'These are in development or in trials. They are not standard care, and many are never approved.',
   medicine: 'Medicine', howItWorks: 'How it works', status: 'Status', statusApproved: 'Approved', mechMissing: 'Not listed',
-  pipeline: 'Medicines by stage of testing', stage: { phase: 'Phase {n}', early: 'Early phase 1', preclinical: 'Before human testing', unknown: 'Stage not listed' },
+  pipeline: 'Medicines by stage of testing', stage: { phase: 'Phase {n}', early: 'Early phase 1', preclinical: 'Before human testing', unknown: 'Stage not listed', ind: 'Preparing for human testing' },
   genesIntro: 'Genes with the strongest evidence of a link in Open Targets. A link does not prove that the gene causes the condition.',
   gene: 'Gene', score: 'Strength of the link (0 to 1)', inheritance: 'How it is inherited', penetrance: 'Penetrance', variants: 'Variant types', clinvar: 'Variants in ClinVar', evidence: 'Evidence',
   evidenceTypes: { 'Genetic evidence': 'Genetic evidence', 'Other evidence': 'Other evidence', established: 'Established', supported: 'Supported', emerging: 'Emerging' },

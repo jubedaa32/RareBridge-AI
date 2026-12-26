@@ -41,10 +41,22 @@ export default {
     steps: ['Vaya al médico para una revisión de la memoria. Algunas causas de la pérdida de memoria se pueden tratar, como la falta de vitamina B12, los problemas de tiroides o los efectos de un medicamento.', 'Cuente a alguien de confianza lo que es importante para usted y elija quién puede ayudarle con las decisiones de salud y dinero.', 'Siga una rutina sencilla. Un calendario, etiquetas y un pastillero pueden ayudar.', 'Pregunte al médico si todavía es seguro conducir, cocinar o vivir sin compañía.'],
     caring: ['Hable con calma, con frases cortas, y haga una pregunta a la vez.', 'No discuta por un recuerdo equivocado. Consuele a la persona y cambie de tema con suavidad.', 'Haga la casa más segura: buena luz, sin alfombras sueltas y con los medicamentos bajo llave.', 'Haga que la persona lleve un nombre y un teléfono por si se pierde.']
   },
+  story: {
+    area: 'Área médica', genes: 'Genes relacionados', id: 'Código en la base de datos',
+    geneIs: 'Un gen es un conjunto de instrucciones dentro de las células.',
+    noDefinition: 'La base de datos aún no tiene una descripción de esta enfermedad.',
+    inherited: { dominant: 'Basta una copia alterada del gen para causar la enfermedad.', recessive: 'Por lo general, la persona necesita una copia alterada del gen de cada progenitor.', xRecessive: 'El gen está en el cromosoma X y la enfermedad es más frecuente en los varones.', x: 'El gen está en el cromosoma X.', mitochondrial: 'El gen está en las mitocondrias, que se heredan de la madre.' },
+    symptomsIntro: 'Estos signos están registrados para esta enfermedad. La etiqueta indica con qué frecuencia aparece cada uno, cuando se sabe.',
+    counts: 'La base de datos incluye {a} medicamentos o candidatos. Aprobados: {b}.',
+    types: 'Tipos de medicamento', type: { 'small molecule': 'Molécula pequeña', protein: 'Proteína', antibody: 'Anticuerpo', enzyme: 'Enzima', oligonucleotide: 'Oligonucleótido (material genético corto)', gene: 'Terapia génica', cell: 'Terapia celular', oligosaccharide: 'Medicamento a base de azúcares', vaccine: 'Vacuna', other: 'Otro o no registrado' },
+    targets: 'Sobre qué actúan los medicamentos',
+    action: { inhibits: 'Frena o detiene', blocks: 'Bloquea', activates: 'Activa', opens: 'Abre', adjusts: 'Regula', binds: 'Se une a', stabilizes: 'Estabiliza', releases: 'Provoca la liberación de', breaks: 'Descompone', removes: 'Elimina', replaces: 'Aporta', trains: 'Prepara al sistema inmunitario contra', acts: 'Actúa sobre' },
+    published: 'Publicado en {journal}, {year}.', cited: 'Artículos que lo citan: {n}.', earliest: 'Es el resultado más antiguo de esta búsqueda.'
+  },
   treatmentsPlain: 'La base de datos relaciona estos medicamentos aprobados con esta enfermedad. Algunos pueden ser antiguos o usarse solo en casos especiales. Un médico puede decirle si alguno es adecuado para usted.',
   approved: 'Medicamentos aprobados', investigational: 'Todavía en estudio', investigationalText: 'Están en desarrollo o en ensayos. No son tratamiento habitual y muchos nunca se aprueban.',
   medicine: 'Medicamento', howItWorks: 'Cómo funciona', status: 'Estado', statusApproved: 'Aprobado', mechMissing: 'No indicado',
-  pipeline: 'Medicamentos por etapa de estudio', stage: { phase: 'Fase {n}', early: 'Fase 1 temprana', preclinical: 'Antes de probarse en personas', unknown: 'Etapa no indicada' },
+  pipeline: 'Medicamentos por etapa de estudio', stage: { phase: 'Fase {n}', early: 'Fase 1 temprana', preclinical: 'Antes de probarse en personas', unknown: 'Etapa no indicada', ind: 'En preparación para probarse en personas' },
   genesIntro: 'Genes con la evidencia más fuerte de relación en Open Targets. Una relación no prueba que el gen cause la enfermedad.',
   gene: 'Gen', score: 'Fuerza de la relación (0 a 1)', inheritance: 'Cómo se hereda', penetrance: 'Penetrancia', variants: 'Tipos de variantes', clinvar: 'Variantes en ClinVar', evidence: 'Evidencia',
   evidenceTypes: { 'Genetic evidence': 'Evidencia genética', 'Other evidence': 'Otra evidencia', established: 'Establecido', supported: 'Respaldado', emerging: 'Emergente' },

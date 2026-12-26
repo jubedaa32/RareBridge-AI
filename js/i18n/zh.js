@@ -41,10 +41,22 @@ export default {
     steps: ['请医生检查记忆力。有些记忆减退的原因可以治疗，例如缺乏维生素B12、甲状腺问题或药物影响。', '把您看重的事告诉信任的人，并选定谁可以帮您做医疗和财务决定。', '保持简单的作息。日历、标签和药盒都有帮助。', '问医生现在开车、做饭或独居是否仍然安全。'],
     caring: ['说话平和，句子简短，一次只问一个问题。', '不要为记错的事争论。安慰对方，再慢慢转换话题。', '让家里更安全：光线充足，不放容易滑动的地毯，把药锁好。', '让患者随身带着姓名和电话，以防走失。']
   },
+  story: {
+    area: '医学领域', genes: '相关基因', id: '数据库编号',
+    geneIs: '基因是细胞内的一组指令。',
+    noDefinition: '数据库中还没有这种疾病的说明。',
+    inherited: { dominant: '只要有一个基因副本发生改变，就足以引起这种疾病。', recessive: '通常需要从父母双方各遗传一个改变的基因副本才会患病。', xRecessive: '该基因位于X染色体上，这种疾病在男性中更常见。', x: '该基因位于X染色体上。', mitochondrial: '该基因位于线粒体中，由母亲遗传。' },
+    symptomsIntro: '以下是这种疾病有记录的表现。标签显示每种表现出现的频率（如已知）。',
+    counts: '数据库列出 {a} 种药物或候选药物，其中 {b} 种已获批。',
+    types: '药物类型', type: { 'small molecule': '小分子药物', protein: '蛋白质', antibody: '抗体', enzyme: '酶', oligonucleotide: '寡核苷酸（短链遗传物质）', gene: '基因治疗', cell: '细胞治疗', oligosaccharide: '糖类药物', vaccine: '疫苗', other: '其他或未记录' },
+    targets: '药物的作用对象',
+    action: { inhibits: '抑制', blocks: '阻断', activates: '激活', opens: '开放', adjusts: '调节', binds: '结合', stabilizes: '稳定', releases: '促使释放', breaks: '分解', removes: '清除', replaces: '补充', trains: '训练免疫系统识别', acts: '作用于' },
+    published: '{year}年发表于 {journal}。', cited: '被 {n} 篇论文引用。', earliest: '这是本次搜索中最早的结果。'
+  },
   treatmentsPlain: '数据库将这些已获批的药物与这种疾病相关联。其中有些可能较旧，或只用于特殊情况。医生可以告诉您是否适合您。',
   approved: '已获批的药物', investigational: '仍在试验中', investigationalText: '这些药物仍在研发或试验中，不是标准治疗，其中许多最终不会获批。',
   medicine: '药物', howItWorks: '作用方式', status: '状态', statusApproved: '已获批', mechMissing: '未列出',
-  pipeline: '各试验阶段的药物数量', stage: { phase: '{n}期', early: '早期1期', preclinical: '人体试验前', unknown: '阶段未列出' },
+  pipeline: '各试验阶段的药物数量', stage: { phase: '{n}期', early: '早期1期', preclinical: '人体试验前', unknown: '阶段未列出', ind: '准备进行人体试验' },
   genesIntro: 'Open Targets 中关联证据最强的基因。有关联并不证明该基因导致这种疾病。',
   gene: '基因', score: '关联强度（0到1）', inheritance: '遗传方式', penetrance: '外显率', variants: '变异类型', clinvar: 'ClinVar 中的变异', evidence: '证据',
   evidenceTypes: { 'Genetic evidence': '遗传学证据', 'Other evidence': '其他证据', established: '已确立', supported: '有证据支持', emerging: '新兴' },

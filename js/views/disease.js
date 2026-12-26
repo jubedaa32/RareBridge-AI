@@ -2,7 +2,7 @@ import { h, icon } from '../lib/dom.js';
 import { lang, language, t } from '../i18n/index.js';
 import { state } from '../state.js';
 import { popularFor } from '../data/popular.js';
-import { fetchIntro } from '../services/wikipedia.js';
+import { condition } from '../services/library.js';
 import { canSpeak, speak, stopSpeaking } from '../services/speech.js';
 import { audienceRow, levelRow } from './shell.js';
 import { translatedInto } from './translated.js';
@@ -27,17 +27,16 @@ function listenButton(body) {
 }
 
 /* The name of the condition in the reader's language, from the best source we have. */
-function paintName(node, d) {
+async function paintName(node, d) {
+  const english = d.title || d.name;
   const popular = popularFor(d.name);
-  const known = popular ? t(`conditions.${popular.key}`) : d.localName;
-  const set = (name) => { document.title = `${name} | RareBridge AI`; };
-  set(known || d.title || d.name);
-  if (lang() === 'en' || known) { node.textContent = known && lang() !== 'en' ? known : d.title || d.name; return; }
-  node.textContent = d.title || d.name;
-  fetchIntro(d.name, language().wiki).catch(() => null).then((intro) => {
-    if (intro?.exact) { node.textContent = intro.title; set(intro.title); }
-    else translatedInto(node, d.title || d.name);
-  });
+  const set = (name) => { node.textContent = name; document.title = `${name} | RareBridge AI`; };
+  if (lang() === 'en') { set(english); return; }
+  if (popular) { set(t(`conditions.${popular.key}`)); return; }
+  set(d.localName || english);
+  const { name } = await condition(d.id, lang());
+  if (name && !d.localName) document.title = `${name} | RareBridge AI`;
+  if (!d.localName) translatedInto(node, english, name && { known: Promise.resolve(name) });
 }
 
 async function shareLink(button) {

@@ -1,6 +1,6 @@
 /* Turns raw database records into the page model the views render. */
 import { cap, nice, norm } from '../lib/text.js';
-import { genOverview, genSymptoms, genTherapy, genTimelineEvents } from './narrative.js';
+import { paperEvents } from './papers.js';
 
 export function stageInfo(raw) {
   const s = String(raw || '').toUpperCase();
@@ -29,6 +29,24 @@ export function freqRank(l) {
   if (/very rare/.test(l)) return 2;
   return 0;
 }
+/* Mechanism rows without repeats, each with the plain kind of action it describes. */
+const ACTIONS = [
+  [/inhibit|antisense|rnai|negative|inverse/i, 'inhibits'], [/antagonist|blocker/i, 'blocks'], [/opener/i, 'opens'],
+  [/releas/i, 'releases'], [/stabili/i, 'stabilizes'], [/agonist|activator|positive|potentiator/i, 'activates'],
+  [/degrad|proteoly|hydroly|disrupt|oxidative|cross-link/i, 'breaks'], [/chelat|sequest/i, 'removes'],
+  [/exogenous/i, 'replaces'], [/vaccine/i, 'trains'], [/modulator/i, 'adjusts'], [/bind/i, 'binds']
+];
+export const actionKind = (type) => (ACTIONS.find(([pattern]) => pattern.test(type || '')) || [null, 'acts'])[1];
+export function uniqueMechanisms(rows) {
+  const seen = new Map();
+  (rows || []).forEach((m) => {
+    if (m.mechanismOfAction && !seen.has(m.mechanismOfAction)) {
+      seen.set(m.mechanismOfAction, { english: m.mechanismOfAction, kind: actionKind(m.actionType), target: m.targetName || null });
+    }
+  });
+  return [...seen.values()];
+}
+
 /* Builds a page model from the database records. Any record that failed to load
    is flagged in d.errors so the page says so instead of showing an empty section. */
 export function assemble(core, phen, genes, drugs, mech, papers) {
@@ -40,9 +58,9 @@ export function assemble(core, phen, genes, drugs, mech, papers) {
     if (/exact/i.test(s.relation || '')) (s.terms || []).forEach((t) => { if (t && norm(t) !== norm(c.name) && syn.indexOf(t) < 0) syn.push(t); });
   });
   d.aliases = syn.slice(0, 4);
-  d.areas = (c.therapeuticAreas || []).map((x) => { return x.name; }).filter(Boolean);
+  d.areas = (c.therapeuticAreas || []).filter((x) => x.name && x.name !== 'phenotype').map((x) => ({ id: x.id, name: x.name }));
 
-  d.symptoms = []; d.symptomTotal = 0; d.symptomsMore = false; d.inheritance = null;
+  d.symptoms = []; d.symptomTotal = 0; d.symptomsMore = false; d.inheritance = [];
   const rows = phen && phen.disease && phen.disease.phenotypes && phen.disease.phenotypes.rows;
   if (!rows) { d.errors.symptoms = true; } else {
     const inh = [], sx = [], seenS = {};
@@ -50,7 +68,7 @@ export function assemble(core, phen, genes, drugs, mech, papers) {
       const name = r.phenotypeHPO && r.phenotypeHPO.name;
       if (!name) return;
       const ev = r.evidence || [];
-      if (ev.some((e) => { return e.aspect === 'I'; })) { if (inh.indexOf(name) < 0) inh.push(name); return; }
+      if (ev.some((e) => { return e.aspect === 'I'; })) { if (!inh.some((x) => x.text === name)) inh.push({ id: r.phenotypeHPO.id, text: name }); return; }
       if (ev.length && ev.every((e) => { return e.qualifierNot; })) return;
       let freq = '';
       ev.forEach((e) => { if (!freq && e.frequencyHPO && e.frequencyHPO.name) freq = e.frequencyHPO.name; });
@@ -58,13 +76,13 @@ export function assemble(core, phen, genes, drugs, mech, papers) {
       if (ev.length && ev.every((e) => { return e.aspect === 'C'; })) return;
       if (seenS[name]) return;
       seenS[name] = true;
-      sx.push({ text: name, label: freq, rank: freqRank(freq), order: sx.length });
+      sx.push({ id: r.phenotypeHPO.id, text: name, label: freq, rank: freqRank(freq), order: sx.length });
     });
     sx.sort((a, b) => { return b.rank - a.rank || a.order - b.order; });
     d.symptomTotal = sx.length;
     d.symptomsMore = sx.length > 12;
     d.symptoms = sx.slice(0, 12);
-    d.inheritance = inh.length ? inh.slice(0, 2).join(' and ') : null;
+    d.inheritance = inh.slice(0, 2);
   }
 
   d.genes = [];
@@ -72,7 +90,7 @@ export function assemble(core, phen, genes, drugs, mech, papers) {
   if (!grows) { d.errors.genes = true; } else {
     d.genes = grows.map((r) => {
       const genetic = (r.datatypeScores || []).some((x) => { return x.id === 'genetic_association' && x.score > 0; });
-      return { symbol: r.target.approvedSymbol, name: r.target.approvedName, score: r.score, label: genetic ? 'Genetic evidence' : 'Other evidence', inheritance: d.inheritance, clinvar: true };
+      return { symbol: r.target.approvedSymbol, name: r.target.approvedName, score: r.score, label: genetic ? 'Genetic evidence' : 'Other evidence' };
     });
   }
 
@@ -103,12 +121,7 @@ export function assemble(core, phen, genes, drugs, mech, papers) {
       mechById[m.id] = (m.mechanismsOfAction && m.mechanismsOfAction.rows) || [];
       d.mechRows = d.mechRows.concat(mechById[m.id]);
     });
-    function how(e) {
-      const m = mechById[e.id];
-      if (!m || !m.length) return mrows ? 'Mechanism not listed' : 'Mechanism could not be loaded';
-      const uniq = []; m.forEach((x) => { if (x.mechanismOfAction && uniq.indexOf(x.mechanismOfAction) < 0) uniq.push(x.mechanismOfAction); });
-      return uniq.slice(0, 2).join('; ') || 'Mechanism not listed';
-    }
+    const how = (e) => uniqueMechanisms(mechById[e.id]).slice(0, 2);
     d.approvedNames = patientMedicines(approved.map((e) => e.name));
     d.shownIds = approved.slice(0, 12).concat(trials.slice(0, 12)).map((e) => { return e.id; });
     d.current = approved.slice(0, 12).map((e) => { return { name: e.name, how: how(e), statusText: 'Approved' }; });
@@ -116,10 +129,6 @@ export function assemble(core, phen, genes, drugs, mech, papers) {
   }
 
   d.timeline = [];
-  if (!papers) { d.errors.papers = true; } else { d.timeline = genTimelineEvents(d, papers); }
-
-  d.overview = genOverview(d);
-  d.symptomsSummary = genSymptoms(d);
-  d.engineering = genTherapy(d);
+  if (!papers) { d.errors.papers = true; } else { d.timeline = paperEvents(papers); }
   return d;
 }

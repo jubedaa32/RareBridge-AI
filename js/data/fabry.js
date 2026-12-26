@@ -2,8 +2,7 @@
 export const FABRY = {
   name: 'Fabry Disease',
   aliases: ['Anderson-Fabry disease', 'Alpha-galactosidase A deficiency'],
-  inheritance: 'X-linked',
-  lastReviewed: null,
+  inheritance: [{ text: 'X-linked' }],
   overview: {
     middle_school: 'Fabry disease is a rare condition passed down in families. The body is missing an enzyme, which is a tiny protein machine that breaks down a fatty substance. Without that enzyme, the substance piles up inside cells and slowly causes trouble.',
     high_school: 'Fabry disease is an inherited disorder caused by a shortage of the enzyme alpha-galactosidase A. Without enough of it, a fatty substance called globotriaosylceramide (Gb3) builds up inside cells, especially in blood vessels, and gradually affects several organs.',
@@ -54,29 +53,29 @@ export const FABRY = {
     }
   ],
   current: [
-    { name: 'Agalsidase beta (Fabrazyme)', how: 'Recombinant enzyme replacement therapy', year: '2003' },
-    { name: 'Migalastat (Galafold)', how: 'Pharmacological chaperone that stabilizes amenable GLA variants', year: '2018' }
+    { name: 'Agalsidase beta (Fabrazyme)', how: [{ english: 'Recombinant enzyme replacement therapy' }], year: '2003' },
+    { name: 'Migalastat (Galafold)', how: [{ english: 'Pharmacological chaperone that stabilizes amenable GLA variants' }], year: '2018' }
   ],
   emerging: [
-    { name: 'Viral-vector GLA gene therapy', how: 'Delivers a functional GLA sequence to cells using a viral vector', stage: 'Early-phase trials' }
+    { name: 'Viral-vector GLA gene therapy', describes: true, how: [{ english: 'Delivers a functional GLA sequence to cells using a viral vector' }], stage: 'Early-phase trials' }
   ],
   timeline: [
-    { year: '1898', title: 'First clinical descriptions', sig: 'foundational', summary: {
+    { year: '1898', title: 'First clinical descriptions', summary: {
       middle_school: 'Two doctors, working separately, described the skin spots and symptoms of Fabry disease.',
       high_school: 'Johannes Fabry and William Anderson independently described the disease.',
       undergraduate: 'Fabry and Anderson independently described the disease, including angiokeratoma corporis diffusum.',
       grad_med: 'Independently reported by Fabry and Anderson, establishing angiokeratoma corporis diffusum as a defining cutaneous feature.' } },
-    { year: '1967', title: 'The missing enzyme is identified', sig: 'foundational', summary: {
+    { year: '1967', title: 'The missing enzyme is identified', summary: {
       middle_school: 'Scientists found out which enzyme the body was missing.',
       high_school: 'Researchers identified deficient alpha-galactosidase A activity as the cause.',
       undergraduate: 'Brady and colleagues identified deficient alpha-galactosidase A activity as the biochemical basis of the disease.',
       grad_med: 'Brady et al. established alpha-galactosidase A deficiency as the enzymatic defect underlying Gb3 accumulation.' } },
-    { year: '2003', title: 'First enzyme replacement therapy approved', sig: 'foundational', summary: {
+    { year: '2003', title: 'First enzyme replacement therapy approved', summary: {
       middle_school: 'The first treatment that replaces the missing enzyme was approved.',
       high_school: 'Agalsidase beta became the first FDA-approved enzyme replacement therapy for Fabry disease.',
       undergraduate: 'FDA approval of agalsidase beta introduced the first therapy aimed at the underlying enzyme deficiency.',
       grad_med: 'Agalsidase beta received FDA approval as the first disease-specific enzyme replacement therapy for Fabry disease.' } },
-    { year: '2018', title: 'Oral chaperone therapy approved', sig: 'incremental', summary: {
+    { year: '2018', title: 'Oral chaperone therapy approved', summary: {
       middle_school: 'A pill treatment was approved for patients whose enzyme can be helped to fold correctly.',
       high_school: 'Migalastat, an oral chaperone, was approved in the US for patients with amenable GLA variants.',
       undergraduate: 'Migalastat, a pharmacological chaperone, gained US approval for patients with amenable GLA variants.',

@@ -16,6 +16,9 @@ export function sentences(t) {
 /* Elements whose text depends on the reading level register here. Switching
    levels rewrites their text in place so the scroll anchor can follow them. */
 
+/* The first `count` sentences. */
+export const firstSentences = (text, count) => splitSentences(text).slice(0, count).join(' ');
+
 /* Sentence ends in every language the site offers, including । (Hindi, Bengali) and 。 (Chinese). */
 function splitSentences(text) {
   return String(text || '').replace(/\s+/g, ' ').trim()

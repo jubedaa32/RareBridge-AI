@@ -22,7 +22,7 @@ export function searchBox(open) {
       onmousedown: (e) => { e.preventDefault(); choose(hit); }
     },
     h('strong', null, hit.localName || hit.name),
-    hit.localName && h('span', { lang: 'en', dir: 'ltr' }, hit.name),
+    hit.localName && hit.name && h('span', { lang: 'en', dir: 'ltr' }, hit.name),
     lang() === 'en' && hit.description && h('span', null, truncate(hit.description, 110)))));
     list.hidden = !hits.length;
     input.setAttribute('aria-expanded', String(hits.length > 0));
