@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RareBridge AI: rare disease research at your reading level</title>
+<meta name="description" content="Search any disease and read it at four reading levels, with live clinical trial listings. Example page: Fabry disease.">
+<meta name="theme-color" content="#F3F6F9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317667A'/%3E%3Cpath d='M9 22V10h7a4 4 0 0 1 0 8h-7m7 0 5 4' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #101826;
+    --paper: #F3F6F9;
+    --raised: #FFFFFF;
+    --slate: #475467;
+    --slate-light: #798595;
+    --hairline: #DDE3EA;
+    --teal: #17667A;
+    --teal-soft: #E1EFF3;
+    --teal-deep: #0E4252;
+    --amber: #A86A12;
+    --amber-soft: #F8EDD8;
+    --brick: #8C3F3F;
+    --brick-soft: #F4E4E4;
+    --display: 'Fraunces', Georgia, serif;
+    --body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --data: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: auto; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, p, ul, dl, dd { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  button { font-family: inherit; }
+  a { color: inherit; }
+
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.5rem; }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+
+  /* ---------- header and reading-level dial ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(243, 246, 249, 0.95);
+    backdrop-filter: blur(4px);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; padding-top: 0.75rem; padding-bottom: 0.75rem;
+  }
+  .brand { font-family: var(--display); font-size: 15px; font-weight: 500; text-decoration: none; }
+  .brand:hover { color: var(--teal); }
+
+  .dial {
+    position: relative; display: flex; align-items: center; flex-shrink: 0;
+    padding: 4px; background: var(--raised);
+    border: 1px solid var(--hairline); border-radius: 999px;
+  }
+  .dial-fill {
+    position: absolute; top: 4px; bottom: 4px; left: 4px;
+    width: calc((100% - 8px) / 4);
+    border-radius: 999px; background: var(--teal);
+    transition: transform 0.2s ease-out;
+  }
+  .dial button {
+    position: relative; z-index: 1;
+    width: 44px; padding: 6px 4px;
+    border: 0; border-radius: 999px; background: transparent;
+    font-size: 12px; font-weight: 500; color: var(--slate);
+    cursor: pointer; transition: color 0.15s;
+  }
+  .dial button:hover { color: var(--ink); }
+  .dial button[aria-checked="true"] { color: #fff; }
+  .dial .full { display: none; }
+  @media (min-width: 640px) {
+    .dial button { width: 88px; }
+    .dial .short { display: none; }
+    .dial .full { display: inline; }
+  }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 4.5rem 0 3.5rem; }
+  .hero h1 {
+    max-width: 20ch;
+    font-family: var(--display); font-weight: 500;
+    font-size: clamp(2.1rem, 5.4vw, 3.2rem); line-height: 1.12;
+  }
+  .hero p.lede {
+    max-width: 56ch; margin-top: 1.5rem;
+    font-size: 1.125rem; line-height: 1.65; color: var(--slate);
+  }
+  .btn-primary {
+    display: inline-block; margin-top: 2rem; padding: 0.75rem 1.25rem;
+    background: var(--teal); color: #fff; text-decoration: none;
+    border-radius: 6px; font-size: 14px; font-weight: 500;
+  }
+  .btn-primary:hover { background: var(--teal-deep); }
+  .hero p.note { max-width: 56ch; margin-top: 3rem; font-size: 14px; line-height: 1.6; color: var(--slate-light); }
+
+  /* ---------- disease page ---------- */
+  .disease-title { padding-top: 3rem; padding-bottom: 1.5rem; border-top: 1px solid var(--hairline); }
+  .disease-title h2 { font-family: var(--display); font-weight: 500; font-size: clamp(1.9rem, 4.5vw, 2.5rem); }
+  .disease-title p { margin-top: 0.25rem; font-size: 14px; color: var(--slate-light); }
+
+  section.block { padding: 2.5rem 0; border-top: 1px solid var(--hairline); scroll-margin-top: 5rem; }
+  section.block > h3 { font-family: var(--display); font-weight: 500; font-size: 1.5rem; }
+  section.block > .intro { max-width: 60ch; margin-top: 0.25rem; font-size: 14px; color: var(--slate); }
+  section.block > .body { margin-top: 1.25rem; }
+  h4.sub { margin: 2.25rem 0 0.75rem; font-family: var(--display); font-weight: 500; font-size: 1.125rem; }
+
+  /* tiered text: size, spacing, and line length follow the active level */
+  .tier-text { font-family: var(--body); color: var(--ink); }
+  body[data-tier="middle_school"] .tier-text { font-size: 19px; line-height: 1.75; max-width: 38ch; }
+  body[data-tier="high_school"]   .tier-text { font-size: 17px; line-height: 1.7;  max-width: 52ch; }
+  body[data-tier="undergraduate"] .tier-text { font-size: 16px; line-height: 1.65; max-width: 68ch; }
+  body[data-tier="grad_med"]      .tier-text { font-size: 15px; line-height: 1.55; max-width: 76ch; letter-spacing: -0.005em; }
+
+  /* badges */
+  .badge {
+    display: inline-block; padding: 2px 8px; border-radius: 4px;
+    font-family: var(--data); font-size: 10px; font-weight: 500;
+    letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap;
+  }
+  .badge.established, .badge.supported { background: var(--teal-soft); color: var(--teal-deep); }
+  .badge.emerging, .badge.investigational { background: var(--amber-soft); color: var(--amber); }
+  .badge.contested { background: var(--brick-soft); color: var(--brick); }
+
+  .warning {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 4px 8px; border-radius: 4px;
+    border: 1px solid rgba(168, 106, 18, 0.3); background: var(--amber-soft); color: var(--amber);
+    font-family: var(--data); font-size: 11px; font-weight: 500;
+  }
+
+  /* overview */
+  .fact-row { display: flex; gap: 0.75rem; margin-top: 1.5rem; padding: 0.75rem 0; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); font-size: 14px; }
+  .fact-row dt { color: var(--slate); }
+  .fact-row dd { font-weight: 500; }
+  .symptom-list { margin-top: 1.25rem; border-top: 1px solid var(--hairline); }
+  .symptom-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 0; border-bottom: 1px solid var(--hairline); font-size: 14px; }
+
+  /* genetics */
+  .gene-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+  .gene-card { padding: 1.25rem; background: var(--raised); border: 1px solid var(--hairline); border-radius: 8px; }
+  .gene-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 0.75rem; }
+  .gene-symbol { font-family: var(--data); font-size: 1.125rem; font-weight: 500; color: var(--teal-deep); }
+  .gene-facts div { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; font-size: 14px; }
+  .gene-facts dt { color: var(--slate); }
+  .gene-facts dd { text-align: right; font-weight: 500; }
+  .gene-card .label { margin: 1rem 0 6px; font-size: 12px; color: var(--slate-light); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { padding: 2px 8px; background: var(--paper); border: 1px solid var(--hairline); border-radius: 4px; font-family: var(--data); font-size: 12px; color: var(--slate); }
+
+  /* engineering */
+  .eng-list { border-top: 1px solid var(--hairline); }
+  .eng-item { display: grid; gap: 0.5rem 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid var(--hairline); }
+  @media (min-width: 640px) { .eng-item { grid-template-columns: 9rem 1fr; } }
+  .eng-domain { font-family: var(--data); font-size: 12px; font-weight: 500; color: var(--teal-deep); }
+  .eng-domain.open { color: var(--amber); }
+  .eng-item .badge { margin-top: 6px; }
+  .eng-item h4 { margin-bottom: 6px; font-family: var(--display); font-weight: 500; font-size: 17px; }
+  .eng-item p { max-width: 62ch; font-size: 15px; line-height: 1.6; color: var(--slate); }
+
+  /* treatments */
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; min-width: 520px; border-collapse: collapse; text-align: left; }
+  th { padding: 8px 16px 8px 0; border-bottom: 1px solid var(--hairline); font-size: 12px; font-weight: 500; color: var(--slate-light); }
+  td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--hairline); vertical-align: top; font-size: 14px; color: var(--slate); }
+  td.name { font-weight: 500; color: var(--ink); }
+  td .stage { margin-top: 4px; font-size: 12px; color: var(--slate-light); }
+  .emerging-block { margin-top: 2.5rem; padding: 1.25rem; background: rgba(248, 237, 216, 0.5); border: 1px solid rgba(168, 106, 18, 0.3); border-radius: 8px; }
+  .emerging-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 4px; }
+  .emerging-head h4 { font-family: var(--display); font-weight: 500; font-size: 1.125rem; }
+  .emerging-block > p { margin-bottom: 12px; font-size: 14px; color: var(--slate); }
+  .emerging-block th, .emerging-block td { border-color: rgba(168, 106, 18, 0.22); }
+  .current-desc { margin-bottom: 12px; font-size: 14px; color: var(--slate); }
+
+  /* trials */
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1rem; }
+  .filters button { padding: 4px 12px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 6px; font-size: 12px; font-weight: 500; color: var(--slate); cursor: pointer; }
+  .filters button:hover { border-color: var(--slate-light); }
+  .filters button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .trial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 12px; }
+  .trial { padding: 1rem; background: var(--raised); border: 1px solid var(--hairline); border-radius: 8px; }
+  .trial-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+  .trial-id { font-family: var(--data); font-size: 12px; color: var(--slate-light); }
+  .trial-status { font-size: 12px; font-weight: 600; }
+  .trial-status.open { color: var(--teal-deep); }
+  .trial-status.active { color: var(--amber); }
+  .trial-status.done { color: var(--slate); }
+  .trial-status.stopped { color: var(--brick); }
+  .trial-search { margin-bottom: 1rem; }
+  .trial-search label { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 500; }
+  .trial-search .row { display: flex; gap: 8px; }
+  .trial-search input { flex: 1; min-width: 0; padding: 8px 12px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 6px; font: inherit; font-size: 14px; color: var(--ink); }
+  .trial-search input:focus { outline: none; border-color: var(--teal); }
+  .trial-info { min-height: 1.25rem; margin-bottom: 12px; font-size: 13px; color: var(--slate-light); }
+  .trial-grid > .empty { grid-column: 1 / -1; }
+  .empty a { color: var(--teal); }
+  .more { margin-top: 1rem; text-align: center; }
+  .more-btn { padding: 8px 16px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 6px; font-size: 14px; font-weight: 500; color: var(--slate); cursor: pointer; }
+  .more-btn:hover:not(:disabled) { border-color: var(--slate-light); color: var(--ink); }
+  .more-btn:disabled { opacity: 0.6; cursor: default; }
+  .trial-note { max-width: 60ch; margin-top: 1.25rem; font-size: 13px; line-height: 1.5; color: var(--slate-light); }
+  .trial h4 { margin-bottom: 6px; font-size: 14px; font-weight: 500; line-height: 1.4; }
+  .trial .phase { margin-bottom: 8px; font-family: var(--data); font-size: 12px; color: var(--slate-light); }
+  .trial .elig { font-size: 14px; color: var(--slate); }
+  .empty { padding: 1.5rem; text-align: center; font-size: 14px; color: var(--slate-light); border: 1px dashed var(--hairline); border-radius: 8px; }
+
+  /* timeline */
+  .tl-scroll { display: flex; gap: 2rem; padding-bottom: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+  .tl-event { flex: 0 0 250px; scroll-snap-align: start; }
+  .tl-year { font-family: var(--data); font-size: 14px; font-weight: 500; }
+  .tl-rail { position: relative; height: 1px; margin: 8px 0; background: var(--hairline); }
+  .tl-rail span { position: absolute; top: -3px; left: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--slate-light); }
+  .tl-rail span.foundational { background: var(--teal); }
+  .tl-rail span.contested { background: var(--brick); }
+  .tl-event h4 { margin-bottom: 4px; font-family: var(--display); font-weight: 500; font-size: 15px; line-height: 1.35; }
+  .tl-event p { font-size: 14px; line-height: 1.6; color: var(--slate); }
+  .tl-nav { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+  .tl-nav button { padding: 4px 12px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 6px; font-size: 12px; font-weight: 500; color: var(--slate); cursor: pointer; }
+  .tl-nav button:hover { border-color: var(--slate-light); color: var(--ink); }
+
+  /* footer */
+  .site-footer { margin-top: 2.5rem; background: var(--ink); color: var(--paper); }
+  .site-footer .wrap { padding-top: 2rem; padding-bottom: 2rem; }
+  .disclaimer { margin-bottom: 1rem; font-size: 14px; line-height: 1.6; color: rgba(243, 246, 249, 0.8); }
+  .disclaimer strong { font-weight: 500; color: var(--paper); }
+  .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 1rem; border-top: 1px solid rgba(243, 246, 249, 0.15); }
+  .review-note { font-family: var(--data); font-size: 12px; color: rgba(243, 246, 249, 0.6); }
+  .btn-outline { padding: 6px 12px; background: transparent; border: 1px solid rgba(243, 246, 249, 0.3); border-radius: 6px; font-size: 12px; font-weight: 500; color: rgba(243, 246, 249, 0.9); cursor: pointer; }
+  .btn-outline:hover { border-color: rgba(243, 246, 249, 0.6); background: rgba(243, 246, 249, 0.05); }
+
+  /* correction dialog */
+  dialog.correction { width: min(28rem, calc(100% - 2rem)); max-height: 85vh; padding: 1.5rem; background: var(--raised); color: var(--ink); border: 1px solid var(--hairline); border-radius: 12px; }
+  dialog.correction::backdrop { background: rgba(16, 24, 38, 0.4); }
+  dialog.correction h2 { margin-bottom: 4px; font-family: var(--display); font-weight: 500; font-size: 1.125rem; }
+  dialog.correction .sub { margin-bottom: 1.25rem; font-size: 14px; color: var(--slate); }
+  .field { display: block; margin-bottom: 12px; font-size: 14px; }
+  .field > span { display: block; margin-bottom: 4px; font-weight: 500; }
+  .field > span em { font-style: normal; font-weight: 400; color: var(--slate-light); }
+  .field select, .field textarea, .field input { width: 100%; padding: 8px 12px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 6px; font: inherit; font-size: 14px; color: var(--ink); }
+  .field textarea { resize: none; }
+  .field select:focus, .field textarea:focus, .field input:focus { outline: none; border-color: var(--teal); }
+  .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 1.25rem; }
+  .btn-text { padding: 8px 16px; background: none; border: 0; border-radius: 6px; font-size: 14px; font-weight: 500; color: var(--slate); cursor: pointer; }
+  .btn-text:hover { background: var(--paper); }
+  .btn-solid { padding: 8px 16px; background: var(--teal); border: 0; border-radius: 6px; font-size: 14px; font-weight: 500; color: #fff; cursor: pointer; }
+  .btn-solid:hover { background: var(--teal-deep); }
+  .done { padding: 1.5rem 0; text-align: center; }
+  .done .title { margin-bottom: 4px; font-family: var(--display); font-size: 1.125rem; font-weight: 500; }
+  .done .msg { font-size: 14px; color: var(--slate); }
+  .done .btn-solid { margin-top: 1.25rem; }
+  .header-left { display: flex; align-items: center; gap: 1rem; min-width: 0; }
+  .header-link { font-size: 14px; color: var(--slate); text-decoration: none; }
+  .header-link:hover { color: var(--teal); }
+  @media (max-width: 480px) { .header-link { display: none; } }
+  .search-wrap { scroll-margin-top: 5rem; }
+  .search { max-width: 34rem; margin-top: 2rem; }
+  .search label { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 500; }
+  .search-field { position: relative; }
+  .search-row { display: flex; gap: 8px; }
+  .search-row input { flex: 1; min-width: 0; padding: 12px 14px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 6px; font: inherit; font-size: 16px; color: var(--ink); }
+  .search-row input:focus { outline: none; border-color: var(--teal); }
+  .search .btn-primary { margin-top: 0; border: 0; cursor: pointer; font-family: inherit; }
+  .suggest { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 30; max-height: 18rem; overflow-y: auto; margin: 0; padding: 4px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 8px; box-shadow: 0 4px 16px rgba(16, 24, 38, 0.08); }
+  .suggest li { display: block; padding: 8px 10px; border-radius: 6px; cursor: pointer; }
+  .suggest li:hover, .suggest li[aria-selected="true"] { background: var(--teal-soft); }
+  .s-name { display: block; font-size: 15px; font-weight: 500; }
+  .s-desc { display: block; margin-top: 2px; font-size: 13px; line-height: 1.4; color: var(--slate-light); }
+  .search-note { min-height: 1.25rem; margin-top: 8px; font-size: 14px; color: var(--slate); }
+  .example-link { margin-top: 1rem; font-size: 14px; color: var(--slate); }
+  .example-link a { color: var(--teal); }
+  .disease-title { scroll-margin-top: 4rem; }
+  .source-note { max-width: 60ch; margin-top: 8px; font-size: 13px; line-height: 1.5; color: var(--slate-light); }
+  .badge.freq { background: var(--paper); color: var(--slate); border: 1px solid var(--hairline); }
+  .src { max-width: 62ch; margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--slate-light); }
+  .src a { color: var(--teal); }
+  .untitled > .body { margin-top: 0; }
+  .untitled .eng-list { border-top: 0; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+
+<body data-tier="high_school">
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-left"><a class="brand" href="#top">RareBridge AI</a><a class="header-link" id="headerSearch" href="#search">Search</a></div>
+    <div class="dial" role="radiogroup" aria-label="Reading level" id="dial">
+      <span class="dial-fill" id="dialFill" aria-hidden="true"></span>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>Rare disease research, explained at your reading level.</h1>
+      <p class="lede">Each disease page puts the biology, the genetics, and the research history in one place and cites its sources. It also covers how the treatments are designed and which clinical trials are open. Pick a reading level from middle school to graduate school and the whole page adjusts.</p>
+      <div class="search-wrap" id="search">
+        <form class="search" id="searchForm" role="search" autocomplete="off">
+          <label for="searchInput">Look up any disease</label>
+          <div class="search-field">
+            <div class="search-row">
+              <input id="searchInput" type="search" role="combobox" aria-expanded="false" aria-controls="searchList" aria-autocomplete="list" placeholder="For example: cystic fibrosis">
+              <button class="btn-primary" type="submit">Search</button>
+            </div>
+            <ul class="suggest" id="searchList" role="listbox" hidden></ul>
+          </div>
+          <p class="search-note" id="searchNote" aria-live="polite"></p>
+        </form>
+        <p class="example-link">Or read the hand-written example: <a href="./" id="sampleLink">Fabry disease</a>.</p>
+      </div>
+      <p class="note">RareBridge AI is for education. It does not give medical advice, and it is not a substitute for a physician.</p>
+    </div>
+
+    <div class="disease-title" id="diseaseTitle"></div>
+    <div id="sections"></div>
+    <noscript><p class="empty">This page needs JavaScript to show its content.</p></noscript>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>RareBridge AI is for education only.</strong> It does not give medical advice, a diagnosis, or a treatment recommendation, and it cannot replace care from a qualified physician. Talk to a healthcare provider about your own situation.</p>
+    <div class="footer-row">
+      <span class="review-note" id="reviewNote"></span>
+      <button class="btn-outline" id="openCorrection" type="button">Suggest a correction</button>
+    </div>
+  </div>
+</footer>
+
+<dialog class="correction" id="correctionDialog" aria-labelledby="correctionTitle">
+  <form id="correctionForm">
+    <h2 id="correctionTitle">Suggest a correction</h2>
+    <p class="sub">For <span id="dialogDisease"></span>. A human reviewer should see this first, and the page should never change automatically.</p>
+    <label class="field"><span>Which section?</span>
+      <select id="correctionSection" required></select>
+    </label>
+    <label class="field"><span>What looks wrong?</span>
+      <textarea id="correctionText" rows="4" required placeholder="Name the sentence, number, or citation that looks off."></textarea>
+    </label>
+    <label class="field"><span>Source for the correction <em>(optional)</em></span>
+      <input id="correctionSource" type="text" placeholder="A link or citation">
+    </label>
+    <div class="dialog-actions">
+      <button class="btn-text" type="button" id="cancelCorrection">Cancel</button>
+      <button class="btn-solid" type="submit">Send to review</button>
+    </div>
+  </form>
+  <div class="done" id="correctionDone" hidden>
+    <p class="title" id="doneTitle"></p>
+    <p class="msg" id="doneMsg"></p>
+    <button class="btn-solid" type="button" id="closeCorrection">Close</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+
+  /* Set this to a form endpoint (for example a Formspree URL) to send corrections
+     somewhere. While it is empty, the dialog says plainly that nothing was sent. */
+  var CORRECTION_ENDPOINT = '';
+
+  var OT_URL = 'https://api.platform.opentargets.org/api/v4/graphql';
+  var EPMC_URL = 'https://www.ebi.ac.uk/europepmc/webservices/rest/search';
+  var CT_URL = 'https://clinicaltrials.gov/api/v2/studies';
+
+  var TIERS = [
+    { value: 'middle_school', label: 'Middle School', short: 'MS' },
+    { value: 'high_school', label: 'High School', short: 'HS' },
+    { value: 'undergraduate', label: 'Undergraduate', short: 'UG' },
+    { value: 'grad_med', label: 'Graduate / Med', short: 'MD' }
+  ];
+  var CONFIDENCE = { established: 'Established', supported: 'Supported', emerging: 'Emerging', investigational: 'Investigational', contested: 'Contested' };
+
+  /* The hand-written example page. Nothing here is clinically reviewed. */
+  var FABRY = {
+    name: 'Fabry Disease',
+    aliases: ['Anderson-Fabry disease', 'Alpha-galactosidase A deficiency'],
+    inheritance: 'X-linked',
+    lastReviewed: null,
+    overview: {
+      middle_school: 'Fabry disease is a rare condition passed down in families. The body is missing an enzyme, which is a tiny protein machine that breaks down a fatty substance. Without that enzyme, the substance piles up inside cells and slowly causes trouble.',
+      high_school: 'Fabry disease is an inherited disorder caused by a shortage of the enzyme alpha-galactosidase A. Without enough of it, a fatty substance called globotriaosylceramide (Gb3) builds up inside cells, especially in blood vessels, and gradually affects several organs.',
+      undergraduate: 'Fabry disease is an X-linked lysosomal storage disorder caused by mutations in the GLA gene, which lowers alpha-galactosidase A activity. Globotriaosylceramide (Gb3) then accumulates in lysosomes of vascular endothelial and other cell types.',
+      grad_med: 'Fabry disease (OMIM 301500) is an X-linked lysosomal storage disorder caused by pathogenic variants in GLA, which encodes alpha-galactosidase A. Reduced enzyme activity drives Gb3 and lyso-Gb3 accumulation in vascular endothelium, podocytes, and cardiomyocytes, with renal, cardiac, and cerebrovascular consequences.'
+    },
+    symptomsSummary: {
+      middle_school: 'People with Fabry disease can have burning pain in their hands and feet, small dark red spots on the skin, and trouble sweating. Symptoms differ a lot from one person to the next.',
+      high_school: 'Common symptoms include burning pain in the hands and feet (acroparesthesia), small dark red skin spots (angiokeratomas), reduced sweating, and stomach discomfort. Severity and the mix of symptoms vary widely between patients.',
+      undergraduate: 'Clinical presentation includes acroparesthesia, angiokeratomas, hypohidrosis, corneal opacities, and gastrointestinal symptoms, with progression toward renal insufficiency, cardiomyopathy, and cerebrovascular events in adulthood.',
+      grad_med: 'Presentation is heterogeneous, ranging from classic multisystem disease with early acroparesthesia and angiokeratoma to later-onset cardiac- or renal-predominant phenotypes. Genotype-phenotype correlation is imperfect, particularly in heterozygous females because of X-inactivation mosaicism.'
+    },
+    symptoms: [
+      { text: 'Burning pain in hands and feet (acroparesthesia)', tier: 'established' },
+      { text: 'Small dark red skin spots (angiokeratomas)', tier: 'established' },
+      { text: 'Reduced sweating (hypohidrosis)', tier: 'supported' }
+    ],
+    genes: [
+      { symbol: 'GLA', inheritance: 'X-linked', penetrance: 'Higher in males, variable in females', variants: ['Missense', 'Nonsense', 'Splice-site', 'Large deletion'], tier: 'established' }
+    ],
+    engineering: [
+      {
+        domain: 'Diagnostics', title: 'Measuring a missing enzyme', tier: 'established',
+        body: {
+          middle_school: 'Doctors can test a blood sample to see how well the enzyme is working. A gene test can then check the GLA gene for a change.',
+          high_school: 'Diagnosis often starts with an assay that measures alpha-galactosidase A activity in blood. A second tool is a blood marker called lyso-Gb3, which gives clinicians a measurable signal to follow over time.',
+          undergraduate: 'Enzyme activity assays and plasma lyso-Gb3 quantification serve as diagnostic and monitoring tools, and genetic sequencing of GLA confirms the variant.',
+          grad_med: 'Diagnostic workup combines leukocyte or plasma alpha-Gal A activity, plasma lyso-Gb3 as a pharmacodynamic biomarker, and GLA sequencing. Because enzyme activity is less informative in heterozygous females, assay validation depends on genotype-aware thresholds and orthogonal confirmation.'
+        }
+      },
+      {
+        domain: 'Therapeutic design', title: 'Three ways to restore enzyme function', tier: 'established',
+        body: {
+          middle_school: 'One treatment gives patients a lab-made copy of the enzyme. Another uses a small molecule that helps the body\u2019s own enzyme hold its shape. A third idea, still being tested, gives cells a working copy of the gene.',
+          high_school: 'Enzyme replacement therapy supplies a manufactured version of the enzyme by infusion. A chaperone drug binds a patient\u2019s own mutant enzyme and helps it fold correctly, which only works for certain variants. Gene therapy aims to give cells instructions for making the enzyme themselves and is still investigational.',
+          undergraduate: 'Enzyme replacement therapy uses recombinant protein produced in cell culture. Pharmacological chaperones stabilize amenable mutant enzyme conformations. Gene therapy approaches use viral vectors to deliver a functional GLA sequence, and these remain investigational.',
+          grad_med: 'Recombinant enzyme replacement is given by infusion. Chaperone therapy is oral and limited to patients whose GLA variant is amenable, which is confirmed in vitro. Vector-mediated GLA delivery remains in early clinical evaluation.'
+        }
+      },
+      {
+        domain: 'Open problem', title: 'Getting the enzyme where it is needed', tier: 'emerging',
+        body: {
+          middle_school: 'An infused enzyme has to travel through the body and reach the right organs. Some patients\u2019 bodies also make antibodies against the enzyme.',
+          high_school: 'Infused enzyme must reach affected tissues such as the kidney and heart, and some patients develop antibodies against it.',
+          undergraduate: 'Biodistribution of infused enzyme and the development of anti-drug antibodies are recognized challenges for current therapy.',
+          grad_med: 'Tissue biodistribution of infused enzyme and immunogenicity, including anti-drug antibody formation, constrain current therapy.'
+        }
+      }
+    ],
+    current: [
+      { name: 'Agalsidase beta (Fabrazyme)', how: 'Recombinant enzyme replacement therapy', year: '2003' },
+      { name: 'Migalastat (Galafold)', how: 'Pharmacological chaperone that stabilizes amenable GLA variants', year: '2018' }
+    ],
+    emerging: [
+      { name: 'Viral-vector GLA gene therapy', how: 'Delivers a functional GLA sequence to cells using a viral vector', stage: 'Early-phase trials' }
+    ],
+    timeline: [
+      { year: '1898', title: 'First clinical descriptions', sig: 'foundational', summary: {
+        middle_school: 'Two doctors, working separately, described the skin spots and symptoms of Fabry disease.',
+        high_school: 'Johannes Fabry and William Anderson independently described the disease.',
+        undergraduate: 'Fabry and Anderson independently described the disease, including angiokeratoma corporis diffusum.',
+        grad_med: 'Independently reported by Fabry and Anderson, establishing angiokeratoma corporis diffusum as a defining cutaneous feature.' } },
+      { year: '1967', title: 'The missing enzyme is identified', sig: 'foundational', summary: {
+        middle_school: 'Scientists found out which enzyme the body was missing.',
+        high_school: 'Researchers identified deficient alpha-galactosidase A activity as the cause.',
+        undergraduate: 'Brady and colleagues identified deficient alpha-galactosidase A activity as the biochemical basis of the disease.',
+        grad_med: 'Brady et al. established alpha-galactosidase A deficiency as the enzymatic defect underlying Gb3 accumulation.' } },
+      { year: '2003', title: 'First enzyme replacement therapy approved', sig: 'foundational', summary: {
+        middle_school: 'The first treatment that replaces the missing enzyme was approved.',
+        high_school: 'Agalsidase beta became the first FDA-approved enzyme replacement therapy for Fabry disease.',
+        undergraduate: 'FDA approval of agalsidase beta introduced the first therapy aimed at the underlying enzyme deficiency.',
+        grad_med: 'Agalsidase beta received FDA approval as the first disease-specific enzyme replacement therapy for Fabry disease.' } },
+      { year: '2018', title: 'Oral chaperone therapy approved', sig: 'incremental', summary: {
+        middle_school: 'A pill treatment was approved for patients whose enzyme can be helped to fold correctly.',
+        high_school: 'Migalastat, an oral chaperone, was approved in the US for patients with amenable GLA variants.',
+        undergraduate: 'Migalastat, a pharmacological chaperone, gained US approval for patients with amenable GLA variants.',
+        grad_med: 'Migalastat approval gave patients with amenable GLA variants an oral alternative to infused enzyme replacement.' } }
+    ]
+  };
+  FABRY.source = 'curated';
+  FABRY.trialTerm = 'Fabry disease';
+  FABRY.errors = {};
+
+  var SECTION_NAMES = ['Overview', 'Symptoms', 'Genetics', 'Diagnostics and therapy design', 'Treatments: current', 'Treatments: emerging', 'Clinical trials', 'Research timeline', 'Other'];
+
+  /* ---------- small helpers ---------- */
+  function h(tag, attrs, children) {
+    var node = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === 'class') node.className = attrs[k];
+      else if (k === 'text') node.textContent = attrs[k];
+      else node.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { if (c) node.appendChild(c); });
+    return node;
+  }
+  function norm(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function joinList(a) { if (a.length < 2) return a.join(''); return a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+  function plural(n, w, pl) { return n + ' ' + (n === 1 ? w : (pl || w + 's')); }
+  function lc(s) { return /^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
+  function nice(s) { s = String(s || ''); return s && s === s.toUpperCase() ? s.charAt(0) + s.slice(1).toLowerCase() : s; }
+  function cap(s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); }
+  function truncate(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n - 1).trim() + '\u2026' : s; }
+  function sentences(t) {
+    var s = String(t || '').replace(/\s+/g, ' ').trim();
+    if (!s) return [];
+    var m = s.match(/[^.!?]*[.!?](?=\s|$)/g);
+    return m ? m.map(function (x) { return x.trim(); }).filter(Boolean) : [s];
+  }
+
+  /* Elements whose text depends on the reading level register here. Switching
+     levels rewrites their text in place so the scroll anchor can follow them. */
+  var tiered = [];
+  function tierPara(texts, cls) {
+    var p = h('p', { class: cls === undefined ? 'tier-text' : cls });
+    tiered.push({ el: p, texts: texts });
+    return p;
+  }
+  function allTiers(text) { return { middle_school: text, high_school: text, undergraduate: text, grad_med: text }; }
+  function badge(tier) { return h('span', { class: 'badge ' + tier, text: CONFIDENCE[tier] }); }
+  function neutralBadge(text) { return h('span', { class: 'badge freq', text: text }); }
+  function msgP(text) { return h('p', { class: 'empty', text: text }); }
+
+  function warning(label) {
+    var w = h('span', { class: 'warning' });
+    w.innerHTML = '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1L11 10H1L6 1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M6 4.5V6.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="6" cy="8.5" r="0.6" fill="currentColor"/></svg>';
+    w.appendChild(document.createTextNode(label));
+    return w;
+  }
+  function srcNote(text, href, linkText) {
+    var p = h('p', { class: 'src' });
+    p.appendChild(document.createTextNode(text + ' '));
+    if (href) p.appendChild(h('a', { href: href, target: '_blank', rel: 'noopener noreferrer', text: linkText }));
+    return p;
+  }
+  function section(id, title, intro, bodyNodes) {
+    var s = h('section', { class: 'block', id: id });
+    if (title) s.appendChild(h('h3', { text: title })); else s.className += ' untitled';
+    if (intro) s.appendChild(h('p', { class: 'intro', text: intro }));
+    s.appendChild(h('div', { class: 'body' }, bodyNodes));
+    return s;
+  }
+
+  /* ---------- network: Open Targets, Europe PMC ---------- */
+  function otQuery(query, variables) {
+    return fetch(OT_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ query: query, variables: variables || {} })
+    }).then(function (res) {
+      if (!res.ok) throw httpError(res.status);
+      return res.json();
+    }).then(function (json) {
+      if (!json.data) { var ge = new Error('graphql'); ge.kind = 'graphql'; ge.detail = json.errors && json.errors[0] && json.errors[0].message; throw ge; }
+      return json.data;
+    });
+  }
+  function httpError(status) { var e = new Error('status ' + status); e.kind = 'http'; e.status = status; return e; }
+  /* Says which kind of failure happened: a blocked or dropped request, an error status, or a rejected query. */
+  function failText(err, host) {
+    if (err && err.kind === 'http') return cap(host) + ' answered with an error (status ' + err.status + ').';
+    if (err && err.kind === 'graphql') return cap(host) + ' rejected the request' + (err.detail ? ': ' + truncate(err.detail, 120) : '') + '.';
+    return 'This browser could not complete the request to ' + host + '. Some preview windows block requests to other sites, so try the page from GitHub Pages or in a normal browser tab.';
+  }
+  function soft(promise) { return promise.catch(function () { return null; }); }
+
+  var Q_SEARCH = 'query S($q: String!) { search(queryString: $q, entityNames: ["disease"], page: { index: 0, size: 8 }) { hits { id name description } } }';
+  var Q_CORE = 'query C($id: String!) { disease(efoId: $id) { id name description synonyms { relation terms } therapeuticAreas { name } } }';
+  var Q_PHEN = 'query P($id: String!) { disease(efoId: $id) { phenotypes(page: { index: 0, size: 200 }) { count rows { phenotypeHPO { name } evidence { aspect qualifierNot frequencyHPO { name } } } } } }';
+  var Q_GENES = 'query G($id: String!) { disease(efoId: $id) { associatedTargets(page: { index: 0, size: 6 }) { count rows { score datatypeScores { id score } target { id approvedSymbol approvedName } } } } }';
+  var Q_DRUGS = 'query D($id: String!) { disease(efoId: $id) { drugAndClinicalCandidates { count rows { maxClinicalStage drug { id name drugType } } } } }';
+  var Q_MECH = 'query M($ids: [String!]!) { drugs(chemblIds: $ids) { id mechanismsOfAction { rows { mechanismOfAction actionType targetName } } } }';
+
+  function epmc(name, sort, size) {
+    var q = new URLSearchParams({ query: 'TITLE:"' + name.replace(/"/g, ' ') + '" AND SRC:MED', format: 'json', resultType: 'lite', pageSize: String(size) });
+    if (sort) q.set('sort', sort);
+    return fetch(EPMC_URL + '?' + q.toString()).then(function (res) {
+      if (!res.ok) throw httpError(res.status);
+      return res.json();
+    }).then(function (j) { return (j.resultList && j.resultList.result) || []; });
+  }
+
+  /* ---------- turning database records into page content ---------- */
+  var INHERITANCE_GLOSS = [
+    [/autosomal dominant/i, 'In this pattern, one changed copy of the gene is enough to cause the condition.'],
+    [/autosomal recessive/i, 'In this pattern, a person usually needs a changed copy of the gene from each parent.'],
+    [/x-linked recessive/i, 'The gene is on the X chromosome, and the condition is seen more often in males.'],
+    [/x-linked/i, 'The gene is on the X chromosome.'],
+    [/mitochondrial/i, 'The gene is in the mitochondria, which are passed down from mothers.']
+  ];
+  function inheritanceGloss(inh) {
+    if (!inh) return '';
+    for (var i = 0; i < INHERITANCE_GLOSS.length; i++) if (INHERITANCE_GLOSS[i][0].test(inh)) return INHERITANCE_GLOSS[i][1];
+    return '';
+  }
+  var TYPE_PLAIN = {
+    'small molecule': 'small-molecule drugs, which are chemical compounds',
+    'protein': 'protein drugs',
+    'antibody': 'antibodies made as medicines',
+    'enzyme': 'enzyme drugs',
+    'oligonucleotide': 'oligonucleotide drugs, which are short pieces of genetic material',
+    'gene': 'gene therapies, which deliver genetic instructions',
+    'cell': 'cell therapies, which use living cells',
+    'oligosaccharide': 'sugar-based drugs'
+  };
+
+  function stageInfo(raw) {
+    var s = String(raw || '').toUpperCase();
+    if (/WITHDRAWN/.test(s)) return { kind: 'withdrawn', label: 'Withdrawn', rank: -1 };
+    if (/APPROV/.test(s) || /PHASE[_ ]?4/.test(s)) return { kind: 'approved', label: 'Approved', rank: 9 };
+    if (/EARLY/.test(s)) return { kind: 'trial', label: 'Early phase 1', rank: 0.5 };
+    var m = s.match(/PHASE[_ ]?(\d)(?:[_\/ ]+(\d))?/);
+    if (m) return { kind: 'trial', label: 'Phase ' + m[1] + (m[2] ? '/' + m[2] : ''), rank: parseInt(m[2] || m[1], 10) };
+    if (/PRECLIN/.test(s)) return { kind: 'trial', label: 'Preclinical', rank: 0 };
+    var t = s.replace(/_/g, ' ').toLowerCase();
+    return { kind: 'trial', label: t ? t.charAt(0).toUpperCase() + t.slice(1) : 'Stage not listed', rank: 0 };
+  }
+  function freqRank(l) {
+    l = String(l || '').toLowerCase();
+    if (/obligate/.test(l)) return 6;
+    if (/very frequent/.test(l)) return 5;
+    if (/^frequent/.test(l)) return 4;
+    if (/occasional/.test(l)) return 3;
+    if (/very rare/.test(l)) return 2;
+    return 0;
+  }
+
+  function genOverview(d) {
+    var name = d.name;
+    var alias = d.aliases.length ? ', also called ' + joinList(d.aliases.slice(0, 2)) : '';
+    var gloss = inheritanceGloss(d.inheritance);
+    var syms = d.genes.map(function (g) { return g.symbol; });
+    var defs = sentences(d.definition);
+    var areas = d.areas;
+
+    var ms = [cap(name) + ' is a health condition' + alias + '.'];
+    if (areas.length) ms.push('Medical databases file it under: ' + areas.slice(0, 2).join('; ') + '.');
+    if (d.inheritance) ms.push('It is passed down in families in a pattern called ' + lc(d.inheritance) + '.' + (gloss ? ' ' + gloss : ''));
+    if (syms.length) ms.push('Scientists have linked it to ' + (syms.length === 1 ? 'the ' + syms[0] + ' gene' : 'genes such as ' + joinList(syms.slice(0, 3))) + '. A gene is a set of instructions in your cells.');
+
+    var hs = [cap(name) + ' is a medical condition' + alias + '.'];
+    if (defs[0]) hs.push(defs[0]);
+    if (areas.length) hs.push('It is classed as ' + joinList(areas.slice(0, 2)) + '.');
+    if (d.inheritance) hs.push('Its inheritance pattern is listed as ' + lc(d.inheritance) + '.' + (gloss ? ' ' + gloss : ''));
+    if (syms.length) hs.push('Genes with the strongest evidence in Open Targets include ' + joinList(syms.slice(0, 3)) + '.');
+
+    var ug = [cap(name) + alias + '.'];
+    if (defs.length) ug.push(defs.slice(0, 2).join(' '));
+    if (areas.length) ug.push('Therapeutic areas: ' + areas.join('; ') + '.');
+    if (d.inheritance) ug.push('Mode of inheritance: ' + lc(d.inheritance) + '.');
+    if (syms.length) ug.push('Top associated genes in Open Targets: ' + joinList(syms.slice(0, 5)) + '.');
+
+    var gm = [cap(name) + ' (' + d.id + ')' + alias + '.'];
+    if (d.definition) gm.push(String(d.definition).replace(/\s+/g, ' ').trim());
+    if (areas.length) gm.push('Open Targets therapeutic areas: ' + areas.join('; ') + '.');
+    if (d.inheritance) gm.push('Mode of inheritance annotated in HPO: ' + lc(d.inheritance) + '.');
+    if (d.genes.length) gm.push('Top associated targets by Open Targets score (0 to 1): ' + d.genes.slice(0, 5).map(function (g) { return g.symbol + ' ' + g.score.toFixed(2); }).join(', ') + '.');
+
+    return { middle_school: ms.join(' '), high_school: hs.join(' '), undergraduate: ug.join(' '), grad_med: gm.join(' ') };
+  }
+
+  function genSymptoms(d) {
+    if (d.errors.symptoms) return allTiers('Symptom data could not be loaded from the Human Phenotype Ontology right now.');
+    if (!d.symptoms.length) return allTiers('No symptom annotations are listed for ' + d.name + ' in the Human Phenotype Ontology.');
+    var names = d.symptoms.map(function (s) { return lc(s.text); });
+    var total = d.symptomTotal;
+    return {
+      middle_school: 'People with ' + d.name + ' may have: ' + joinList(names.slice(0, 4)) + '. Not everyone has every symptom. Doctors use medical words for these signs.',
+      high_school: 'Symptoms listed for ' + d.name + ' include ' + joinList(names.slice(0, 6)) + '. Where the database says how often a symptom occurs, that is shown next to it.',
+      undergraduate: 'The Human Phenotype Ontology (HPO) annotates ' + d.name + ' with features such as ' + joinList(names.slice(0, 8)) + '. Frequency terms appear where curators recorded them.',
+      grad_med: 'HPO annotates ' + plural(total, 'phenotypic feature') + ' for ' + d.name + ' (' + d.id + ')' + (d.symptomsMore ? ', and the ' + d.symptoms.length + ' with the highest annotated frequency are listed below' : '') + '. Frequency qualifiers are HPO terms.'
+    };
+  }
+
+  function genTherapy(d) {
+    var items = [];
+    var st = d.drugStats;
+    if (d.errors.drugs) {
+      items.push({ domain: 'Therapeutic design', title: 'Types of treatment in the database', label: 'Open Targets', body: allTiers('Treatment data could not be loaded from Open Targets right now.') });
+      return items;
+    }
+    if (!st || st.total === 0) {
+      items.push({ domain: 'Therapeutic design', title: 'Types of treatment in the database', label: 'Open Targets', body: allTiers('No medicines or drug candidates are listed for ' + d.name + ' in Open Targets.') });
+      return items;
+    }
+    var typeKeys = Object.keys(st.byType).sort(function (a, b) { return st.byType[b] - st.byType[a]; });
+    var plainTypes = typeKeys.map(function (k) { return TYPE_PLAIN[k] || k + ' drugs'; });
+    var countedTypes = typeKeys.map(function (k) { return st.byType[k] + ' ' + k; });
+    var stageKeys = Object.keys(st.byStage).sort(function (a, b) { return st.byStage[b].rank - st.byStage[a].rank; });
+    var stageText = stageKeys.map(function (k) { return st.byStage[k].n + ' ' + k.toLowerCase(); });
+    items.push({
+      domain: 'Therapeutic design', title: 'Types of treatment in the database', label: 'Open Targets',
+      body: {
+        middle_school: 'The database lists ' + plural(st.total, 'medicine') + ' or drug ' + (st.total === 1 ? 'candidate' : 'candidates') + ' for ' + d.name + ', and ' + st.approvedN + (st.approvedN === 1 ? ' is' : ' are') + ' approved. They come in these forms: ' + joinList(plainTypes.slice(0, 4)) + '.',
+        high_school: 'Open Targets lists ' + st.total + ' medicines or drug candidates for ' + d.name + ', and ' + st.approvedN + ' of them ' + (st.approvedN === 1 ? 'is' : 'are') + ' approved. By type: ' + joinList(countedTypes.slice(0, 5)) + '.',
+        undergraduate: 'Of ' + st.total + ' listed drugs and clinical candidates, ' + st.approvedN + ' ' + (st.approvedN === 1 ? 'is' : 'are') + ' approved and ' + st.trialN + ' ' + (st.trialN === 1 ? 'is' : 'are') + ' in clinical development. By modality: ' + joinList(countedTypes.slice(0, 6)) + '.',
+        grad_med: 'Clinical stage counts for ' + d.name + ': ' + joinList(stageText.slice(0, 8)) + '. By modality: ' + joinList(countedTypes.slice(0, 8)) + '.'
+      }
+    });
+    var targets = {}, mechs = {}, actions = {};
+    (d.mechRows || []).forEach(function (m) {
+      if (m.targetName) targets[m.targetName] = (targets[m.targetName] || 0) + 1;
+      if (m.mechanismOfAction) mechs[m.mechanismOfAction] = (mechs[m.mechanismOfAction] || 0) + 1;
+      if (m.actionType) actions[String(m.actionType).toLowerCase()] = 1;
+    });
+    var tNames = Object.keys(targets).sort(function (a, b) { return targets[b] - targets[a]; });
+    var mNames = Object.keys(mechs).sort(function (a, b) { return mechs[b] - mechs[a]; });
+    var aNames = Object.keys(actions);
+    if (tNames.length || mNames.length) {
+      items.push({
+        domain: 'Therapeutic design', title: 'What the treatments act on', label: 'Open Targets',
+        body: {
+          middle_school: 'The medicines shown below act on: ' + joinList((tNames.length ? tNames : mNames).slice(0, 4)) + '.',
+          high_school: 'The medicines shown below act on: ' + joinList((tNames.length ? tNames : mNames).slice(0, 4)) + (aNames.length ? '. Types of action listed include ' + joinList(aNames.slice(0, 4)) : '') + '.',
+          undergraduate: 'Mechanisms listed for the medicines shown below include: ' + joinList(mNames.slice(0, 4)) + '.',
+          grad_med: 'Mechanisms of action listed for the medicines shown below: ' + joinList(mNames.slice(0, 6)) + '.'
+        }
+      });
+    }
+    return items;
+  }
+
+  function genTimelineEvents(d, papers) {
+    var seen = {}, list = [];
+    function add(p, earliest) {
+      if (!p || !p.title) return;
+      var key = p.pmid || p.id || p.title;
+      if (seen[key]) { if (earliest) seen[key].earliest = true; return; }
+      var ev = { p: p, earliest: !!earliest };
+      seen[key] = ev; list.push(ev);
+    }
+    add(papers.earliest, true);
+    (papers.cited || []).slice(0, 5).forEach(function (p) { add(p, false); });
+    list.sort(function (a, b) { return String(a.p.pubYear).localeCompare(String(b.p.pubYear)); });
+    return list.map(function (ev) {
+      var p = ev.p, n = p.citedByCount || 0, j = p.journalTitle || 'a journal', y = p.pubYear || 'year not listed';
+      var tail = ev.earliest ? ' This is the earliest match found in this search.' : '';
+      return {
+        year: String(y),
+        title: String(p.title).replace(/\.\s*$/, ''),
+        sig: 'incremental',
+        url: p.pmid ? 'https://europepmc.org/article/MED/' + encodeURIComponent(p.pmid) : null,
+        summary: {
+          middle_school: 'A scientific paper about ' + d.name + ' was published in ' + y + '.' + tail,
+          high_school: 'Published in ' + j + ' in ' + y + '.' + (n ? ' Later papers cited it ' + n + ' times.' : '') + tail,
+          undergraduate: (p.authorString ? truncate(p.authorString, 70) + ' ' : '') + '(' + y + '), ' + j + '. Cited by ' + n + ' papers in Europe PMC.' + tail,
+          grad_med: (p.authorString ? truncate(p.authorString, 90) + ' ' : '') + j + ' ' + y + (p.pmid ? '; PMID ' + p.pmid : '') + '. Cited by ' + n + '.' + tail
+        }
+      };
+    });
+  }
+
+  /* Builds a page model from the database records. Any record that failed to load
+     is flagged in d.errors so the page says so instead of showing an empty section. */
+  function assemble(core, phen, genes, drugs, mech, papers) {
+    var c = core.disease;
+    var d = { generated: true, source: 'generated', id: c.id, name: c.name, title: cap(c.name), trialTerm: c.name, lastReviewed: null, errors: {}, definition: c.description || null };
+
+    var syn = [];
+    (c.synonyms || []).forEach(function (s) {
+      if (/exact/i.test(s.relation || '')) (s.terms || []).forEach(function (t) { if (t && norm(t) !== norm(c.name) && syn.indexOf(t) < 0) syn.push(t); });
+    });
+    d.aliases = syn.slice(0, 4);
+    d.areas = (c.therapeuticAreas || []).map(function (x) { return x.name; }).filter(Boolean);
+
+    d.symptoms = []; d.symptomTotal = 0; d.symptomsMore = false; d.inheritance = null;
+    var rows = phen && phen.disease && phen.disease.phenotypes && phen.disease.phenotypes.rows;
+    if (!rows) { d.errors.symptoms = true; } else {
+      var inh = [], sx = [], seenS = {};
+      rows.forEach(function (r) {
+        var name = r.phenotypeHPO && r.phenotypeHPO.name;
+        if (!name) return;
+        var ev = r.evidence || [];
+        if (ev.some(function (e) { return e.aspect === 'I'; })) { if (inh.indexOf(name) < 0) inh.push(name); return; }
+        if (ev.length && ev.every(function (e) { return e.qualifierNot; })) return;
+        var freq = '';
+        ev.forEach(function (e) { if (!freq && e.frequencyHPO && e.frequencyHPO.name) freq = e.frequencyHPO.name; });
+        if (/excluded/i.test(freq)) return;
+        if (ev.length && ev.every(function (e) { return e.aspect === 'C'; })) return;
+        if (seenS[name]) return;
+        seenS[name] = true;
+        sx.push({ text: name, label: freq, rank: freqRank(freq), order: sx.length });
+      });
+      sx.sort(function (a, b) { return b.rank - a.rank || a.order - b.order; });
+      d.symptomTotal = sx.length;
+      d.symptomsMore = sx.length > 12;
+      d.symptoms = sx.slice(0, 12);
+      d.inheritance = inh.length ? inh.slice(0, 2).join(' and ') : null;
+    }
+
+    d.genes = [];
+    var grows = genes && genes.disease && genes.disease.associatedTargets && genes.disease.associatedTargets.rows;
+    if (!grows) { d.errors.genes = true; } else {
+      d.genes = grows.map(function (r) {
+        var genetic = (r.datatypeScores || []).some(function (x) { return x.id === 'genetic_association' && x.score > 0; });
+        return { symbol: r.target.approvedSymbol, name: r.target.approvedName, score: r.score, label: genetic ? 'Genetic evidence' : 'Other evidence', inheritance: d.inheritance, clinvar: true };
+      });
+    }
+
+    d.current = []; d.emerging = []; d.approvedTotal = 0; d.investigationalTotal = 0; d.drugStats = null; d.mechRows = [];
+    var drows = drugs && drugs.disease && drugs.disease.drugAndClinicalCandidates && drugs.disease.drugAndClinicalCandidates.rows;
+    if (!drows) { d.errors.drugs = true; } else {
+      var byId = {}, list = [];
+      drows.forEach(function (r) {
+        if (!r.drug || byId[r.drug.id]) return;
+        var info = stageInfo(r.maxClinicalStage);
+        if (info.kind === 'withdrawn') return;
+        var e = { id: r.drug.id, name: nice(r.drug.name), type: String(r.drug.drugType || 'unknown').toLowerCase(), stage: info };
+        byId[e.id] = e; list.push(e);
+      });
+      var approved = list.filter(function (e) { return e.stage.kind === 'approved'; }).sort(function (a, b) { return a.name.localeCompare(b.name); });
+      var trials = list.filter(function (e) { return e.stage.kind === 'trial'; }).sort(function (a, b) { return b.stage.rank - a.stage.rank || a.name.localeCompare(b.name); });
+      var stats = { total: list.length, approvedN: approved.length, trialN: trials.length, byType: {}, byStage: {} };
+      list.forEach(function (e) {
+        stats.byType[e.type] = (stats.byType[e.type] || 0) + 1;
+        var s = stats.byStage[e.stage.label] || (stats.byStage[e.stage.label] = { n: 0, rank: e.stage.rank });
+        s.n++;
+      });
+      d.drugStats = stats;
+      d.approvedTotal = approved.length; d.investigationalTotal = trials.length;
+      var mechById = {};
+      var mrows = mech && mech.drugs;
+      (mrows || []).forEach(function (m) {
+        mechById[m.id] = (m.mechanismsOfAction && m.mechanismsOfAction.rows) || [];
+        d.mechRows = d.mechRows.concat(mechById[m.id]);
+      });
+      function how(e) {
+        var m = mechById[e.id];
+        if (!m || !m.length) return mrows ? 'Mechanism not listed' : 'Mechanism could not be loaded';
+        var uniq = []; m.forEach(function (x) { if (x.mechanismOfAction && uniq.indexOf(x.mechanismOfAction) < 0) uniq.push(x.mechanismOfAction); });
+        return uniq.slice(0, 2).join('; ') || 'Mechanism not listed';
+      }
+      d.shownIds = approved.slice(0, 12).concat(trials.slice(0, 12)).map(function (e) { return e.id; });
+      d.current = approved.slice(0, 12).map(function (e) { return { name: e.name, how: how(e), statusText: 'Approved' }; });
+      d.emerging = trials.slice(0, 12).map(function (e) { return { name: e.name, how: how(e), stage: e.stage.label }; });
+    }
+
+    d.timeline = [];
+    if (!papers) { d.errors.papers = true; } else { d.timeline = genTimelineEvents(d, papers); }
+
+    d.overview = genOverview(d);
+    d.symptomsSummary = genSymptoms(d);
+    d.engineering = genTherapy(d);
+    return d;
+  }
+
+  function fetchDisease(id) {
+    return otQuery(Q_CORE, { id: id }).then(function (core) {
+      if (!core.disease) throw new Error('not found');
+      var name = core.disease.name;
+      if (norm(name) === 'fabry disease') return { curated: true };
+      var phen = soft(otQuery(Q_PHEN, { id: id }));
+      var genes = soft(otQuery(Q_GENES, { id: id }));
+      var drugs = soft(otQuery(Q_DRUGS, { id: id }));
+      var papers = soft(Promise.all([epmc(name, 'CITED desc', 25), soft(epmc(name, 'P_PDATE_D asc', 1))]).then(function (r) {
+        return { cited: r[0], earliest: (r[1] || [])[0] || null };
+      }));
+      return Promise.all([phen, genes, drugs, papers]).then(function (r) {
+        var shown = [];
+        var drows = r[2] && r[2].disease && r[2].disease.drugAndClinicalCandidates && r[2].disease.drugAndClinicalCandidates.rows;
+        var preview = assemble(core, r[0], r[1], r[2], null, r[3]);
+        var ids = preview.shownIds || [];
+        var mechP = ids.length ? soft(otQuery(Q_MECH, { ids: ids })) : Promise.resolve(null);
+        return mechP.then(function (mech) { return assemble(core, r[0], r[1], r[2], mech, r[3]); });
+      });
+    });
+  }
+
+  /* ---------- section builders ---------- */
+  function buildOverview(d) {
+    var nodes = [tierPara(d.overview)];
+    if (d.inheritance) nodes.push(h('dl', { class: 'fact-row' }, [h('dt', { text: 'Inheritance' }), h('dd', { text: d.inheritance })]));
+    nodes.push(h('h4', { class: 'sub', text: 'Symptoms' }));
+    nodes.push(tierPara(d.symptomsSummary));
+    if (d.symptoms.length) {
+      nodes.push(h('ul', { class: 'symptom-list' }, d.symptoms.map(function (s) {
+        var tag = s.tier ? badge(s.tier) : (s.label ? neutralBadge(s.label) : null);
+        return h('li', null, [h('span', { text: s.text }), tag]);
+      })));
+      if (d.symptomsMore) nodes.push(h('p', { class: 'src', text: 'Showing ' + d.symptoms.length + ' of ' + d.symptomTotal + ' annotated features.' }));
+    }
+    if (d.generated) nodes.push(srcNote('Overview text comes from the Open Targets disease record, and symptoms come from Human Phenotype Ontology annotations.', 'https://platform.opentargets.org/disease/' + encodeURIComponent(d.id), 'Open this disease in Open Targets'));
+    return section('overview', 'Overview', null, nodes);
+  }
+
+  function geneCard(g) {
+    var facts = [];
+    if (g.name) facts.push(h('div', null, [h('dt', { text: 'Gene name' }), h('dd', { text: g.name })]));
+    if (g.inheritance) facts.push(h('div', null, [h('dt', { text: 'Inheritance' }), h('dd', { text: g.inheritance })]));
+    if (g.penetrance) facts.push(h('div', null, [h('dt', { text: 'Penetrance' }), h('dd', { text: g.penetrance })]));
+    if (typeof g.score === 'number') facts.push(h('div', null, [h('dt', { text: 'Association score' }), h('dd', { text: g.score.toFixed(2) + ' of 1' })]));
+    var badgeNode = g.tier ? badge(g.tier) : (g.label ? neutralBadge(g.label) : null);
+    var kids = [
+      h('div', { class: 'gene-head' }, [h('h4', { class: 'gene-symbol', text: g.symbol }), badgeNode]),
+      h('dl', { class: 'gene-facts' }, facts)
+    ];
+    if (g.variants && g.variants.length) {
+      kids.push(h('p', { class: 'label', text: 'Variant types observed' }));
+      kids.push(h('div', { class: 'tags' }, g.variants.map(function (v) { return h('span', { class: 'tag', text: v }); })));
+    }
+    if (g.clinvar) {
+      var p = h('p', { class: 'label' });
+      p.appendChild(h('a', { href: 'https://www.ncbi.nlm.nih.gov/clinvar/?term=' + encodeURIComponent(g.symbol + '[gene]'), target: '_blank', rel: 'noopener noreferrer', text: 'Browse ' + g.symbol + ' variants in ClinVar' }));
+      kids.push(p);
+    }
+    return h('article', { class: 'gene-card' }, kids);
+  }
+  function buildGenetics(d) {
+    var body;
+    if (d.errors && d.errors.genes) body = [msgP('Gene data could not be loaded from Open Targets right now.')];
+    else if (!d.genes.length) body = [msgP('No gene associations are listed for ' + d.name + ' in Open Targets.')];
+    else body = [h('div', { class: 'gene-grid' }, d.genes.map(geneCard))];
+    if (d.generated && d.genes.length) body.push(srcNote('Source: Open Targets target-disease associations.', null, ''));
+    return section('genetics', 'Genetic Causes',
+      d.generated ? 'These genes have the strongest evidence of a link to this disease in Open Targets. A link in the database does not prove that a gene causes the disease.' : null, body);
+  }
+
+  function buildEngineering(d) {
+    var items = d.engineering.map(function (e) {
+      var left = h('div', null, [
+        h('p', { class: 'eng-domain' + (e.domain === 'Open problem' ? ' open' : ''), text: e.domain }),
+        e.tier ? badge(e.tier) : neutralBadge(e.label || 'Database')
+      ]);
+      var right = h('div', null, [h('h4', { text: e.title }), tierPara(e.body, '')]);
+      return h('article', { class: 'eng-item' }, [left, right]);
+    });
+    var s = section('engineering', null, null, [h('div', { class: 'eng-list' }, items)]);
+    s.setAttribute('aria-label', 'Diagnostics and therapy design');
+    return s;
+  }
+
+  function treatmentTable(rows, lastHead, cellFor) {
+    var thead = h('thead', null, [h('tr', null, [h('th', { text: 'Treatment' }), h('th', { text: 'How it works' }), h('th', { text: lastHead })])]);
+    var tbody = h('tbody', null, rows.map(function (r) {
+      return h('tr', null, [h('td', { class: 'name', text: r.name }), h('td', { text: r.how }), cellFor(r)]);
+    }));
+    return h('div', { class: 'table-scroll' }, [h('table', null, [thead, tbody])]);
+  }
+  function buildTreatments(d) {
+    var errNote = 'Treatment data could not be loaded from Open Targets right now.';
+    var none = 'None are listed for this disease in the database.';
+    var currentNode = d.errors && d.errors.drugs ? h('p', { class: 'current-desc', text: errNote })
+      : d.current.length ? treatmentTable(d.current, d.generated ? 'Status' : 'Approved', function (r) { return h('td', { text: r.year || r.statusText || '' }); })
+      : h('p', { class: 'current-desc', text: none });
+    var emergingNode = d.errors && d.errors.drugs ? h('p', { class: 'current-desc', text: errNote })
+      : d.emerging.length ? treatmentTable(d.emerging, 'Status', function (r) { return h('td', null, [warning('Investigational'), h('p', { class: 'stage', text: r.stage })]); })
+      : h('p', { class: 'current-desc', text: none });
+    var block = h('div', { class: 'emerging-block' }, [
+      h('div', { class: 'emerging-head' }, [h('h4', { text: 'Emerging therapies' }), warning('Everything below is investigational')]),
+      h('p', { text: 'These are in development or early trials. They are not standard care, and entering trials does not guarantee approval.' }),
+      emergingNode
+    ]);
+    var nodes = [
+      h('h4', { class: 'sub', text: 'Current treatments', style: 'margin-top:0' }),
+      h('p', { class: 'current-desc', text: 'Approved medicines listed for this disease.' }),
+      currentNode
+    ];
+    if (d.generated && d.approvedTotal > d.current.length) nodes.push(h('p', { class: 'src', text: 'Showing ' + d.current.length + ' of ' + d.approvedTotal + ' approved medicines, in alphabetical order.' }));
+    nodes.push(block);
+    if (d.generated && d.investigationalTotal > d.emerging.length) nodes.push(h('p', { class: 'src', text: 'Showing ' + d.emerging.length + ' of ' + d.investigationalTotal + ' investigational candidates, furthest along first.' }));
+    if (d.generated) nodes.push(srcNote('Source: Open Targets drug and clinical candidate records. A medicine being listed for a disease does not mean it suits any one patient.', null, ''));
+    return section('treatments', 'Treatments', null, nodes);
+  }
+
+  /* Clinical trials: live from ClinicalTrials.gov for the disease on the page, or any condition typed in. */
+  var TRIAL_STATUS = {
+    RECRUITING: ['Recruiting', 'open'], NOT_YET_RECRUITING: ['Not yet recruiting', 'open'], ENROLLING_BY_INVITATION: ['Enrolling by invitation', 'open'],
+    ACTIVE_NOT_RECRUITING: ['Active, not recruiting', 'active'], COMPLETED: ['Completed', 'done'], SUSPENDED: ['Suspended', 'stopped'],
+    TERMINATED: ['Terminated', 'stopped'], WITHDRAWN: ['Withdrawn', 'stopped'], UNKNOWN: ['Status unknown', 'done']
+  };
+  var TRIAL_PHASE = { EARLY_PHASE1: 'Early phase 1', PHASE1: 'Phase 1', PHASE2: 'Phase 2', PHASE3: 'Phase 3', PHASE4: 'Phase 4', NA: 'Phase not applicable' };
+  var SEX_TEXT = { ALL: 'all sexes', FEMALE: 'female participants only', MALE: 'male participants only' };
+  var CT_FIELDS = 'NCTId,BriefTitle,OverallStatus,Phase,MinimumAge,MaximumAge,Sex,LeadSponsorName,Condition';
+  var STATUS_CHIPS = [
+    { label: 'All', value: '' }, { label: 'Recruiting', value: 'RECRUITING' }, { label: 'Not yet recruiting', value: 'NOT_YET_RECRUITING' },
+    { label: 'Active, not recruiting', value: 'ACTIVE_NOT_RECRUITING' }, { label: 'Completed', value: 'COMPLETED' }
+  ];
+  function registryUrl(term) { return 'https://clinicaltrials.gov/search?cond=' + encodeURIComponent(term); }
+
+  function studyCard(s) {
+    var p = s.protocolSection || {};
+    var ident = p.identificationModule || {}, stat = p.statusModule || {}, design = p.designModule || {}, elig = p.eligibilityModule || {};
+    var sponsor = (p.sponsorCollaboratorsModule || {}).leadSponsor || {};
+    var conds = (p.conditionsModule || {}).conditions || [];
+    var code = stat.overallStatus || 'UNKNOWN';
+    var st = TRIAL_STATUS[code] || [code.replace(/_/g, ' ').toLowerCase(), 'done'];
+    var phases = (design.phases || []).map(function (x) { return TRIAL_PHASE[x] || x; });
+    var meta = [phases.join(' and '), sponsor.name].filter(Boolean).join(', ');
+    var age;
+    if (elig.minimumAge && elig.maximumAge) age = 'Ages ' + elig.minimumAge + ' to ' + elig.maximumAge;
+    else if (elig.minimumAge) age = 'Ages ' + elig.minimumAge + ' and older';
+    else if (elig.maximumAge) age = 'Ages up to ' + elig.maximumAge;
+    else age = 'Age not listed';
+    if (SEX_TEXT[elig.sex]) age += ', ' + SEX_TEXT[elig.sex];
+    var kids = [
+      h('div', { class: 'trial-top' }, [h('span', { class: 'trial-id', text: ident.nctId || '' }), h('span', { class: 'trial-status ' + st[1], text: st[0] })]),
+      h('h4', { text: ident.briefTitle || 'Untitled study' }),
+      meta ? h('p', { class: 'phase', text: meta }) : null,
+      conds.length ? h('p', { class: 'elig', text: 'Conditions: ' + conds.slice(0, 3).join(', ') }) : null,
+      h('p', { class: 'elig', text: age + '.' })
+    ];
+    if (ident.nctId) kids.push(h('a', { class: 'trial-link', href: 'https://clinicaltrials.gov/study/' + encodeURIComponent(ident.nctId), target: '_blank', rel: 'noopener noreferrer', text: 'View on ClinicalTrials.gov' }));
+    return h('article', { class: 'trial' }, kids);
+  }
+
+  function buildTrials(d) {
+    var state = { term: d.trialTerm, status: '', token: null, shown: 0, req: 0 };
+    var input = h('input', { id: 'trialTerm', type: 'search', autocomplete: 'off', placeholder: 'For example: cystic fibrosis' });
+    input.value = state.term;
+    var form = h('form', { class: 'trial-search', role: 'search' }, [
+      h('label', { for: 'trialTerm', text: 'Search trials for any condition' }),
+      h('div', { class: 'row' }, [input, h('button', { class: 'btn-solid', type: 'submit', text: 'Search' })])
+    ]);
+    var bar = h('div', { class: 'filters', role: 'group', 'aria-label': 'Filter by trial status' });
+    var info = h('p', { class: 'trial-info', 'aria-live': 'polite' });
+    var grid = h('div', { class: 'trial-grid' });
+    var moreBtn = h('button', { class: 'more-btn', type: 'button', text: 'Show more studies' });
+    var more = h('div', { class: 'more' }, [moreBtn]);
+    more.hidden = true;
+    var note = h('p', { class: 'trial-note', text: 'A listing in the registry is not an endorsement, and it does not mean a treatment works or is safe.' });
+
+    function message(text, withLink) {
+      var m = h('p', { class: 'empty' });
+      m.appendChild(document.createTextNode(text));
+      if (withLink) {
+        m.appendChild(document.createTextNode(' '));
+        m.appendChild(h('a', { href: registryUrl(state.term), target: '_blank', rel: 'noopener noreferrer', text: 'Search the registry directly' }));
+      }
+      return m;
+    }
+    function load(append) {
+      var mine = ++state.req;
+      if (append) { moreBtn.disabled = true; } else {
+        grid.textContent = ''; grid.appendChild(message('Loading studies from ClinicalTrials.gov.'));
+        more.hidden = true; info.textContent = ''; state.shown = 0; state.token = null;
+      }
+      var q = new URLSearchParams({ 'query.cond': state.term, pageSize: '12', countTotal: 'true', fields: CT_FIELDS });
+      if (state.status) q.set('filter.overallStatus', state.status);
+      if (append && state.token) q.set('pageToken', state.token);
+      fetch(CT_URL + '?' + q.toString(), { headers: { Accept: 'application/json' } })
+        .then(function (res) { if (!res.ok) throw httpError(res.status); return res.json(); })
+        .then(function (data) {
+          if (mine !== state.req) return;
+          var studies = data.studies || [];
+          if (!append) grid.textContent = '';
+          studies.forEach(function (s) { grid.appendChild(studyCard(s)); });
+          state.shown += studies.length;
+          state.token = data.nextPageToken || null;
+          more.hidden = !state.token; moreBtn.disabled = false;
+          if (!state.shown) {
+            grid.appendChild(message('No studies found for \u201C' + state.term + '\u201D with this filter.', true));
+            info.textContent = '';
+          } else {
+            info.textContent = 'Showing ' + state.shown + (typeof data.totalCount === 'number' ? ' of ' + data.totalCount : '') + ' studies for \u201C' + state.term + '\u201D from ClinicalTrials.gov.';
+          }
+        })
+        .catch(function (err) {
+          if (mine !== state.req) return;
+          moreBtn.disabled = false;
+          if (!append) grid.textContent = '';
+          grid.appendChild(message(failText(err, 'ClinicalTrials.gov'), true));
+          info.textContent = '';
+        });
+    }
+    STATUS_CHIPS.forEach(function (c) {
+      var b = h('button', { type: 'button', 'aria-pressed': String(c.value === state.status), text: c.label });
+      b.addEventListener('click', function () {
+        state.status = c.value;
+        Array.prototype.forEach.call(bar.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        load(false);
+      });
+      bar.appendChild(b);
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var term = input.value.trim();
+      if (!term) return;
+      state.term = term; load(false);
+    });
+    moreBtn.addEventListener('click', function () { load(true); });
+    load(false);
+    return section('clinical-trials', 'Clinical Trials',
+      'Live listings from ClinicalTrials.gov, the US registry of clinical studies. Search any condition and filter by status.',
+      [form, bar, info, grid, more, note]);
+  }
+
+  function buildTimeline(d) {
+    var body;
+    if (d.errors && d.errors.papers) body = [msgP('Publication data could not be loaded from Europe PMC right now.')];
+    else if (!d.timeline.length) body = [msgP('No papers with ' + d.name + ' in the title were found in Europe PMC.')];
+    else {
+      var scroller = h('div', { class: 'tl-scroll', id: 'tlScroll' }, d.timeline.map(function (e) {
+        var kids = [
+          h('p', { class: 'tl-year', text: e.year }),
+          h('div', { class: 'tl-rail' }, [h('span', { class: e.sig })]),
+          h('h4', { text: e.title }),
+          tierPara(e.summary, '')
+        ];
+        if (e.url) kids.push(h('a', { class: 'trial-link', href: e.url, target: '_blank', rel: 'noopener noreferrer', text: 'Read the paper' }));
+        return h('div', { class: 'tl-event' }, kids);
+      }));
+      var earlier = h('button', { type: 'button', text: 'Earlier' });
+      var later = h('button', { type: 'button', text: 'Later' });
+      earlier.addEventListener('click', function () { scroller.scrollBy({ left: -280, behavior: 'smooth' }); });
+      later.addEventListener('click', function () { scroller.scrollBy({ left: 280, behavior: 'smooth' }); });
+      body = [scroller, h('div', { class: 'tl-nav' }, [earlier, later])];
+    }
+    return section('timeline', 'Research Timeline',
+      d.generated ? 'Papers in Europe PMC with this disease named in the title: the earliest match and the most cited. This is a publication record, and it is not a list of confirmed milestones.' : null, body);
+  }
+
+  /* ---------- reading-level dial ---------- */
+  var currentTier = 'high_school';
+  var dial = document.getElementById('dial');
+  var dialFill = document.getElementById('dialFill');
+
+  TIERS.forEach(function (t) {
+    var b = h('button', { type: 'button', role: 'radio', 'data-tier': t.value, title: t.label }, [
+      h('span', { class: 'short', text: t.short }), h('span', { class: 'full', text: t.label })
+    ]);
+    b.addEventListener('click', function () { setTier(t.value); });
+    b.addEventListener('keydown', function (ev) {
+      var i = TIERS.findIndex(function (x) { return x.value === currentTier; });
+      if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') i = Math.min(i + 1, TIERS.length - 1);
+      else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') i = Math.max(i - 1, 0);
+      else return;
+      ev.preventDefault();
+      setTier(TIERS[i].value);
+      dial.querySelector('[data-tier="' + TIERS[i].value + '"]').focus();
+    });
+    dial.appendChild(b);
+  });
+  function paintDial() {
+    var idx = TIERS.findIndex(function (t) { return t.value === currentTier; });
+    dialFill.style.transform = 'translateX(' + (idx * 100) + '%)';
+    Array.prototype.forEach.call(dial.querySelectorAll('button'), function (b) {
+      var on = b.getAttribute('data-tier') === currentTier;
+      b.setAttribute('aria-checked', String(on));
+      b.tabIndex = on ? 0 : -1;
+    });
+  }
+  /* Text length changes with the level, so keeping window.scrollY would drop the reader
+     into a different paragraph. Find the first element below the sticky header, switch the
+     text, and scroll by however far that same element moved. */
+  function setTier(next) {
+    if (next === currentTier) return;
+    var headerH = document.querySelector('.site-header').offsetHeight;
+    var candidates = document.querySelectorAll('#sections h3, #sections h4, #sections p, #sections li, #sections article, #sections tr');
+    var anchor = null, before = 0;
+    for (var i = 0; i < candidates.length; i++) {
+      var r = candidates[i].getBoundingClientRect();
+      if (r.bottom > headerH + 4) { anchor = candidates[i]; before = r.top; break; }
+    }
+    currentTier = next;
+    document.body.setAttribute('data-tier', next);
+    tiered.forEach(function (t) { t.el.textContent = t.texts[next]; });
+    paintDial();
+    if (anchor) window.scrollBy(0, anchor.getBoundingClientRect().top - before);
+  }
+
+  /* ---------- page assembly ---------- */
+  var titleBox = document.getElementById('diseaseTitle');
+  var sectionsBox = document.getElementById('sections');
+  var currentDisease = null;
+  var loadReq = 0;
+
+  function renderDisease(d) {
+    currentDisease = d;
+    tiered.length = 0;
+    titleBox.textContent = '';
+    sectionsBox.textContent = '';
+    titleBox.appendChild(h('h2', { text: d.title || d.name }));
+    if (d.aliases && d.aliases.length) titleBox.appendChild(h('p', { text: 'Also called ' + d.aliases.join(' or ') }));
+    titleBox.appendChild(h('p', { class: 'source-note', text: d.generated
+      ? 'Assembled automatically from public databases. The wording comes from fixed templates, and nothing here is clinically reviewed.'
+      : 'Hand-written example page. It has not been clinically reviewed.' }));
+    [buildOverview(d), buildGenetics(d), buildEngineering(d), buildTreatments(d), buildTrials(d), buildTimeline(d)].forEach(function (s) { sectionsBox.appendChild(s); });
+    tiered.forEach(function (t) { t.el.textContent = t.texts[currentTier]; });
+    document.getElementById('reviewNote').textContent = d.generated
+      ? 'Assembled from public databases and not clinically reviewed. Trial listings come live from ClinicalTrials.gov.'
+      : 'Disease text is sample content and not yet clinically reviewed. Trial listings come live from ClinicalTrials.gov.';
+    document.getElementById('dialogDisease').textContent = d.title || d.name;
+    document.title = (d.title || d.name) + ' | RareBridge AI';
+  }
+
+  function showStatus(text, retryId) {
+    titleBox.textContent = '';
+    sectionsBox.textContent = '';
+    var m = h('p', { class: 'empty' });
+    m.appendChild(document.createTextNode(text));
+    if (retryId) {
+      m.appendChild(document.createTextNode(' '));
+      var b = h('button', { type: 'button', class: 'more-btn', text: 'Try again' });
+      b.addEventListener('click', function () { loadDisease(retryId); });
+      m.appendChild(b);
+    }
+    sectionsBox.appendChild(m);
+  }
+
+  function loadDisease(id) {
+    var mine = ++loadReq;
+    showStatus('Loading this disease from public databases.');
+    titleBox.scrollIntoView();
+    fetchDisease(id).then(function (d) {
+      if (mine !== loadReq) return;
+      renderDisease(d.curated ? FABRY : d);
+      titleBox.scrollIntoView();
+    }).catch(function (err) {
+      if (mine !== loadReq) return;
+      showStatus('That disease could not be loaded. ' + failText(err, 'the disease database'), id);
+    });
+  }
+
+  function route() {
+    var id = new URLSearchParams(location.search).get('disease');
+    if (!id) { renderDisease(FABRY); return; }
+    loadDisease(id);
+  }
+  window.addEventListener('popstate', route);
+
+  /* ---------- disease search ---------- */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var list = document.getElementById('searchList');
+  var note = document.getElementById('searchNote');
+  var suggestions = [], active = -1, searchReq = 0, timer = null;
+
+  function hideList() { list.hidden = true; list.textContent = ''; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; }
+  function paintActive() {
+    Array.prototype.forEach.call(list.children, function (li, i) { li.setAttribute('aria-selected', String(i === active)); });
+    if (active >= 0) input.setAttribute('aria-activedescendant', 'sugg' + active); else input.removeAttribute('aria-activedescendant');
+  }
+  function openHit(hit) {
+    input.value = hit.name;
+    hideList();
+    note.textContent = '';
+    history.pushState({}, '', '?disease=' + encodeURIComponent(hit.id));
+    loadDisease(hit.id);
+  }
+  function showList(hits) {
+    suggestions = hits; list.textContent = ''; active = -1;
+    hits.forEach(function (hit, i) {
+      var li = h('li', { role: 'option', id: 'sugg' + i, 'aria-selected': 'false' }, [h('span', { class: 's-name', text: hit.name })]);
+      if (hit.description) li.appendChild(h('span', { class: 's-desc', text: truncate(hit.description, 110) }));
+      li.addEventListener('mousedown', function (e) { e.preventDefault(); openHit(hit); });
+      list.appendChild(li);
+    });
+    list.hidden = !hits.length;
+    input.setAttribute('aria-expanded', String(!!hits.length));
+  }
+  function runSearch(q, openFirst) {
+    var mine = ++searchReq;
+    note.textContent = 'Searching Open Targets.';
+    return otQuery(Q_SEARCH, { q: q }).then(function (data) {
+      if (mine !== searchReq) return;
+      var hits = (data.search && data.search.hits) || [];
+      note.textContent = hits.length ? '' : 'No diseases found for \u201C' + q + '\u201D. Try another spelling or a more general name.';
+      if (openFirst && hits.length) { openHit(hits[0]); return; }
+      showList(hits);
+    }).catch(function (err) {
+      if (mine !== searchReq) return;
+      hideList();
+      note.textContent = failText(err, 'the disease database');
+    });
+  }
+  input.addEventListener('input', function () {
+    clearTimeout(timer);
+    var q = input.value.trim();
+    if (q.length < 2) { searchReq++; hideList(); note.textContent = ''; return; }
+    timer = setTimeout(function () { runSearch(q, false); }, 250);
+  });
+  input.addEventListener('keydown', function (e) {
+    if (list.hidden || !suggestions.length) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); active = (active + 1) % suggestions.length; paintActive(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); active = (active - 1 + suggestions.length) % suggestions.length; paintActive(); }
+    else if (e.key === 'Escape') { hideList(); }
+  });
+  input.addEventListener('blur', function () { setTimeout(hideList, 150); });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearTimeout(timer);
+    var q = input.value.trim();
+    if (!q) return;
+    if (active >= 0 && suggestions[active]) { openHit(suggestions[active]); return; }
+    runSearch(q, true);
+  });
+  document.getElementById('sampleLink').addEventListener('click', function (e) {
+    e.preventDefault();
+    loadReq++;
+    history.pushState({}, '', location.pathname);
+    renderDisease(FABRY);
+    titleBox.scrollIntoView();
+  });
+  document.getElementById('headerSearch').addEventListener('click', function () { setTimeout(function () { input.focus(); }, 0); });
+
+  /* ---------- correction dialog ---------- */
+  var dlg = document.getElementById('correctionDialog');
+  var cform = document.getElementById('correctionForm');
+  var done = document.getElementById('correctionDone');
+  var select = document.getElementById('correctionSection');
+  SECTION_NAMES.forEach(function (n) { select.appendChild(h('option', { text: n })); });
+  function openDialog() {
+    cform.hidden = false; done.hidden = true; cform.reset();
+    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  function closeDialog() { if (typeof dlg.close === 'function') dlg.close(); else dlg.removeAttribute('open'); }
+  function showDone(title, msg) {
+    document.getElementById('doneTitle').textContent = title;
+    document.getElementById('doneMsg').textContent = msg;
+    cform.hidden = true; done.hidden = false;
+  }
+  document.getElementById('openCorrection').addEventListener('click', openDialog);
+  document.getElementById('cancelCorrection').addEventListener('click', closeDialog);
+  document.getElementById('closeCorrection').addEventListener('click', closeDialog);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) closeDialog(); });
+  cform.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!CORRECTION_ENDPOINT) {
+      showDone('Nothing was sent', 'This demo has no review queue connected yet. Set CORRECTION_ENDPOINT in the page script to send corrections somewhere.');
+      return;
+    }
+    var payload = {
+      disease: currentDisease ? (currentDisease.title || currentDisease.name) : '',
+      section: select.value,
+      issue: document.getElementById('correctionText').value,
+      source: document.getElementById('correctionSource').value
+    };
+    fetch(CORRECTION_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) })
+      .then(function (res) {
+        if (!res.ok) throw new Error('bad status');
+        showDone('Sent to the review queue', 'A reviewer will check this before anything on the page changes.');
+      })
+      .catch(function () {
+        showDone('That did not send', 'The review queue could not be reached. Please try again in a little while.');
+      });
+  });
+
+  paintDial();
+  route();
+})();
+</script>
+</body>
+</html>
