@@ -24,7 +24,7 @@ kidney|kidneys|renal	riñ|renal|nefr	肾	गुर्द|किडनी|वृ�
 liver|hepatic	hígado|hep[aá]t	肝	यकृत|लिवर|जिगर|हेपेटि|हेपैटि	كبد	লিভার|যকৃত|যকৃৎ|হেপাটি
 spleen	bazo|espl	脾	तिल्ली|प्लीहा|स्प्लीन	طحال	প্লীহা|প্লিহা|স্প্লিন
 lung|lungs|pulmonary	pulm	肺	फेफड़|फुफ्फुस|पल्मोनरी|पल्मनरी	رئ	ফুসফুস|পালমোনারি
-brain|cerebral	cerebr|encef	脑	मस्तिष्क|दिमाग|ब्रेन|सेरेब्र	دماغ|مخ	মস্তিষ্ক|ব্রেন|সেরিব্র|মগজ
+brain|cerebral	cerebr|encef|cerebelo	脑	मस्तिष्क|दिमाग|ब्रेन|सेरेब्र	دماغ|مخ	মস্তিষ্ক|ব্রেন|সেরিব্র|মগজ
 stomach|gastric	est[oó]mago|gástric|gastr	胃	पेट|आमाशय|गैस्ट्रि|जठर	معدة|المعدي|معدي	পাকস্থলী|পেট|গ্যাস্ট্রি|পাকস্থলি
 colon	colon|cólic	结肠	कोलन|कोलोन|बृहदान्त्र|बड़ी आंत|आंत	قولون	কোলন|বৃহদান্ত্র
 rectum|rectal	rect	直肠	मलाशय|रेक्टम|रेक्टल|गुदा	مستقيم	মলদ্বার|মলাশয়|রেক্টাম|রেকটাম|রেক্টাল
@@ -33,16 +33,16 @@ bladder	vejiga|vesic|bilia|vesíc	膀胱|胆囊	मूत्राशय|ब्�
 prostate|prostatic	pr[oó]st	前列腺	प्रोस्टेट|पौरुष	بروستات	প্রোস্টেট
 ovary|ovarian|ovaries	ov[aá]ri	卵巢	अंडाशय|ओवेरि|डिम्बग्रंथि|डिंबग्रंथि|ओवरी	مبيض|المبايض|مبايض	ডিম্বাশয়|ওভারি
 uterus|uterine|womb	útero|uterin|matriz|endometr	子宫	गर्भाशय|यूटेरा|यूटेरि	رحم	জরায়ু|গর্ভাশয়
-breast	mama|seno	乳	स्तन|ब्रेस्ट	ثدي	স্তন|ব্রেস্ট
+breast	mama|seno|pecho	乳	स्तन|ब्रेस्ट	ثدي	স্তন|ব্রেস্ট
 testis|testicular|testicle	test[ií]cul	睾丸	वृषण|अंडकोष|टेस्टि	خصي	অণ্ডকোষ|টেস্টি|শুক্রাশয়|অন্ডকোষ
 thyroid	tiroid	甲状	थायरॉ|थायरो|थाइरो|थाइरॉ|थायरा|थाइरा	درقية|الدرقي	থাইরয়েড|থাইরয়েড
 adrenal	suprarrenal|adren	肾上腺	अधिवृक्क|एड्रेनल|एड्रिनल	كظر	অ্যাড্রেনাল|এড্রেনাল|অধিবৃক্ক
 skin	piel|cutáne	皮	त्वचा|चर्म|स्किन	جلد	ত্বক|চামড়া|চর্ম|ত্বকে
 bone|bones	óse|hues	骨	हड्डी|हड्डि|अस्थि|बोन	عظم|عظام	হাড়|অস্থি|হাড়
 muscle|muscles	m[uú]scul	肌	मांसपेशी|मांसपेशि|पेशी|पेशि	عضل	পেশি|পেশী|মাংসপেশ
-eye|eyes	ojo|ocular|oftalm	眼	आंख|आँख|नेत्र	عين|عيون|العينين|العيني	চোখ|চক্ষু|নেত্র
+eye|eyes	ojo|ocular|oftalm|simple vista|visual	眼	आंख|आँख|नेत्र	عين|عيون|العينين|العيني	চোখ|চক্ষু|নেত্র
 ear|ears	o[ií]do|orej|ótic	耳	कान|कर्ण	أذن|الأذنين|آذان	কান|কর্ণ
-blood(?! pressure)	sangu|sangre|hem	血	रक्त|खून|ब्लड	دم	রক্ত|ব্লাড
+blood(?! pressure)	sangu|sangre|hem|globul	血	रक्त|खून|ब्लड	دم	রক্ত|ব্লাড
 bite	mordedura|picadura	咬	काट	عض|لدغ	কামড়|কামড়
 infection|infections	infec	感染	संक्रम|इन्फेक्शन	عدوى|العدو|التهاب|إصاب	সংক্রম|ইনফেকশন
 virus|viral	vir	病毒	वायर|विषाणु	فيروس|حمة	ভাইরা|ভাইরাস
@@ -70,13 +70,13 @@ bleeding|hemorrhage|haemorrhage	sangr|hemorr	血	रक्तस्राव|ख
 hearing	audi|oi|sord|hipoac	听	श्रवण|सुन|बहरा	سمع	শ্রবণ|শোন|শুন|বধির
 speech	habla|lenguaje|discurso|verbal	语|言|讲	भाषण|बोल|वाणी|भाषा|वाक्|वाक	كلام|نطق|التحدث|الكلام|النطق	কথা|বক্তৃতা|বাক|ভাষা|বক্তব্য|স্পিচ
 foot|feet	pie|pod	足|脚	पैर|पाँव|पांव|फुट	قدم	পা|ফুট
-(?<!other )hands?(?!.sided)	mano|manual	手	हाथ|हैंड	يد|اليد|أيدي	হাত|হ্যান্ড
+(?<!other )(?<!\()hands?(?!.sided)	mano|manual	手	हाथ|हैंड	يد|اليد|أيدي	হাত|হ্যান্ড
 orbit|orbits|orbital	órbita|orbit	眶	नेत्र कोटर|नेत्र|कोटर|ऑर्बिट|कक्षीय	حجاج العين|حجاج|محجر	অক্ষিকোটর|অক্ষি|অরবিট|অর্বিট
 abduction	abducción	外展	अपवर्तन|एबडक्शन|बाहर	تبعيد|إبعاد	অ্যাবডাকশন|বাইরে
 adduction	aducción	内收	एडक्शन|अभिवर्तन	تقريب	অ্যাডাকশন|এডাকশন
 cutis laxa	cutis laxa|laxa	皮肤松弛	क्यूटिस लैक्सा|लैक्सा|लक्सा|ढीली	الجلد الرخو|رخو|لاكسا|ارتخاء|مترهل	কিউটিস ল্যাক্সা|ল্যাক্সা|ল্যাকসা|শিথিল
 gait	marcha|andar|camina	步态|行走	चाल	المشي|مشي|المشية|مشية	হাঁটা|হাঁটার|চলন
-stature	estatura|talla	身材|身高|矮小	कद|क़द|ऊंचाई|ऊँचाई	قامة	উচ্চতা|খাটো|খর্ব|আকৃতি|আকার
+stature	estatura|talla|altura|corta	身材|身高|矮小	कद|क़द|ऊंचाई|ऊँचाई	قامة	উচ্চতা|খাটো|খর্ব|আকৃতি|আকার
 arrest	detención|paro|parada|interrupción	停滞|阻滞|停止|骤停|停搏	रुकना|रोक|रुक|अरेस्ट	توقف	বন্ধ|থেমে|থামা|অ্যারেস্ট
 cone-rod|rod-cone	conos y bastones|bastones|conos y bastones|bastones|cono|bastón	视锥视杆|视锥|视杆|锥杆|杆锥	कोन-रॉड|रॉड	المخاريط والعصي|عصي|العصي|عصوي	কোন-রড|রড
 germ cell|germ cells	germinal	生殖细胞	जर्म सेल|जर्म|जनन|रोगाणु कोशिका	الخلايا الجنسية|الجنسية|الجرثومية|المنتشة|الجنسي|الجرثومي	জার্ম সেল|জার্ম|জনন|জীবাণু কোষ
@@ -89,23 +89,23 @@ limb|limbs	extremidad|miembro|cintura	肢	अंग|हाथ-पैर|लि�
 girdle	cintur	带	गर्डल|मेखला	حزام	গার্ডল|বন্ধনী
 storage	almacenamiento|depósito|acumulaci|tesaurismosis	贮积|积|贮|储	भंडारण|स्टोरेज|संचय	تخزين|اختزان|خزن	স্টোরেজ|সঞ্চয়|জমা
 pupil|pupils|pupillary	pupil	瞳	पुतली|पुतलि|प्यूपिल	حدقة|الحدقة|حدقي	চোখের মণি|মণি|মনি|পিউপিল|তারারন্ধ্র
-calf|calves	pantorrill	小腿|腓肠	पिंडली|पिंडलि|बछड़	ربلة|الساق|ساق|عجل|العجول|عجول	পায়ের গুল|গুল|কাফ|পায়ের ডিম|বাছুর
+calf|calves	pantorrill|terner	小腿|腓肠	पिंडली|पिंडलि|बछड़	ربلة|الساق|ساق|عجل|العجول|عجول	পায়ের গুল|গুল|কাফ|পায়ের ডিম|বাছুর
 sole|soles|plantar	planta|solo|único	足底|跖|脚底|脚掌|掌跖|唯一	तलव|प्लांटर|एकमात्र|तलुव|तल	أخمص|باطن|الوحيد|راحي	পায়ের তল|তল|প্ল্যান্টার|তালু|একমাত্র
 gum|gums|gingival	enc[ií]a|gingiv	牙龈|龈|树胶肿	मसूड़|जिंजाइव|जिंजिव|गिंगिव	لثة|اللثة|لثو	মাড়ি|মাড়ি|জিঞ্জিভ|জিনজিভ|গিনজিভ
 jaw|jaws|mandible|mandibular	mand[ií]b|maxilar	颌|下颚|颚	जबड़|जबड़|मैंडिबुल|मैंडिब	فك|الفك	চোয়াল|চোয়াল|ম্যান্ডিব
-joint|joints	articul	关节	जोड़|जोड़|संधि	مفصل|مفاصل	জয়েন্ট|জয়েন্ট|সন্ধি|গাঁট|অস্থিসন্ধি
+joints?(?! committee)	articul|junta	关节	जोड़|जोड़|संधि	مفصل|مفاصل	জয়েন্ট|জয়েন্ট|সন্ধি|গাঁট|অস্থিসন্ধি
 contracture|contractures	contractur	挛缩	संकुचन|कॉन्ट्रैक्चर|कॉन्ट्रेक्चर|सिकुड़|अकड़	تقفع|انكماش|تقلص|تيبس	সংকোচন|কনট্রাকচার|কন্ট্রাকচার|সঙ্কোচন
 spinal	espina|medul|raquíd|vertebr	脊	रीढ़|रीढ़|स्पाइनल|मेरु	شوكي|الشوكي|فقري|الفقري|نخاع	মেরুদণ্ড|মেরুদন্ড|স্পাইনাল|মেরু
 blood vessel|blood vessels|vessel|vessels	vaso|vascular	血管|管	रक्त वाहिका|वाहिका|वाहिनि|वाहिनी|नलिका|नसों	أوعية|وعاء|الوعاء	রক্তনালী|রক্তনাল|রক্তবাহী|নালী|শিরা|ধমনী
 salivary	saliv	唾液|涎	लार	لعاب	লালা
 aortic|aorta	aort|aórt	主动脉	महाधमनी|एओर्ट|एऑर्ट	أبهر|الأبهر|أورط	মহাধমনী|অ্যাওর্ট|অ্যাওর্টা|এওর্ট|মহাধমনি|এওরট|অ্যাওরট
 artery|arteries|arterial	arteri	动脉	धमनी|धमनि|आर्टर	شريان|شرايين	ধমনী|ধমনি|আর্টারি|আর্টেরি
-vein|veins|venous	ven[aoe]	静脉	शिरा|नस|वेनस|शिर	وريد|أوردة	শিরা|ভেনাস
+vein|veins|venous	ven[aoe]|veno	静脉	शिरा|नस|वेनस|शिर	وريد|أوردة	শিরা|ভেনাস
 drug|drugs	f[aá]rmac|medicament|droga	药	दवा|औषध|ड्रग	دواء|أدوية|الأدوية|دوائي|الدوائي	ওষুধ|ঔষধ|ড্রাগ
 cornea|corneal	c[oó]rnea|corneal	角膜	कॉर्निया|कार्निया|कॉर्नियल|कॉर्नि	قرنية|القرنية|قرني	কর্নিয়া|কর্নিয়া
 lens	cristalin|lente	晶状体|晶体|透镜	लेंस	عدسة	লেন্স
 elbow|elbows	codo	肘	कोहनी|कोहनि	كوع|مرفق	কনুই
-rib|ribs	costill|costal	肋	पसली|पसलि|रिब	ضلع|أضلاع|الأضلاع|ضلوع	পাঁজর|রিব
+rib|ribs	costill|costal|toracic	肋	पसली|पसलि|रिब	ضلع|أضلاع|الأضلاع|ضلوع	পাঁজর|রিব
 skull	cráne|crane	颅|头骨	खोपड़|खोपड़|कपाल	جمجمة|قحف	খুলি|মাথার
 gallbladder	vesícula|biliar	胆	पित्ताशय|पित्त	مرارة	পিত্তথলি|পিত্তাশয়|পিত্তকোষ|পিত্তাশয়|গলব্লাডার
 bile|biliary	bili	胆	पित्त	صفرا|مرار	পিত্ত|বিলিয়ারি

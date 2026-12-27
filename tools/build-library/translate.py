@@ -1,11 +1,12 @@
 """Translate condition names, descriptions and symptom names with local translation models.
 
-    python3 translate.py <work folder> <language> <names|symptoms|texts|words> <marian|nbest|hy|parts|shorter> [seconds]
+    python3 translate.py <work folder> <language> <names|symptoms|texts|words> <engine> [seconds]
 
 marian  Helsinki-NLP opus-mt models, converted with ct2-transformers-converter: Spanish and
         Arabic (opus-mt-tc-big, CC-BY-4.0), Hindi and Bengali (opus-mt-tc-bible-big, Apache-2.0)
 nbest   The same models: the first of their ten best answers that passes the checks
 parts   Long names, one finding at a time, for what is left at the end
+template  The descriptions that are one fixed sentence about a condition and a gene
 shorter Descriptions without the sentences that fail, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
         at whatever the others got wrong, this time with the glossary in the request
@@ -57,14 +58,17 @@ words = lambda text: [w for w in re.split(r'[\s\-/,()،.–;:]+', text) if w and
 
 
 SIGNS = {'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'epsilon', 'κ': 'kappa', 'μ': 'micro', 'µ': 'micro', 'æ': 'ae', '≥': 'at least ',
-         '≤': 'at most ', '~': 'about ', '‘': "'", '’': "'", '\ufffd': '', '#': ''}
+         '≤': 'at most ', '~': 'about ', '‘': "'", '’': "'", '\ufffd': '', '#': '', '_': ' '}
 
 
 def tidy(text):
     """The English as the models like it: only signs they can write, and no MeSH-style CAPITAL WORDS."""
     text = re.sub('[\u2010-\u2015]', '-', plain(text))
     text = re.sub('|'.join(SIGNS), lambda m: SIGNS[m[0]], text)
-    return re.sub(r'\b[A-Z]{7,}\b', lambda m: m[0].lower(), text)
+    text = re.sub(r'([ACGT]) ?> ?([ACGT])\b', r'\1 to \2', text)
+    text = re.sub(r'> ?=? ?(?=\d)', 'more than ', re.sub(r'< ?=? ?(?=\d)', 'less than ', text))
+    ordinary = lambda word: len(word) > 5 or any(pattern.fullmatch(word) for pattern, _ in GLOSSARY)
+    return re.sub(r'(?<!\()\b[A-Z]{4,}\b', lambda m: m[0].lower() if ordinary(m[0]) else m[0], text)
 
 
 # Known wrong senses with one right answer ("arrest": arrested by police -> stopped). Whole words only,
@@ -123,9 +127,9 @@ def word_table(rows, lang):
 
 def fill(english, text, lang, table):
     """A translation with known wrong senses repaired and leftover English words filled in."""
+    text = repair(english, text, lang)
     if lang not in ('hi', 'bn', 'ar'):
         return text
-    text = repair(english, text, lang)
     for _ in range(2):  # Twice, for words joined by a hyphen.
         text = LEFTOVER.sub(lambda m: table.get(m[0].lower(), m[0]) if len(m[0]) > 4 else m[0], text)
     if lang == 'ar' and len(leftovers(text, False)) <= max(2, len(words(english)) / 6):
@@ -135,7 +139,7 @@ def fill(english, text, lang, table):
 
 def usable(row, lang):
     """Whether a translation may be published. A shorter one was checked sentence by sentence."""
-    return bool(row['t']) if row['by'] == 'shorter' else not problem(row['e'], row['t'], lang)
+    return bool(row['t']) if row['by'] in ('shorter', 'template') else not problem(row['e'], row['t'], lang)
 
 
 def load(folder, lang):
@@ -153,7 +157,8 @@ SENTENCE = re.compile(r'.+?(?:[.!?](?=\s+[A-Z]|$)|$)')
 
 def shorten(text, limit=420):
     """The first whole sentences of a description, without reference codes."""
-    text = re.sub(r'\s*\[[^\]]*\]|\s*\([^()]*(?:PMID|MIM)[^()]*\)', '', text or '')
+    text = re.sub(r'(?:URL: ?)?https?://\S+', '', text or '')
+    text = re.sub(r'\s*\[[^\]]*\]|\s*\([^()]*(?:PMID|MIM)[^()]*\)', '', text)
     text = re.sub(r'\s+', ' ', text).strip()
     out = ''
     for sentence in SENTENCE.findall(text):
@@ -321,18 +326,55 @@ def parts(folder, lang):
     return run
 
 
+CAUSED = {'es': '{0}, cuando la causa es una mutación en el gen {1}.', 'zh': '由{1}基因突变引起的{0}。', 'hi': '{0}, जिसका कारण {1} जीन में म्यूटेशन (बदलाव) है।',
+          'ar': '{0} بسبب طفرة في الجين {1}.', 'bn': '{0}, যার কারণ {1} জিনে মিউটেশন (পরিবর্তন)।'}
+
+
+def known_names(folder, lang):
+    """Every name that has a translation: by people first, then the checked ones."""
+    people, known = json.load(open(f'{folder}/people.json', encoding='utf8'))[lang], {}
+    for file, part in (('conditions', 'names'), ('symptoms', 'symptoms')):
+        items = json.load(open(f'{folder}/sources/{file}.json', encoding='utf8'))
+        pairs = items.items() if part == 'symptoms' else ((d['id'], d['name']) for d in items)
+        known.update({english.lower(): people[part][id] for id, english in pairs if id in people[part]})
+    for row in load(folder, lang):
+        if usable(row, lang):
+            known.setdefault(row['e'].lower(), row['t'].strip(' .।。'))
+    return known
+
+
+def template(folder, lang):
+    """More than a thousand descriptions are one fixed sentence about a condition and a gene."""
+    known = known_names(folder, lang)
+
+    def one(text):
+        found = re.fullmatch(r'(?:Any|An?) (.+?)(?: \(disease\))? in which the cause of the disease is (?:an? )?(?:mutation|variation|variant)s? in the (\S+) gene\.?', text)
+        name = found and known.get(found[1].lower())
+        return CAUSED[lang].format(name[0].upper() + name[1:], found[2]) if name else ''
+    return lambda batch: [one(text) for text in batch]
+
+
 def shorter(folder, lang):
     """The last resort for a description: only its sentences that pass every check by themselves.
-    The first sentence says what the condition is, so without that one there is no translation."""
-    engine, rows = nbest(lang) if lang in MARIAN else hy(lang), load(folder, lang)
-    table = word_table(rows, lang)
+    The first says what the condition is, so it has to stay, if need be with fewer of its findings."""
+    engine = marian(lang, 4) if lang in MARIAN else hy(lang)
+    table = word_table(load(folder, lang), lang)
+
+    def cuts(sentence):
+        bare = re.sub(r'\s*\([^()]*\)', '', sentence)
+        ends = [m.start() for m in re.finditer(r'[,;] ', bare) if m.start() > 60]
+        return list(dict.fromkeys([sentence, bare] + [bare[:end] + '.' for end in reversed(ends)]))[:9]
 
     def run(batch):
         split = [[x.strip() for x in SENTENCE.findall(text) if x.strip()] for text in batch]
-        unique = list(dict.fromkeys(x for sentences in split for x in sentences))
+        unique = list(dict.fromkeys(x for sentences in split for x in cuts(sentences[0]) + sentences[1:]))
         done = {x: fill(x, text, lang, table) for x, text in zip(unique, engine(unique))}
-        passes = {x: not problem(x, text, lang) for x, text in done.items()}
-        return [' '.join(done[x] for x in sentences if passes[x]) if passes[sentences[0]] else '' for sentences in split]
+        passes = {x: done[x] for x in unique if not problem(x, done[x], lang)}
+        out = []
+        for sentences in split:
+            first = next((passes[x] for x in cuts(sentences[0]) if x in passes), '')
+            out.append(' '.join([first] + [passes[x] for x in sentences[1:] if x in passes]) if first else '')
+        return out
     return run
 
 
@@ -351,13 +393,13 @@ def main(folder, lang, part, engine, seconds=6900):
     print(lang, part, engine, 'to do', len(todo), 'characters', sum(map(len, todo)), flush=True)
     if not todo:
         return
-    run = globals()[engine](folder, lang) if engine in ('parts', 'shorter') else globals()[engine](lang)
+    run = globals()[engine](folder, lang) if engine in ('parts', 'template', 'shorter') else globals()[engine](lang)
     start, bad, chars, size = time.time(), 0, 0, 256
     with open(path, 'a', encoding='utf8') as out:
         for i in range(0, len(todo), size):
             batch = todo[i:i + size]
             for english, text in zip(batch, run([tidy(t) for t in batch])):
-                why = ('empty' if not text else None) if engine == 'shorter' else problem(english, text, lang)
+                why = ('empty' if not text else None) if engine in ('shorter', 'template') else problem(english, text, lang)
                 out.write(json.dumps({'e': english, 't': text, 'by': engine, 'bad': why}, ensure_ascii=False) + '\n')
                 bad += bool(why); chars += len(english)
             out.flush()

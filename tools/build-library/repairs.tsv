@@ -129,3 +129,6 @@ bn	\w*calc[a]?emi[ac]		হাইপোক্যালেমিয়া|হা�
 hi	mandib\w*		अनिवार्य	जबड़े
 bn	testis|testicular		টেসটিস	অণ্ডকোষ
 bn	limbs?		লম্ব	অঙ্গ
+es	nails?		clavo	uña
+es	nails?		clavos	uñas
+es	joints?		junta	articulación

@@ -30,7 +30,7 @@ def main(work):
     areas = {a['name'] for d in conditions for a in d['therapeuticAreas']} - {'phenotype'}
     os.makedirs(OUT, exist_ok=True)
     # What the tests expect to find in every language.
-    write('', 'index', {'conditions': sorted(d['id'] for d in conditions), 'described': sorted(d['id'] for d in conditions if d['description']),
+    write('', 'index', {'conditions': sorted(d['id'] for d in conditions), 'described': sorted(d['id'] for d in conditions if shorten(d['description'])),
                         'symptoms': sorted(symptoms), 'areas': sorted(areas)})
     for lang in LANGUAGES:
         os.makedirs(os.path.join(OUT, lang), exist_ok=True)
