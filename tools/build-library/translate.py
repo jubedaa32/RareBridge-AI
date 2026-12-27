@@ -47,9 +47,9 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'glossary.tsv
 WRONG = {'es': r'secuestro de|¿', 'zh': r'绑架|逮捕|船只|合同', 'hi': r'अपहरण|गिरफ्तार|पोत|अनुबंध|छात्र|लंगोट|बुकमार्क|मैनीक्योर|अदरक',
          'ar': r'الكتائب|كتائب|كتيبة|الهلوس|اختطاف|اعتقال|سفينة|العقود|المداري|مدارية|المدارية|شهواني|المخدرات', 'bn': r'বেশ্যা|অপহরণ|গ্রেপ্তার|গ্রেফতার|জাহাজ|চুক্তি|ছাত্র|বুকমার্ক|গাড়ি|গাড়ি|লবণাক্ত|মহাজাগতিক|আর্কটিক'}
 # Diseases that must not turn up unless the English is about them.
-INTRUDERS = {'es': r's[ií]filis|viruela|rabia|lepra|diabetes|malaria', 'zh': r'梅毒|天花|狂犬|麻风|疟疾|麻疹|糖尿病', 'hi': r'सिफलिस|उपदंश|चेचक|रेबीज|कुष्ठ|मलेरिया|खसरा|मधुमेह',
+INTRUDERS = {'es': r's[ií]filis|viruela|rabia|lepra|diabetes|malaria', 'zh': r'溶血|梅毒|天花|狂犬|麻风|疟疾|麻疹|糖尿病', 'hi': r'सिफलिस|उपदंश|चेचक|रेबीज|कुष्ठ|मलेरिया|खसरा|मधुमेह',
              'ar': r'زهري|جدري|داء الكلب|الجذام|السكري|الملاريا|الحصبة', 'bn': r'সিফিলিস|গুটিবসন্ত|জলাতঙ্ক|কুষ্ঠ|ম্যালেরিয়া|ম্যালেরিয়া|ডায়াবেটিস|ডায়াবেটিস'}
-MENTIONED = re.compile(r'syphil|lue[st]|trepon|pox|variola|vaccinia|rabi|hydrophob|lepr|hansen|malaria|plasmod|measl|rube|morbil|diabet|insulin|mody', re.I)
+MENTIONED = re.compile(r'h[a]?emoly|syphil|lue[st]|trepon|pox|variola|vaccinia|rabi|hydrophob|lepr|hansen|malaria|plasmod|measl|rube|morbil|diabet|insulin|mody', re.I)
 SMALL = set('of the and or with without in to due by a an for from not type is on at as than'.split())
 SMALL |= set('de del la las el los y o e con sin por en a al debido का की के को में से और या पर এর ও এবং বা'.split())
 words = lambda text: [w for w in re.split(r'[\s\-/,()،.–;:]+', text) if w and not w.isdigit() and w.lower() not in SMALL]
@@ -69,6 +69,12 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'repairs.tsv'
 
 def repair(english, text, lang):
     text = composed(text)
+    if lang == 'bn':
+        text = text.replace('\u043e\u043b', 'ল')  # Two Cyrillic letters one model puts inside "poly".
+        # "Harmful" is this model's word for both; the other word in the sentence tells which is meant.
+        both, benign = re.search('benign', english, re.I) and re.search('malignan', english, re.I), re.search(composed('সৌম্য|বিনয়ী|সৌখিন'), text)
+        if both and bool(benign) != bool(re.search('ম্যালিগন্যান্ট', text)):
+            text = text.replace('ক্ষতিকারক', 'ম্যালিগন্যান্ট' if benign else 'সৌম্য')
     for language, trigger, unless, wrong, right in REPAIRS:
         if language == lang and trigger.search(english) and not unless.search(english):
             text = wrong.sub(right, text)
@@ -132,6 +138,12 @@ def shorten(text, limit=420):
     return out.strip()
 
 
+ORDINALS = {'es': 'primer|segund|tercer|cuart|quint', 'zh': '第一|第二|第三|第四|第五', 'hi': 'पहल|दूसर|तीसर|चौथ|पांचव|पाँचव',
+            'ar': 'الأول|الثاني|الثالث|الرابع|الخامس', 'bn': 'প্রথম|দ্বিতীয়|তৃতীয়|চতুর্থ|পঞ্চম'}
+# One word here for two in English: bile duct, nervous system, urinary tract, urinary bladder.
+COMPOUNDS = {'bn': r'নালী|নালি|তন্ত্র|মেরুদণ্ড|মূত্রাশয়', 'hi': r'नलिका|नली|मूत्राशय|मूत्रमार्ग|मेरुदंड', 'es': r'columna|mieloma', 'ar': r'(?!)'}
+
+
 def problem(english, text, lang):
     """Why a translation cannot be used, or None."""
     if not text:
@@ -139,6 +151,10 @@ def problem(english, text, lang):
     numbers = lambda s: collections.Counter(re.findall(r'\d+', s.translate(DIGITS)))
     # Small numbers may be written as words; no other number may appear or go missing.
     changed = (numbers(english) - numbers(text)) + (numbers(text) - numbers(english))
+    for n in re.findall(r'\b([1-5])(?:st|nd|rd|th)\b', english):  # "2nd toe", with the number as a word.
+        if changed[n] and re.search(composed(ORDINALS[lang].split('|')[int(n) - 1]), composed(text)):
+            changed[n] -= 1
+    changed = +changed
     if any(len(n) > 1 for n in changed) or (changed and len(english) < 80):
         return 'numbers'
     if re.search(r'(.{4,}?)\1{2,}', text):
@@ -170,7 +186,7 @@ def problem(english, text, lang):
     if re.search(composed(INTRUDERS[lang]), composed(text)) and not MENTIONED.search(english):
         return 'another disease'
     # A name with fewer words than the English has usually lost one ("dilated", "acquired").
-    if lang != 'zh' and len(english) < 80 and not english.endswith('.') and len(words(text)) < len(words(english)):
+    if lang != 'zh' and len(english) < 80 and not english.endswith('.') and len(words(text)) + len(re.findall(composed(COMPOUNDS[lang]), composed(text))) < len(words(english)):
         return 'lost word'
     simple = plain(text) if lang in ('es', 'ar') else composed(text)
     for english_word, row in GLOSSARY:

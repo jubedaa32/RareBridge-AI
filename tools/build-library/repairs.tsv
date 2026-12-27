@@ -35,7 +35,8 @@ hi	cutis laxa		लेक्सस|लेक्सा|लंगोट	लैक�
 hi	epilep\w*		मिर्गिक	मिर्गी
 hi	gum|gums|gingiva\w*		अदरक	मसूड़े
 hi	mandib\w*		मैनीक्योर	मैंडिबुलर
-bn	benign	malignan	বিনয়ী|সৌখিন|ক্ষতিকারক	সৌম্য
+bn	benign		বিনয়ী|সৌখিন	সৌম্য
+bn	benign	malignan	ক্ষতিকারক	সৌম্য
 bn	malignan\w*	benign|harm	ক্ষতিকারক	ম্যালিগন্যান্ট
 bn	seizures?		জব্দ|জখম	খিঁচুনি
 bn	stature	postur|habitus	মর্যাদা|অঙ্গবিন্যাস|স্ট্যাচুর|স্ট্যাচার|স্ট্যাচু	উচ্চতা
@@ -119,3 +120,12 @@ hi	aort\w*		महाकाव्य	महाधमनी
 ar	orbit\w*		المدار|مدار	الحجاج
 ar	seizures?		والمضبوطات|ومضبوطات	ونوبات الصرع
 ar	seizures?		بالمضبوطات|بمضبوطات	بنوبات الصرع
+hi	gait		गैट|गेट	चाल
+bn	gait		গ্যাটের	হাঁটার ধরনের
+bn	\w*calc[a]?emi[ac]		হাইপারক্যালেমিক	হাইপারক্যালসেমিক
+bn	\w*calc[a]?emi[ac]		হাইপোক্যালেমিক	হাইপোক্যালসেমিক
+bn	\w*calc[a]?emi[ac]		হাইপারক্যালেমিয়া	হাইপারক্যালসেমিয়া
+bn	\w*calc[a]?emi[ac]		হাইপোক্যালেমিয়া|হাইপোকেলসিমিয়া	হাইপোক্যালসেমিয়া
+hi	mandib\w*		अनिवार्य	जबड़े
+bn	testis|testicular		টেসটিস	অণ্ডকোষ
+bn	limbs?		লম্ব	অঙ্গ
