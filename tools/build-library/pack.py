@@ -41,6 +41,18 @@ def main(work):
                 machine.setdefault(row['e'], row['t'])
         fixed = {**(WORDS_AR if lang == 'ar' else {}), **{english.lower(): name for english, name in table('corrections.tsv', lang).items()}}
 
+        # A name put right by hand is also put right where a longer name or a description repeats the wrong one.
+        wrong = {name.lower(): text for name, text in machine.items()} if lang in ('zh', 'hi', 'bn') else {}
+        swaps = {english: (wrong[english], name) for english, name in fixed.items()
+                 if len(wrong.get(english, '')) >= (3 if lang == 'zh' else 6) and wrong[english] not in name}
+        names_put_right = re.compile(r'\b(' + '|'.join(map(re.escape, sorted(swaps, key=len, reverse=True))) + r')\b', re.I) if swaps else re.compile('(?!)')
+
+        def consistent(english, text):
+            for name in {found.lower() for found in names_put_right.findall(english)} if text else ():
+                old, new = swaps[name]
+                text = text.replace(old, new) if lang == 'zh' else re.sub(rf'(?<!\S){re.escape(old)}(?=[\s,.;:।)]|$)', lambda _: new, text)
+            return text
+
         def by_hand(english):
             """From corrections.tsv, also for numbered forms: "cone-rod dystrophy 3"."""
             numbered = re.fullmatch(r'(.+) (\d+[A-Z]*)', english)
@@ -49,9 +61,9 @@ def main(work):
         names, files, left = {}, [{} for _ in range(DISEASE_FILES)], {'names': [], 'symptoms': [], 'texts': []}
         for d in conditions:
             id, own = d['id'], people[lang]
-            name = by_hand(d['name']) or own['names'].get(id) or machine.get(d['name'])
+            name = by_hand(d['name']) or own['names'].get(id) or consistent(d['name'], machine.get(d['name']))
             english = shorten(d['description'])
-            text = own['texts'].get(id) or machine.get(english)
+            text = own['texts'].get(id) or consistent(english, machine.get(english))
             if name:
                 names[id] = name
             else:
@@ -61,7 +73,7 @@ def main(work):
             files[shard(id, DISEASE_FILES)][id] = [name or '', text or '']
         terms = [{} for _ in range(SYMPTOM_FILES)]
         for id, english in symptoms.items():
-            name = by_hand(english) or people[lang]['symptoms'].get(id) or machine.get(english)
+            name = by_hand(english) or people[lang]['symptoms'].get(id) or consistent(english, machine.get(english))
             if name:
                 terms[shard(id, SYMPTOM_FILES)][id] = name
             else:

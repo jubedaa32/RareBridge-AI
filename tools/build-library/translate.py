@@ -8,6 +8,7 @@ nbest   The same models: the first of their ten best answers that passes the che
 parts   Long names, one finding at a time, for what is left at the end
 again     short Hindi and Bengali names, and odd ones, again by Hy with the glossary
 terms     Arabic names again, by Hy, told the Arabic of every term in words-ar.tsv
+order     Arabic names with the noun in the wrong place or a term missing, from a reordered English name
 template  The descriptions that are one fixed sentence about a condition and a gene
 rescue    shorter, with hy's translations
 shorter Descriptions without the sentences that fail, for what is left at the end
@@ -83,17 +84,26 @@ def tidy(text):
     return re.sub(r'(?<!\()\b[A-Z]{4,}\b', lambda m: m[0].lower() if ordinary(m[0]) else m[0], text)
 
 
-# Known wrong senses with one right answer ("arrest": arrested by police -> stopped). Whole words only,
-# and not when the English also has a word ("unless") that the wrong one could rightly stand for.
+# Known wrong senses with one right answer ("arrest": arrested by police -> stopped). Whole words only (Chinese has
+# no spaces, so there it is any match), and not when the English also has a word ("unless") that the wrong one could rightly stand for.
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'repairs.tsv'), encoding='utf8') as file:
-    REPAIRS = [(row['lang'], re.compile(rf"\b({row['en']})\b", re.I), re.compile(row['unless'] or '(?!)', re.I), re.compile(rf"(?<![\w\u0900-\u09ff])({composed(row['wrong'])})(?![\w\u0900-\u09ff])"), composed(row['right']))
+    REPAIRS = [(row['lang'], re.compile(rf"\b({row['en']})\b", re.I), re.compile(row['unless'] or '(?!)', re.I), re.compile(row['wrong'] if row['lang'] == 'zh' else rf"(?<![\w\u0900-\u09ff])({composed(row['wrong'])})(?![\w\u0900-\u09ff])"), composed(row['right']))
                for row in csv.DictReader(file, delimiter='\t')]
+
+
+def DOUBLED(match):
+    """One of two equal characters goes, unless they end and start a word (前列腺腺癌)."""
+    text, end, one = match.string, match.end(), match[1]
+    word = one + text[end:end + 1]
+    return match[0] if word in ('腺癌', '腺瘤', '腺肉', '腺样', '腺泡', '腺体', '腺鳞', '宫颈', '宫内', '瘤病', '膜炎', '胞浆', '胞质', '栓塞', '全身', '牙齿', '肉瘤') else one
 
 
 def repair(english, text, lang):
     text = composed(text)
     if lang == 'zh':  # "Chromosome 22 22q11.2"
         text = re.sub(r'(\d+|[XY])号?染色体(?=\1[pq])', '染色体', text)
+        text = re.sub(r'(?<=[\u4e00-\u9fff]) (?=[\u4e00-\u9fff])', '', text)
+        text = re.sub('([腺宫肺肾脑鼻乳瘤肉膜胞栓牙全能并])\\1', DOUBLED, text)
     if lang == 'bn':
         text = text.replace('\u043e\u043b', 'ল')  # Two Cyrillic letters one model puts inside "poly".
         # "Harmful" is this model's word for both; the other word in the sentence tells which is meant.

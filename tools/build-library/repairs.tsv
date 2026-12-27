@@ -145,3 +145,42 @@ ar	susceptibility		زيادة التعرض ل	زيادة القابلية ل
 ar	short-limb		بالتقزم القصير الحاف|التقزم القصير الحاف	بالتقزم مع قصر الأطراف
 hi	recessive		मंदी	रिसेसिव
 hi	gait		चाल-चलन	चाल
+zh	deficien\w*		缺[欠憾]	缺乏
+zh	deficien\w*		(?<![短残])缺(?![陷乏失损如少血氧铁锌钙碘铜牙指趾口点乳磷])(症?)	缺乏\1
+zh	benign|malignant|neoplasms?|tumou?rs?		(?<=[良恶]性)瘤	肿瘤
+zh	spinal muscular atroph\w+		脊肌萎缩|脊肌肉萎缩|脊髓肌肉萎缩	脊髓性肌萎缩
+zh	optic atroph\w+		视萎缩	视神经萎缩
+zh	global developmental delay		全球性?发育	全面性发育
+zh	global		全球性?发育	全面性发育
+zh	charcot.marie.tooth.*		[查夏]尔?科-[马玛][里丽]-[图托]斯	夏科-马里-图思
+zh	cortex|cortical		皮癌	皮质癌
+zh	hypogonadotropic		^(?!.*(?:促性|激素|刺激|低性))(.*?)性腺功能减退症	\1低促性腺激素性性腺功能减退症
+zh	duplication\w*|microduplication		复制	重复
+zh	sclerosing poikiloderma		皮肤异色症	皮肤异色病
+zh	skin		(?<![牛银真表上角头外内硬干厚剥棘翻脑黄])皮(?=病|上的)	皮肤
+zh	cirrhosis		胆肝肝硬化	胆汁性肝硬化
+zh	glandular tumor|hamartoma		错构瘤瘤	错构瘤
+zh	hyperaldosteronism		高醛固酮血症	醛固酮增多症
+zh	gangliosidosis		神经节苷脂病|神经节苷沉积症	神经节苷脂贮积症
+zh	mucolipidosis		黏脂质沉积症|黏脂质病	黏脂贮积症
+zh	polymicrogyria		多微脑白质病变	多小脑回
+zh	kallmann		卡爾曼綜合症	卡尔曼综合征
+zh	hyperinsulin\w+		高胰岛素症	高胰岛素血症
+zh	breast	nipple	(?<![哺母泌催授产])乳(?=癌|[大导毛上黏肌神叶鳞黑平血纤横])	乳腺
+zh	gallbladder		胆(?=[腺黏神乳平血横脂淋黑肉癌息])	胆囊
+zh	skin|cutaneous		(?<![上表真外内头])皮(?=血管|脂肪|海绵|球瘤|基底|腺鳞|上皮样|肉瘤|淋巴|肥大|脑膜|乳头|平滑)	皮肤
+zh	pancrea\w+		胰(?=癌|淋巴|黏液|浆液|鳞|肉瘤|疾病|功能不全|胃泌|囊腺)	胰腺
+zh	spinal cord	chord	脊索|脊(?=[淋黑神脂])	脊髓
+zh	renal pelvis|kidney pelvis		肾骨盆|肾盆腔	肾盂
+zh	.*		([显隐])性性(?!腺|功能|别)	\1性
+zh	oculomotor		眼动(?=神经)	动眼
+zh	diabetes|diabetic	insipidus	糖尿(?![病症酸])	糖尿病
+zh	silver.russell		银-	西尔弗-
+zh	hypo(?:magnes|calc|natr|kal|phosphat)\w*emia		低([镁钙钠钾磷])血(?![症性])	低\1血症
+zh	stationary night blindness		静止性盲	静止性夜盲
+zh	(?:popliteal|multiple|antecubital) pterygium		翼状胬肉	翼状蹼
+zh	sex cord.*		性生精小管-|性腺索-|性带-	性索-
+zh	speech		(?<!言)(?<!国)语障碍	言语障碍
+zh	essential.*		遗传必需	遗传性特发性
+zh	epidermolysis bullosa		表皮松解 ?bullosa	大疱性表皮松解症
+zh	seizures.*familial|familial.*seizures		(?<=家族性)癫痫(?=，|$)	癫痫发作
