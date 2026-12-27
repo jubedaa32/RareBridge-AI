@@ -5,7 +5,7 @@
 The file split must match js/services/library.js. Prints what is still missing.
 """
 import csv, json, os, re, sys
-from translate import LANGUAGES, problem, shorten
+from translate import LANGUAGES, load, problem, shorten
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'data', 'i18n')
@@ -35,8 +35,7 @@ def main(work):
     for lang in LANGUAGES:
         os.makedirs(os.path.join(OUT, lang), exist_ok=True)
         machine = {}
-        path = f'{work}/{lang}.jsonl'
-        for row in map(json.loads, open(path, encoding='utf8') if os.path.exists(path) else []):
+        for row in load(work, lang):
             if not problem(row['e'], row['t'], lang):
                 machine.setdefault(row['e'], row['t'])
         fixed = {english.lower(): name for english, name in table('corrections.tsv', lang).items()}
