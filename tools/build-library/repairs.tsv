@@ -343,3 +343,40 @@ bn	prostatitis		প্রোস্টাটাইটিস|প্রস্টে
 bn	cysts?		ক্যাস্ট	সিস্ট
 bn	neoplasms?		নিউপ্লাজম	টিউমার
 bn	systolic		সিস্টอล	সিস্টোলিক
+bn	benign		নিরীহ	সৌম্য
+bn	involv\w*|affect\w*	partial	আংশিকভাবে প্রভাবিত	প্রভাবিত
+bn	involv\w*|affect\w*		আচ্ছাদিত করে	আক্রান্ত করে
+bn	involv\w*|affect\w*	cover|line|lining|enclos|surround	আচ্ছাদিত	আক্রান্ত করা
+bn	involv\w*|affect\w*		আঁকড়ে ধরা|আঁতর্গত করা|আচ্ছন্ন করা|আঘাত করা	আক্রান্ত করা
+bn	(neoplasm|cancer|carcinoma|sarcoma|tumor|teratoma|lymphoma)( in situ)? involving		অন্তর্ভুক্ত করা	আক্রান্ত করা
+bn	abnormal\w*|unusual\w*		অস্বাভাবিকভাব	অস্বাভাবিকভাবে
+bn	larynx	ear|audit	কর্ণের	স্বরযন্ত্রের
+bn	eyelids?		পল্লাসে|পল্লাসের	চোখের পাতার
+bn	eyelids?		পল্লাসকে	চোখের পাতাকে
+bn	concentrations?|levels?	number|count|cell	সংখ্যা	মাত্রা
+bn	retinopath\w*		রেটিনোপাথিসিস	রেটিনোপ্যাথি
+bn	non-human animals?		অ-মানব প্রাণীদের	মানুষ ছাড়া অন্য প্রাণীদের
+bn	cleft palate		কাটা তালু	তালু কাটা
+bn	ureter		ইউরেটের	ইউরেটারের
+bn	trachea		ট্রেকায়	শ্বাসনালিতে
+bn	cavernous hemangioma		বিশাল	ক্যাভারনাস
+bn	\w+		এনসেফালitis	এনসেফালাইটিস
+bn	\w+		ভাইরোরেটিনোপathy	ভিট্রিওরেটিনোপ্যাথি
+bn	\w+		ডিস্ট্রোগ্লিক্যানোপathyা	ডিস্ট্রোগ্লাইকানোপ্যাথি
+bn	\w+		ডার্মোপathy	ডার্মোপ্যাথি
+bn	\w+		টিউবুলোপathy	টিউবুলোপ্যাথি
+bn	\w+		অপthalমেট্রিক	চক্ষু
+bn	\w+		রোসেনthal	রোজেনথাল
+bn	\w+		সিন-thetেজ	সিন্থেটেজ
+bn	\w+		পেজzi	পেজ্জি
+bn	\w+		মিউকোপolisাচারিডোসি	মিউকোপলিস্যাকারাইডোসিস
+bn	\w+		ইনফ্লুয়েনza	ইনফ্লুয়েঞ্জা
+bn	\w+		অ্যাসthma	অ্যাজমা
+bn	\w+		গা dark়	গাঢ়
+bn	\w+		দৃness়তার	দৃঢ়তার
+bn	\w+		কম পুরুষ্য	কম ঋতুস্রাব
+hi	\w+		अनomalी	विसंगति
+hi	\w+		SInusitis	साइनसाइटिस
+hi	\w+		आदेश के बैक्टीरिया के साथ संक्रमण Bifidobacterials	बिफिडोबैक्टीरियल्स गण के बैक्टीरिया का संक्रमण
+ar	\w+		nn(?=لم)	 
+ar	\w+		POF1\.nnلمناقشة	POF1. لمناقشة

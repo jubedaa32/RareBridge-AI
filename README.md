@@ -72,6 +72,7 @@ medical reader. The lists they use can all be edited by hand:
 | --- | --- |
 | `corrections.tsv` | Right names. Overrides everything else, so **this is where to correct a name** |
 | `texts.tsv` | Descriptions written by hand, for those no model got right |
+| `kinds.tsv`, `parts.tsv` | Hindi and Bengali kinds of disease and body parts, for descriptions such as "A benign neoplasm that involves the lip" |
 | `glossary.tsv` | Critical medical words with their accepted translations |
 | `words-ar.tsv`, `words-zh.tsv`, `words-hi-bn.tsv` | Words the models are told, and checked against |
 | `repairs.tsv` | Wrong senses to replace, such as "vessel" as a ship |

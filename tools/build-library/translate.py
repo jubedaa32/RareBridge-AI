@@ -10,6 +10,9 @@ again     short Hindi and Bengali names, and odd ones, again by Hy with the glos
 terms     Arabic names again, by Hy, told the Arabic of every term in words-ar.tsv
 order     Arabic names with the noun in the wrong place or a term missing, from a reordered English name
 template  The descriptions that are one fixed sentence about a condition and a gene
+cause     The same, in place of another engine's try at it
+anatomy   Hindi and Bengali descriptions that only join a kind (kinds.tsv) to a body part (parts.tsv)
+short     Hindi and Bengali descriptions of up to 100 characters again by Hy
 rescue    shorter, with hy's translations
 shorter Descriptions without the sentences that fail, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
@@ -87,7 +90,7 @@ def tidy(text):
 # Known wrong senses with one right answer ("arrest": arrested by police -> stopped). Whole words only (Chinese has
 # no spaces, so there it is any match), and not when the English also has a word ("unless") that the wrong one could rightly stand for.
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'repairs.tsv'), encoding='utf8') as file:
-    REPAIRS = [(row['lang'], re.compile(rf"\b({row['en']})\b", re.I), re.compile(row['unless'] or '(?!)', re.I), re.compile(row['wrong'] if row['lang'] == 'zh' else rf"(?<![\w\u0900-\u09ff])({composed(row['wrong'])})(?![\w\u0900-\u09ff])"), composed(row['right']))
+    REPAIRS = [(row['lang'], re.compile(rf"\b({row['en']})\b", re.I), re.compile(row['unless'] or '(?!)', re.I), re.compile(row['wrong'] if row['lang'] == 'zh' else rf"(?<![\w\u0900-\u09ff])({composed(row['wrong'])})(?![\w\u0900-\u0963\u0966-\u09ff])"), composed(row['right']))
                for row in csv.DictReader(file, delimiter='\t')]
 
 
@@ -99,7 +102,7 @@ def DOUBLED(match):
 
 
 def repair(english, text, lang):
-    text = composed(text)
+    text = composed(re.sub('\ufffd-?', '', text))
     if lang == 'zh':  # "Chromosome 22 22q11.2"
         text = re.sub(r'(\d+|[XY])号?染色体(?=\1[pq])', '染色体', text)
         text = re.sub(r'(?<=[\u4e00-\u9fff]) (?=[\u4e00-\u9fff])', '', text)
@@ -316,7 +319,7 @@ def fill(english, text, lang, table):
 
 def usable(row, lang):
     """Whether a translation may be published. A shorter one was checked sentence by sentence."""
-    return bool(row['t']) if row['by'] in ('hand', 'shorter', 'rescue', 'template') else not problem(row['e'], row['t'], lang)
+    return bool(row['t']) if row['by'] in ('hand', 'shorter', 'rescue', 'template', 'cause', 'anatomy') else not problem(row['e'], row['t'], lang)
 
 
 def load(folder, lang):
@@ -541,6 +544,48 @@ def template(folder, lang):
     return lambda batch: [one(text) for text in batch]
 
 
+def anatomy(folder, lang):
+    """Hundreds more only join a kind to a part of the body: "A benign neoplasm that involves the lip."
+    Hindi and Bengali put them together from kinds.tsv and parts.tsv, in everyday words."""
+    def read(name):
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), name), encoding='utf8') as file:
+            rows = csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE)
+            return {english: row[lang] for row in rows for english in row['en'].split('|')}
+    kinds, parts = read('kinds.tsv'), read('parts.tsv')
+    cells = {'hi': '{} की ऊपरी परत की कोशिकाओं', 'bn': '{} উপরের স্তরের কোষের'}[lang]
+    young = {'hi': 'बच्चों में ', 'bn': 'শিশুদের '}[lang]
+    pattern = re.compile(
+        r'(?:an? |any |the )?(?:rare )?(' + '|'.join(sorted(kinds, key=len, reverse=True)) + r')(?: \(disease\))? '
+        r'(?:involving|affecting|occurring in|located in|to|of|(?:that )?(?:arises|arising) from|which (?:involves|affects)|that (?:involves|affects|occurs in|is located in)) '
+        r'(?:the )?(epithelial cells of the )?(?:an? |the )?(.+?)( and occurs (?:in|during) (?:children|childhood)| during childhood)?\.?', re.I)
+
+    whose = re.compile(
+        r'(?:an? |any )?(' + '|'.join(sorted(kinds, key=len, reverse=True)) + r')(?: \(disease\))? '
+        r'(?:that (?:occurs|arises)|occurring|arising) (?:in|during) (?:(children|childhood|a child)|an adult|adults|adulthood)\.?', re.I)
+    ages = {'hi': ('वयस्कों', 'बच्चों'), 'bn': ('প্রাপ্তবয়স্কদের', 'শিশুদের')}[lang]
+
+    def one(text):
+        found = whose.fullmatch(text)
+        if found:
+            return f'{ages[bool(found[2])]} {kinds[found[1].lower()]}।'
+        found = pattern.fullmatch(text)
+        part = found and parts.get(found[3].lower())
+        if not part:
+            return ''
+        return f"{young if found[4] else ''}{cells.format(part) if found[2] else part} {kinds[found[1].lower()]}।"
+    return lambda batch: [one(text) for text in batch]
+
+
+def cause(folder, lang):
+    """The same fixed sentence, in place of another engine's try at it."""
+    return template(folder, lang)
+
+
+def short(lang):
+    """Hy for the shortest descriptions, where the sentence models guess: "A cancer involving a femur" -> "a woman with cancer"."""
+    return hy(lang)
+
+
 def shorter(folder, lang, engine=None):
     """The last resort for a description: only its sentences that pass every check by themselves.
     The first says what the condition is, so it has to stay, if need be with fewer of its findings."""
@@ -583,7 +628,7 @@ def main(folder, lang, part, engine, seconds=6900):
     path, good, tried, rows = f'{folder}/{lang}.jsonl', set(), set(), load(folder, lang)
     for row in rows:
         tried.add((row['e'], row['by']))
-        if usable(row, lang) and (engine not in ('terms', 'order') or not missing(row, lang)) and engine != 'again':
+        if usable(row, lang) and (engine not in ('terms', 'order') or not missing(row, lang)) and engine not in ('again', 'short', 'cause', 'anatomy'):
             good.add(row['e'])
     if part == 'words':
         wanted = [w.lower() for row in rows if row['e'] not in good for w in leftovers(row['t'], len(row['e']) >= 130)]
@@ -593,17 +638,25 @@ def main(folder, lang, part, engine, seconds=6900):
         if engine == 'again':
             odd = odd_ones(rows, wanted, lang)
             wanted = [name for name in wanted if len(name.split()) <= (4 if part == 'symptoms' else 2) or name in odd]
+    if engine == 'cause':
+        wanted = [text for text in wanted if 'in which the cause of the disease is' in text]
+    if engine == 'anatomy':
+        write = anatomy(folder, lang)
+        wanted = [text for text in wanted if write([text])[0]]
+    if engine == 'short':
+        good = {row['e'] for row in rows if row['by'] in ('anatomy', 'cause') and usable(row, lang)}
+        wanted = sorted((text for text in wanted if len(text) <= 100 and 'in which the cause of the disease is' not in text), key=len)
     todo = [t for t in dict.fromkeys(wanted) if t not in good and (t, engine) not in tried]
     print(lang, part, engine, 'to do', len(todo), 'characters', sum(map(len, todo)), flush=True)
     if not todo:
         return
-    run = globals()[engine](folder, lang) if engine in ('parts', 'template', 'shorter', 'rescue', 'terms') else globals()[engine](lang)
+    run = globals()[engine](folder, lang) if engine in ('parts', 'template', 'cause', 'anatomy', 'shorter', 'rescue', 'terms') else globals()[engine](lang)
     start, bad, chars, size = time.time(), 0, 0, 256
     with open(path, 'a', encoding='utf8') as out:
         for i in range(0, len(todo), size):
             batch = todo[i:i + size]
             for english, text in zip(batch, run([tidy(t) for t in batch])):
-                why = ('empty' if not text else None) if engine in ('shorter', 'rescue', 'template') else problem(english, text, lang)
+                why = ('empty' if not text else None) if engine in ('shorter', 'rescue', 'template', 'cause', 'anatomy') else problem(english, text, lang)
                 out.write(json.dumps({'e': english, 't': text, 'by': engine, 'bad': why}, ensure_ascii=False) + '\n')
                 bad += bool(why); chars += len(english)
             out.flush()

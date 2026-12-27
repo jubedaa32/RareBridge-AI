@@ -7,6 +7,7 @@ The file split must match js/services/library.js. Prints what is still missing.
 import csv, json, os, re, sys
 from translate import LANGUAGES, WORDS_AR, load, missing, shorten, usable
 
+BEST = ('hand', 'anatomy', 'cause', 'short')  # The rest in the order they ran.
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'data', 'i18n')
 DISEASE_FILES, SYMPTOM_FILES = 128, 16
@@ -42,7 +43,7 @@ def main(work):
         os.makedirs(os.path.join(OUT, lang), exist_ok=True)
         machine = {}
         # The Arabic with the most of its terms right; of equals, the one made with the term list. The second try in Hindi and Bengali.
-        for row in sorted(load(work, lang), key=lambda row: (missing(row, lang), row['by'] not in ('terms', 'again', 'order'))):
+        for row in sorted(load(work, lang), key=lambda row: (BEST.index(row['by']) if row['by'] in BEST else len(BEST), missing(row, lang), row['by'] not in ('terms', 'again', 'order'))):
             if usable(row, lang):
                 machine.setdefault(row['e'], row['t'])
         fixed = {**(WORDS_AR if lang == 'ar' else {}), **{english.lower(): name for english, name in table('corrections.tsv', lang).items()}}
