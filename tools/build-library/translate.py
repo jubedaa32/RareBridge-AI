@@ -1,11 +1,12 @@
 """Translate condition names, descriptions and symptom names with local translation models.
 
-    python3 translate.py <work folder> <language> <names|symptoms|texts|words> <marian|nbest|hy|parts> [seconds]
+    python3 translate.py <work folder> <language> <names|symptoms|texts|words> <marian|nbest|hy|parts|shorter> [seconds]
 
 marian  Helsinki-NLP opus-mt models, converted with ct2-transformers-converter: Spanish and
         Arabic (opus-mt-tc-big, CC-BY-4.0), Hindi and Bengali (opus-mt-tc-bible-big, Apache-2.0)
 nbest   The same models: the first of their ten best answers that passes the checks
 parts   Long names, one finding at a time, for what is left at the end
+shorter Descriptions without the sentences that fail, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
         at whatever the others got wrong, this time with the glossary in the request
             llama-server -m Hy-MT3-1.8B-Q4_K_M.gguf --port 8131 -t 4 -c 24576 -np 32
@@ -55,9 +56,15 @@ SMALL |= set('de del la las el los y o e con sin por en a al debido का क�
 words = lambda text: [w for w in re.split(r'[\s\-/,()،.–;:]+', text) if w and not w.isdigit() and w.lower() not in SMALL]
 
 
+SIGNS = {'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'epsilon', 'κ': 'kappa', 'μ': 'micro', 'µ': 'micro', 'æ': 'ae', '≥': 'at least ',
+         '≤': 'at most ', '~': 'about ', '‘': "'", '’': "'", '\ufffd': '', '#': ''}
+
+
 def tidy(text):
-    """The English as the models like it: plain dashes, and no MeSH-style CAPITAL WORDS."""
-    return re.sub(r'\b[A-Z]{7,}\b', lambda m: m[0].lower(), re.sub('[\u2010-\u2015]', '-', text)).replace('\ufffd', '"')
+    """The English as the models like it: only signs they can write, and no MeSH-style CAPITAL WORDS."""
+    text = re.sub('[\u2010-\u2015]', '-', plain(text))
+    text = re.sub('|'.join(SIGNS), lambda m: SIGNS[m[0]], text)
+    return re.sub(r'\b[A-Z]{7,}\b', lambda m: m[0].lower(), text)
 
 
 # Known wrong senses with one right answer ("arrest": arrested by police -> stopped). Whole words only,
@@ -102,24 +109,42 @@ def spell(word):
     return word
 
 
+def word_table(rows, lang):
+    """Single terms, to replace the ones left in English."""
+    table = {}
+    if lang == 'ar':
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-ar.tsv'), encoding='utf8') as file:
+            table = {row['en']: row['ar'] for row in csv.DictReader(file, delimiter='\t')}
+    for row in rows:
+        if row['e'].isalpha() and not problem(row['e'], row['t'], lang):
+            table.setdefault(row['e'].lower(), row['t'].strip(' .।'))
+    return table
+
+
+def fill(english, text, lang, table):
+    """A translation with known wrong senses repaired and leftover English words filled in."""
+    if lang not in ('hi', 'bn', 'ar'):
+        return text
+    text = repair(english, text, lang)
+    for _ in range(2):  # Twice, for words joined by a hyphen.
+        text = LEFTOVER.sub(lambda m: table.get(m[0].lower(), m[0]) if len(m[0]) > 4 else m[0], text)
+    if lang == 'ar' and len(leftovers(text, False)) <= max(2, len(words(english)) / 6):
+        text = LEFTOVER.sub(lambda m: spell(m[0]) if len(m[0]) > 4 else m[0], text)
+    return text
+
+
+def usable(row, lang):
+    """Whether a translation may be published. A shorter one was checked sentence by sentence."""
+    return bool(row['t']) if row['by'] == 'shorter' else not problem(row['e'], row['t'], lang)
+
+
 def load(folder, lang):
-    """Every translation so far, with leftover English words filled in."""
+    """Every translation so far, filled in. """
     path = f'{folder}/{lang}.jsonl'
     rows = [json.loads(line) for line in open(path, encoding='utf8')] if os.path.exists(path) else []
-    if lang in ('hi', 'bn', 'ar'):
-        table = {}
-        if lang == 'ar':
-            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-ar.tsv'), encoding='utf8') as file:
-                table = {row['en']: row['ar'] for row in csv.DictReader(file, delimiter='\t')}
-        for row in rows:
-            if row['e'].isalpha() and not problem(row['e'], row['t'], lang):
-                table.setdefault(row['e'].lower(), row['t'].strip(' .।'))
-        for row in rows:
-            row['t'] = repair(row['e'], row['t'], lang)
-            for _ in range(2):  # Twice, for words joined by a hyphen.
-                row['t'] = LEFTOVER.sub(lambda m: table.get(m[0].lower(), m[0]) if len(m[0]) > 4 else m[0], row['t'])
-            if lang == 'ar' and len(leftovers(row['t'], False)) <= max(2, len(words(row['e'])) / 6):
-                row['t'] = LEFTOVER.sub(lambda m: spell(m[0]) if len(m[0]) > 4 else m[0], row['t'])
+    table = word_table(rows, lang)
+    for row in rows:
+        row['t'] = fill(row['e'], row['t'], lang, table)
     return rows
 
 
@@ -296,11 +321,26 @@ def parts(folder, lang):
     return run
 
 
+def shorter(folder, lang):
+    """The last resort for a description: only its sentences that pass every check by themselves.
+    The first sentence says what the condition is, so without that one there is no translation."""
+    engine, rows = nbest(lang) if lang in MARIAN else hy(lang), load(folder, lang)
+    table = word_table(rows, lang)
+
+    def run(batch):
+        split = [[x.strip() for x in SENTENCE.findall(text) if x.strip()] for text in batch]
+        unique = list(dict.fromkeys(x for sentences in split for x in sentences))
+        done = {x: fill(x, text, lang, table) for x, text in zip(unique, engine(unique))}
+        passes = {x: not problem(x, text, lang) for x, text in done.items()}
+        return [' '.join(done[x] for x in sentences if passes[x]) if passes[sentences[0]] else '' for sentences in split]
+    return run
+
+
 def main(folder, lang, part, engine, seconds=6900):
     path, good, tried, rows = f'{folder}/{lang}.jsonl', set(), set(), load(folder, lang)
     for row in rows:
         tried.add((row['e'], row['by']))
-        if not problem(row['e'], row['t'], lang):
+        if usable(row, lang):
             good.add(row['e'])
     if part == 'words':
         wanted = [w.lower() for row in rows if row['e'] not in good for w in leftovers(row['t'], len(row['e']) >= 130)]
@@ -311,12 +351,13 @@ def main(folder, lang, part, engine, seconds=6900):
     print(lang, part, engine, 'to do', len(todo), 'characters', sum(map(len, todo)), flush=True)
     if not todo:
         return
-    run, start, bad, chars, size = parts(folder, lang) if engine == 'parts' else globals()[engine](lang), time.time(), 0, 0, 256
+    run = globals()[engine](folder, lang) if engine in ('parts', 'shorter') else globals()[engine](lang)
+    start, bad, chars, size = time.time(), 0, 0, 256
     with open(path, 'a', encoding='utf8') as out:
         for i in range(0, len(todo), size):
             batch = todo[i:i + size]
             for english, text in zip(batch, run([tidy(t) for t in batch])):
-                why = problem(english, text, lang)
+                why = ('empty' if not text else None) if engine == 'shorter' else problem(english, text, lang)
                 out.write(json.dumps({'e': english, 't': text, 'by': engine, 'bad': why}, ensure_ascii=False) + '\n')
                 bad += bool(why); chars += len(english)
             out.flush()

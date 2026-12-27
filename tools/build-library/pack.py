@@ -5,7 +5,7 @@
 The file split must match js/services/library.js. Prints what is still missing.
 """
 import csv, json, os, re, sys
-from translate import LANGUAGES, load, problem, shorten
+from translate import LANGUAGES, load, shorten, usable
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'data', 'i18n')
@@ -36,13 +36,19 @@ def main(work):
         os.makedirs(os.path.join(OUT, lang), exist_ok=True)
         machine = {}
         for row in load(work, lang):
-            if not problem(row['e'], row['t'], lang):
+            if usable(row, lang):
                 machine.setdefault(row['e'], row['t'])
         fixed = {english.lower(): name for english, name in table('corrections.tsv', lang).items()}
+
+        def by_hand(english):
+            """From corrections.tsv, also for numbered forms: "cone-rod dystrophy 3"."""
+            numbered = re.fullmatch(r'(.+) (\d+[A-Z]*)', english)
+            return fixed.get(english.lower()) or (numbered and numbered[1].lower() in fixed and f'{fixed[numbered[1].lower()]} {numbered[2]}')
+
         names, files, missing = {}, [{} for _ in range(DISEASE_FILES)], {'names': [], 'symptoms': [], 'texts': []}
         for d in conditions:
             id, own = d['id'], people[lang]
-            name = fixed.get(d['name'].lower()) or own['names'].get(id) or machine.get(d['name'])
+            name = by_hand(d['name']) or own['names'].get(id) or machine.get(d['name'])
             english = shorten(d['description'])
             text = own['texts'].get(id) or machine.get(english)
             if name:
@@ -54,7 +60,7 @@ def main(work):
             files[shard(id, DISEASE_FILES)][id] = [name or '', text or '']
         terms = [{} for _ in range(SYMPTOM_FILES)]
         for id, english in symptoms.items():
-            name = people[lang]['symptoms'].get(id) or machine.get(english)
+            name = by_hand(english) or people[lang]['symptoms'].get(id) or machine.get(english)
             if name:
                 terms[shard(id, SYMPTOM_FILES)][id] = name
             else:
