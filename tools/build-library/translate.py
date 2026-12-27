@@ -131,7 +131,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-ar.tsv
     WORDS_AR = {row['en']: row['ar'] for row in csv.DictReader(file, delimiter='\t')}
 PHRASES_AR = [(re.compile(rf'(?<![\w-]){re.escape(x)}s?(?!\w)', re.I), x) for x in sorted((x for x in WORDS_AR if ' ' in x or '-' in x), key=len, reverse=True)]
 # Other right words for the same thing.
-ALSO_AR = {'leukemia': 'سرطان الدم', 'lymphoma': 'الغدد الليمفاوية', 'neuropathy': 'الاعتلال العصبي', 'mitochondrial': 'ميتوكوندريا', 'seizures': 'نوبات',
+ALSO_AR = {'aneurysm': 'تمدد', 'leukemia': 'سرطان الدم', 'lymphoma': 'الغدد الليمفاوية', 'neuropathy': 'الاعتلال العصبي', 'mitochondrial': 'ميتوكوندريا', 'seizures': 'نوبات',
            'tumor': 'أورام', 'neoplasm': 'أورام', 'disease': 'أمراض', 'disease ': 'داء', 'carcinoma': 'سرطان', 'adenocarcinoma': 'سرطان غدي', 'type': 'نوع', 'metabolic': 'أيض',
            'progressive': 'تقدمي', 'bilateral': 'ثنائي', 'unilateral': 'جانب واحد', 'cataract': 'إعتام عدسة العين', 'neurodevelopmental disorder': 'اضطراب النمو العصبي',
            'intellectual developmental disorder': 'اضطراب النمو الفكري', 'hypotonia': 'نقص التوتر', 'dystrophy': 'ضمور', 'muscular dystrophy': 'ضمور العضلات',
@@ -143,8 +143,8 @@ def terms_ar(english):
     found, rest = {}, english
     for pattern, phrase in PHRASES_AR:
         if pattern.search(rest):
-            found[phrase], rest = WORDS_AR[phrase], pattern.sub(' ', rest)
-    found.update({w.lower(): WORDS_AR[w.lower()] for w in re.findall('[A-Za-z]{3,}', rest) if w.lower() in WORDS_AR})
+            found[phrase], rest = re.sub(r' \(.*', '', WORDS_AR[phrase]), pattern.sub(' ', rest)
+    found.update({w.lower(): re.sub(r' \(.*', '', WORDS_AR[w.lower()]) for w in re.findall('[A-Za-z]{3,}', rest) if w.lower() in WORDS_AR})
     return found
 
 
@@ -153,13 +153,87 @@ def stems(text):
     return [re.sub('^(?:[وبلفك]?ال|لل)', '', word) for word in re.findall(r'[\u0600-\u06ff]{3,}', text)]
 
 
+# Where the leading phrase of a name ends, and last words of one that are not its noun.
+TAIL = re.compile(r"\s*(?:,| - |\(|\b(?:with|without|due to|of|in|type|caused by|and|or|associated|susceptibility|from|to|by|after|during|secondary|complementation|group|grade|stage|variant|form)\b|\b\d+[A-Z]*\b|\b[IVX]+[A-Z]?\b).*$", re.I)
+NOT_NOUNS = set('axonal simplex congenita punctata related complex factor protein stromal sensory motor pigmentosum media tarda inversa herpetiformis gravis erythematosus epithelial developmental multiplex verruciformis lentis planus bifida cerebral combined '
+                'major renal cutis skin hair spectrum papillary vitreous biphasic dehydrogenase chromosome disability cell artery limbs anus'.split())
+GENERIC = re.compile('^(?:متلازم|مرض|داء|امراض|طيف|مجموع)')
+
+
+def noun_first(english, text):
+    """Arabic puts the noun first: "lung cancer" is "cancer of the lung". None where the noun is not known."""
+    own = TAIL.sub('', tidy(english)).strip()
+    last = own.split()[-1].lower().rstrip('s') if ' ' in own else ''
+    noun = next(((e, a) for e, a in terms_ar(own).items() if e.split()[-1].rstrip('s') == last), None) if last else None
+    if not noun or last in NOT_NOUNS:
+        return None
+    first = stems(text)
+    first = ' '.join(first[:2 if first and GENERIC.match(first[0]) and last not in ('syndrome', 'disease') else 1])
+    return any(word[:4 if len(word) > 4 else 3] in first for term in (noun[1], ALSO_AR.get(noun[0], noun[1])) for word in stems(term)[:1])
+
+
 def missing(row, lang):
-    """How many of the known terms in an Arabic name are not in its translation."""
+    """How many of the known terms in an Arabic name are not in its translation; one more for a noun in the wrong place."""
     if lang != 'ar' or len(row['e']) > 150:
         return 0
     own = ' '.join(stems(row['t']))
     has = lambda term: all(word[:4 if len(word) > 4 else 3] in own for word in stems(term))
-    return sum(not has(arabic) and not (english in ALSO_AR and has(ALSO_AR[english])) for english, arabic in terms_ar(row['e']).items())
+    return (sum(not has(arabic) and not (english in ALSO_AR and has(ALSO_AR[english])) for english, arabic in terms_ar(row['e']).items())
+            + (noun_first(row['e'], row['t']) is False))
+
+
+PLACES = dict(x.split(':') if ':' in x else (x, x) for x in (
+    'lung,thymus,skin,breast,prostate,liver,kidney,heart,colon,rectum,ureter,urethra,bladder,gallbladder,appendix,mediastinum,larynx,pharynx,oropharynx,nasopharynx,hypopharynx,trachea,bronchus,esophagus,stomach,'
+    'pancreas,spleen,ovary,uterus,cervix,vagina,vulva,testis,penis,scrotum,anus,nipple,lip,tongue,tonsil,palate,glottis,subglottis,supraglottis,brain,brainstem,cerebellum,cerebrum,retina,iris,choroid,orbit,'
+    'conjunctiva,eyelid,bone,skull,spine,pleura,peritoneum,retroperitoneum,duodenum,jejunum,ileum,cecum,ovarian:ovary,uterine:uterus,cervical:cervix,vulvar:vulva,vaginal:vagina,testicular:testis,pancreatic:pancreas,'
+    'gastric:stomach,colorectal:colon and rectum,esophageal:esophagus,laryngeal:larynx,endometrial:endometrium,anal:anus,renal:kidney,thymic:thymus,pulmonary:lung,splenic:spleen,epididymal:epididymis,'
+    'fallopian tube,salivary gland,major salivary gland,minor salivary gland,thyroid gland,adrenal gland,pituitary gland,parotid gland,submandibular gland,sublingual gland,lacrimal gland,bartholin gland,pineal gland,'
+    'parathyroid gland,extrahepatic bile duct,intrahepatic bile duct,bile duct,nasal cavity,oral cavity,ethmoid sinus,maxillary sinus,frontal sinus,paranasal sinus,sphenoid sinus,central nervous system,digestive system,'
+    'respiratory system,nervous system,urinary tract,small intestine,large intestine,small intestinal:small intestine,spinal cord,broad ligament,pineal region,ciliary body,soft tissue,peripheral nervous system,'
+    'optic nerve,choroid plexus,lymph node,bone marrow,external ear,middle ear,skeletal muscle,uterine corpus,cervix uteri,corpus uteri,uterine ligament,vestibular nerve,reproductive organ,female reproductive organ,male reproductive organ').split(','))
+PLACE = '|'.join(sorted(map(re.escape, PLACES), key=len, reverse=True))
+
+
+def noun_forward(english):
+    """The same name in the order Arabic wants: "benign thyroid gland neoplasm" -> "benign neoplasm of the thyroid gland"."""
+    inherited = re.match(r'((?:autosomal (?:recessive|dominant)|X-linked)(?: (?:recessive|dominant))?) (?=\S+ ?\S)(.+)$', english, re.I)
+    if inherited:
+        return f'{noun_forward(inherited[2])}, {inherited[1]}'
+    aged = re.match(r'(adult|childhood|pediatric|infantile|juvenile) (.+)$', english, re.I)
+    if aged and not re.search(' (?:with|due|of) |-', english):
+        return f"{noun_forward(aged[2])} in {dict(adult='adults', infantile='infants', juvenile='adolescents').get(aged[1].lower(), 'children')}"
+    placed = re.match(rf'((?:benign|malignant|primary|metastatic|adult|rare|congenital) )?({PLACE}) ([^,(]+?)( \d+.*|,.*| with .*| type .*)?$', english, re.I)
+    if placed:
+        return f"{placed[1] or ''}{placed[3]} of the {PLACES[placed[2].lower()]}{placed[4] or ''}"
+    return english
+
+
+def compose(english):
+    """A name made only of known terms, put together from them: noun first, then its adjectives."""
+    parts = re.match(r'([^,(\d]+?)(?: (type ?)?(\d+[A-Z]*|[IVX]+[A-Z]?))?$', english)
+    terms = {e: a for e, a in terms_ar(parts[1]).items() if e != 'type'} if parts else {}
+    if len(terms) < 2 or re.search('-(?!linked|onset)', english) or set(re.findall('[a-z]+', parts[1].lower())) - set(re.findall('[a-z]+', ' '.join(terms).lower())):
+        return ''
+    placed = sorted(terms, key=parts[1].lower().find, reverse=True)
+    return ' '.join(terms[term].split('|')[0] for term in placed) + (f" {'النوع ' if parts[2] else ''}{parts[3]}" if parts[3] else '')
+
+
+def order(lang):
+    """Arabic names with the noun in the wrong place once more, from English in the order Arabic wants."""
+    pool = concurrent.futures.ThreadPoolExecutor(16)
+
+    def one(english):
+        best, forward = (9, ''), noun_forward(english)
+        for asked, temperature in dict.fromkeys(((forward, 0.0), (english, 0.0), (forward, 0.5), (english, 0.7), (forward, 0.9))):
+            text = ask(asked, lang, temperature, terms_ar(asked))
+            for text in (text, re.sub('^(.+?)[ -]*(?:ال)?متلازمة ', r'متلازمة \1-', text) if english.lower().endswith('syndrome') else text):
+                score = 9 if problem(english, text, lang) else missing({'e': english, 't': text}, lang)
+                best = min(best, (score, text), key=lambda pair: pair[0])
+            if not best[0]:
+                break
+        own = compose(english)
+        return own if best[0] and own and missing({'e': english, 't': own}, lang) < best[0] else best[1]
+    return lambda batch: list(pool.map(one, batch))
 
 
 def terms(folder, lang):
@@ -496,7 +570,7 @@ def main(folder, lang, part, engine, seconds=6900):
     path, good, tried, rows = f'{folder}/{lang}.jsonl', set(), set(), load(folder, lang)
     for row in rows:
         tried.add((row['e'], row['by']))
-        if usable(row, lang) and (engine != 'terms' or not missing(row, lang)) and engine != 'again':
+        if usable(row, lang) and (engine not in ('terms', 'order') or not missing(row, lang)) and engine != 'again':
             good.add(row['e'])
     if part == 'words':
         wanted = [w.lower() for row in rows if row['e'] not in good for w in leftovers(row['t'], len(row['e']) >= 130)]

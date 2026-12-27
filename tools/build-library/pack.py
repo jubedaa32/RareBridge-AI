@@ -5,7 +5,7 @@
 The file split must match js/services/library.js. Prints what is still missing.
 """
 import csv, json, os, re, sys
-from translate import LANGUAGES, load, missing, shorten, usable
+from translate import LANGUAGES, WORDS_AR, load, missing, shorten, usable
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'data', 'i18n')
@@ -36,17 +36,17 @@ def main(work):
         os.makedirs(os.path.join(OUT, lang), exist_ok=True)
         machine = {}
         # The Arabic with the most of its terms right; of equals, the one made with the term list. The second try in Hindi and Bengali.
-        for row in sorted(load(work, lang), key=lambda row: (missing(row, lang), row['by'] not in ('terms', 'again'))):
+        for row in sorted(load(work, lang), key=lambda row: (missing(row, lang), row['by'] not in ('terms', 'again', 'order'))):
             if usable(row, lang):
                 machine.setdefault(row['e'], row['t'])
-        fixed = {english.lower(): name for english, name in table('corrections.tsv', lang).items()}
+        fixed = {**(WORDS_AR if lang == 'ar' else {}), **{english.lower(): name for english, name in table('corrections.tsv', lang).items()}}
 
         def by_hand(english):
             """From corrections.tsv, also for numbered forms: "cone-rod dystrophy 3"."""
             numbered = re.fullmatch(r'(.+) (\d+[A-Z]*)', english)
             return fixed.get(english.lower()) or (numbered and numbered[1].lower() in fixed and f'{fixed[numbered[1].lower()]} {numbered[2]}')
 
-        names, files, missing = {}, [{} for _ in range(DISEASE_FILES)], {'names': [], 'symptoms': [], 'texts': []}
+        names, files, left = {}, [{} for _ in range(DISEASE_FILES)], {'names': [], 'symptoms': [], 'texts': []}
         for d in conditions:
             id, own = d['id'], people[lang]
             name = by_hand(d['name']) or own['names'].get(id) or machine.get(d['name'])
@@ -55,9 +55,9 @@ def main(work):
             if name:
                 names[id] = name
             else:
-                missing['names'].append(d['name'])
+                left['names'].append(d['name'])
             if english and not text:
-                missing['texts'].append(english)
+                left['texts'].append(english)
             files[shard(id, DISEASE_FILES)][id] = [name or '', text or '']
         terms = [{} for _ in range(SYMPTOM_FILES)]
         for id, english in symptoms.items():
@@ -65,15 +65,15 @@ def main(work):
             if name:
                 terms[shard(id, SYMPTOM_FILES)][id] = name
             else:
-                missing['symptoms'].append(english)
+                left['symptoms'].append(english)
         for i, data in enumerate(files):
             write(lang, f'conditions-{i}', data)
         for i, data in enumerate(terms):
             write(lang, f'symptoms-{i}', data)
         write(lang, 'names', names)
         write(lang, 'phrases', {**table('areas.tsv', lang), **table('fabry.tsv', lang)})
-        json.dump(missing, open(f'{work}/missing-{lang}.json', 'w', encoding='utf8'), ensure_ascii=False)
-        print(lang, 'missing', {part: len(rows) for part, rows in missing.items()})
+        json.dump(left, open(f'{work}/missing-{lang}.json', 'w', encoding='utf8'), ensure_ascii=False)
+        print(lang, 'missing', {part: len(rows) for part, rows in left.items()})
 
 
 if __name__ == '__main__':

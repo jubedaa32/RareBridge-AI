@@ -13,7 +13,6 @@ acanthoma	ورم شائك
 acanthosis	شواك
 accumulation	تراكم
 achalasia	تعذر الارتخاء
-achondrogenesis	عدم تكون الغضروف
 achromatopsia	عمى الألوان الكامل
 acid	حمض
 acidemia	حمضية الدم
@@ -37,7 +36,6 @@ acyl	أسيل
 adactyly	انعدام الأصابع
 adenocarcinoma	سرطانة غدية
 adenocarcinomas	سرطانات غدية
-adenofibroma	ورم غدي ليفي
 adenoma	ورم غدي
 adenomatous	غدي
 adenomyoma	ورم عضلي غدي
@@ -89,7 +87,6 @@ angioma	ورم وعائي
 angiomyolipoma	ورم وعائي عضلي شحمي
 angiopathy	اعتلال وعائي
 angiosarcoma	ساركوما وعائية
-anhidrosis	انعدام التعرق
 aniridia	انعدام القزحية
 ankyloblepharon	التصاق الجفنين
 ankyloglossia	التصاق اللسان
@@ -138,7 +135,6 @@ asthma	ربو
 astrocytic	نجمي
 astrocytoma	ورم نجمي
 astrocytomas	أورام نجمية
-ataxia	رنح
 atherosclerosis	تصلب عصيدي
 atherosclerotic	تصلبي عصيدي
 atony	ونى
@@ -203,7 +199,6 @@ bowel	الأمعاء
 brachycephaly	قصر الرأس
 brachydactyly	قصر الأصابع
 brachymesophalangy	قصر السلاميات الوسطى
-brachyolmia	قصر الجذع
 brain	دماغ
 brainstem	جذع الدماغ
 breast	الثدي
@@ -254,7 +249,6 @@ cells	خلايا
 central	مركزي
 central nervous system	الجهاز العصبي المركزي
 centronuclear	مركزي النوى
-cephalocele	قيلة رأسية
 cerebellar	مخيخي
 cerebellum	المخيخ
 cerebral	دماغي
@@ -775,7 +769,6 @@ hyperkeratosis	فرط التقرن
 hyperkeratotic	مفرط التقرن
 hyperkinetic	فرط الحركة
 hyperlipidemia	فرط شحميات الدم
-hyperlipoproteinemia	فرط بروتينات الدم الشحمية
 hyperopia	طول النظر
 hyperostosis	فرط التعظم
 hyperoxaluria	فرط أوكسالات البول
@@ -794,7 +787,6 @@ hyperthyroidism	فرط الدرقية
 hypertrichosis	فرط الشعر
 hypertriglyceridemia	فرط ثلاثي غليسريد الدم
 hypertrophic	ضخامي
-hypertrophy	تضخم
 hypoaldosteronism	نقص الألدوستيرون
 hypocalcemia	نقص كالسيوم الدم
 hypochromic	ناقص الصباغ
@@ -827,7 +819,6 @@ hypothalamic	وطائي
 hypothalamus	الوطاء
 hypothyroidism	قصور الدرقية
 hypotonia	نقص التوتر العضلي
-hypotrichosis	قلة الشعر
 hypoventilation	نقص التهوية
 hypoxia	نقص الأكسجة
 iatrogenic	علاجي المنشأ
@@ -1117,7 +1108,6 @@ movements	حركات
 mucin	مخاطين
 mucinous	مخاطي
 mucoepidermoid	مخاطي بشراني
-mucolipidosis	داء الشحوم المخاطية
 mucopolysaccharidosis	داء عديدات السكاريد المخاطية
 mucosa	غشاء مخاطي
 mucosal	مخاطي
@@ -1165,7 +1155,6 @@ myotonic	تأتري عضلي
 myxoid	مخاطاني
 myxomatous	مخاطي
 nail	أظافر
-narcolepsy	خدار
 nares	المنخران
 nasal	الأنف
 nasal cavity	جوف الأنف
@@ -1184,8 +1173,6 @@ neoplastic	ورمي
 nephritis	التهاب الكلية
 nephrocalcinosis	كلاس كلوي
 nephrogenic	كلوي المنشأ
-nephrolithiasis	حصيات الكلى
-nephronophthisis	نيفرونوفثيسيس
 nephropathic	كلوي
 nephropathy	اعتلال الكلى
 nephrotic	كلائي
@@ -1213,7 +1200,6 @@ neurological	عصبي
 neuromuscular	عصبي عضلي
 neuronal	عصبوني
 neuronopathy	اعتلال العصبونات
-neuropathy	اعتلال الأعصاب
 neuropsychiatric	عصبي نفسي
 neutropenia	قلة العدلات
 neutrophil	العدلات
@@ -1312,7 +1298,6 @@ palmaplantar	راحي أخمصي
 palmaris	راحي
 palmoplantar	راحي أخمصي
 palpebral	جفني
-palsy	شلل
 pancreas	البنكرياس
 pancreatic	البنكرياس
 pancreatitis	التهاب البنكرياس
@@ -1466,7 +1451,6 @@ prostatitis	التهاب البروستاتا
 protein	بروتين
 proximal	قريب
 pseudoarthrosis	مفصل كاذب
-pseudohermaphroditism	خنوثة كاذبة
 pseudohypoaldosteronism	نقص الألدوستيرونية الكاذب
 pseudohypoparathyroidism	قصور الدريقات الكاذب
 pseudoobstruction	انسداد كاذب
@@ -1529,7 +1513,6 @@ retroperitoneal	خلف الصفاق
 retroperitoneum	خلف الصفاق
 reversal	انعكاس
 rhabdoid	شبيه المخطط
-rhabdomyolysis	انحلال العضلات المخططة
 rhabdomyoma	ورم عضلي مخطط
 rhabdomyosarcoma	ساركوما عضلية مخططة
 rheumatic	رثوي
@@ -1558,7 +1541,6 @@ schizencephaly	انشقاق الدماغ
 schizophrenia	الفصام
 schwann	شوان
 schwannoma	ورم شفاني
-schwannomatosis	ورام شفاني
 scleroderma	تصلب الجلد
 sclerosing	مصلب
 sclerosis	تصلب
@@ -1872,3 +1854,839 @@ yersinia	اليرسينية
 yolk	المحي
 zellweger	زيلويغر
 zoster	نطاقي
+achondrogenesis	انعدام تكون الغضروف
+acrocephalopolydactyly	تسنم الرأس مع تعدد الأصابع
+acrocephalosyndactyly	تسنم الرأس مع التصاق الأصابع
+acrodynia	ألم الأطراف (أكرودينيا)
+acrogeria	شيخوخة الأطراف المبكرة
+actinobacillosis	داء العصيات الشعية
+adenofibroma	ورم غدي ليفي
+adenohypophysitis	التهاب النخامية الغدية
+adrenomyodystrophy	الحثل الكظري العضلي
+afebrile	بلا حمى
+albuminuria	بيلة ألبومينية
+alternariosis	داء النوباء (عدوى فطرية)
+amyloidoma	ورم نشواني
+anaphylaxis	التأق (حساسية مفرطة شديدة)
+angiofibroma	ورم ليفي وعائي
+angiomyoma	ورم عضلي وعائي
+angiomyxoma	ورم مخاطي وعائي
+anhaptoglobinemia	انعدام الهابتوغلوبين في الدم
+anhidrosis	انعدام التعرق
+anoxya	انعدام الأكسجين
+atelosteogenesis	نقص تكون العظم (أتيلوستيوجينيسيس)
+athyreosis	انعدام الغدة الدرقية
+auriculoosteodysplasia	خلل التنسج الأذني العظمي
+bafopathy	اعتلال مركب BAF
+balantidiasis	داء القربيات
+blepharoconjunctivitis	التهاب الجفن والملتحمة
+bordetellosis	داء البورديتيلات
+brachyolmia	قصر الجذع (براكيولميا)
+bradyopsia	بطء الرؤية
+bradypnea	بطء التنفس
+branchioma	ورم غلصمي
+cadasil	كاداسيل (اعتلال الشرايين الدماغية الوراثي)
+camptobrachydactyly	انثناء الأصابع وقصرها
+candidemia	وجود المبيضات في الدم
+carbuncle	جمرة (تجمع دمامل)
+carcinogenicity	القدرة على إحداث السرطان
+catalepsy	الجمدة (تصلب الجسم وعدم الاستجابة)
+caveolinopathy	اعتلال الكافيولين
+cephalocele	قيلة رأسية
+chancre	القرح (قرحة تناسلية)
+checkup	فحص طبي
+chloracne	العد الكلوري
+cholecystolithiasis	حصى المرارة
+cholelithiasis	تحص صفراوي (حصى المرارة)
+chondromalacia	تلين الغضروف
+chorioamnionitis	التهاب المشيماء والسلى
+chylothorax	انصباب الكيلوس في الصدر
+coccidioidomycosis	داء الكروانيات الفطري (حمى الوادي)
+coinfection	عدوى مرافقة
+colpocephaly	توسع القرنين القذاليين للبطينين الدماغيين
+corneoiridogoniodysgenesis	خلل تكون القرنية والقزحية والزاوية
+craniorachischisis	انشقاق القحف والعمود الفقري
+cryohydrocytosis	كثرة الكريات المائية بالبرودة
+cystathioninuria	بيلة السيستاثيونين
+desminopathy	اعتلال الديسمين
+desmosterolosis	داء الديسموستيرول
+dicrocoeliasis	داء متفرعات المعي (ديكروسيليوم)
+dihydropyrimidinuria	بيلة ثنائي هيدروبيريميدين
+disorientation	التوهان
+dourine	داء الجماع الخيلي (دورين)
+dyneinopathy	اعتلال الداينين
+dysautonomia	خلل الجهاز العصبي الذاتي
+dysgammaglobulinemia	خلل غاماغلوبولين الدم
+dysphoria	انزعاج نفسي
+dysplasminogenemia	خلل البلازمينوجين في الدم
+dysspondyloenchondromatosis	خلل الفقرات مع الورام الغضروفي الباطن
+echinostomiasis	داء شوكيات الفم
+ecthyma	إكثيمة (قرحة جلدية جرثومية)
+ectomesenchymoma	ورم اللحمة المتوسطة الخارجية
+encephalitozoonosis	داء الإنسيفاليتوزون
+endarteritis	التهاب بطانة الشريان
+endocervicitis	التهاب بطانة عنق الرحم
+endomyometritis	التهاب بطانة الرحم وعضلته
+enterotoxemia	تسمم الدم المعوي
+enthesopathy	اعتلال مرتكز الوتر
+ependymoblastoma	ورم أرومي بطاني عصبي
+erythrasma	الوذح (عدوى جلدية جرثومية)
+erythroplasia	تنسج أحمر
+eunuchism	الخصاء
+euryblepharon	اتساع فتحة الجفن
+fascioloidiasis	داء المتورقات الكبيرة
+fibroadenoma	ورم غدي ليفي
+fibrochondrogenesis	خلل تكون الغضروف الليفي
+freemartinism	خنوثة أنثى التوأم في الأبقار
+frontorhiny	خلل التنسج الجبهي الأنفي (فرونتوريني)
+fusariosis	داء المغزلاويات الفطري
+galactosialidosis	داء الغالاكتوز والسياليك
+gangliocytoma	ورم الخلايا العقدية
+ganglioneuroma	ورم عصبي عقدي
+gastroduodenitis	التهاب المعدة والاثني عشر
+genochondromatosis	الورام الغضروفي التناسلي (جينوكوندروماتوسيس)
+glossodynia	ألم اللسان
+glycoproteinosis	داء البروتينات السكرية
+goniodysgenesis	خلل تكون زاوية العين
+haemonchiasis	داء الهيمونكس
+handedness	اليد المفضلة في الاستعمال
+harderoporphyria	برفيرية هاردرو
+hawkinsinuria	بيلة الهوكينسين
+hemosiderosis	داء ترسب الحديد (هيموسيديرين)
+heterotaxia	تبدل مواضع الأحشاء
+hidradenoma	ورم الغدة العرقية
+hidrocystoma	كيس الغدة العرقية
+homocarnosinosis	داء الهوموكارنوزين
+hyalitis	التهاب الجسم الزجاجي
+hydrophthalmos	موه العين
+hydroxyprolinemia	فرط هيدروكسي برولين الدم
+hyperalphalipoproteinemia	فرط بروتين ألفا الشحمي في الدم
+hyperamylasemia	فرط أميلاز الدم
+hyperbiliverdinemia	فرط بيليفيردين الدم
+hyperestrogenism	فرط الإستروجين
+hyperlipoproteinemia	فرط البروتينات الشحمية في الدم
+hyperlysinemia	فرط ليسين الدم
+hyperproinsulinemia	فرط طليعة الإنسولين في الدم
+hyperprolinemia	فرط برولين الدم
+hypersulfaturia	فرط الكبريتات في البول
+hypertrophy	تضخم
+hyperuricemia	فرط حمض اليوريك في الدم
+hypoalphalipoproteinemia	نقص بروتين ألفا الشحمي في الدم
+hypobetalipoproteinemia	نقص بروتين بيتا الشحمي في الدم
+hypochondrogenesis	نقص تكون الغضروف
+hypochondroplasia	نقص تنسج الغضروف
+hypodermyiasis	داء النغف تحت الجلد
+hypogranulosis	نقص الطبقة الحبيبية للجلد
+hypoplasminogenemia	نقص البلازمينوجين في الدم
+hypotrichosis	قلة الشعر
+hypotropia	حول سفلي
+ileocolitis	التهاب اللفائفي والقولون
+iminoglycinuria	بيلة الإيمينوغليسين
+immunophenotype	النمط الظاهري المناعي
+intertrigo	المذح (التهاب ثنايا الجلد)
+iridogoniodysgenesis	خلل تكون القزحية والزاوية
+laminopathy	اعتلال اللامين
+laryngotracheitis	التهاب الحنجرة والرغامى
+lathosterolosis	داء اللاثوستيرول
+legionellosis	داء الفيلقيات
+leptomyelolipoma	ورم شحمي سحائي نخاعي
+linkeropathy	اعتلال منطقة الربط
+lipoadenoma	ورم غدي شحمي
+lymphangioendothelioma	ورم بطاني وعائي لمفي
+lymphangiomyoma	ورم عضلي وعائي لمفي
+lymphangiosarcoma	ساركوما وعائية لمفية
+mastodynia	ألم الثدي
+megalodactyly	ضخامة الأصابع
+melanoacanthoma	ورم شائك ميلانيني
+menarche	بدء الحيض
+meningioangiomatosis	الورام الوعائي السحائي
+meningococcemia	وجود المكورات السحائية في الدم
+meningoencephalocele	قيلة سحائية دماغية
+meningomyelocele	قيلة نخاعية سحائية
+metatarsalgia	ألم مشط القدم
+miliaria	الدخنية (طفح الحر)
+monieziasis	داء المونيزيا
+mononeuropathy	اعتلال عصب واحد
+mucolipidosis	داء الشحوم المخاطية
+mycotoxicosis	التسمم بالسموم الفطرية
+myelocystocele	قيلة نخاعية كيسية
+myelomeningocele	قيلة نخاعية سحائية
+myelosuppression	تثبيط نقي العظم
+myofibroma	ورم عضلي ليفي
+myopericytoma	ورم الخلايا العضلية الحوطية
+myringosclerosis	تصلب طبلة الأذن
+myxoma	ورم مخاطي
+narcolepsy	الخدار (نوم قهري)
+nephrolithiasis	حصى الكلى
+nephronophthisis	نيفرونوفثيسس (مرض كلوي وراثي)
+nervousness	العصبية
+neuroaspergillosis	داء الرشاشيات العصبي
+neuropathy	اعتلال الأعصاب
+neurosarcoidosis	الساركويد العصبي
+neurothekeoma	ورم غمد العصب
+oculotrichodysplasia	خلل التنسج العيني الشعري
+odontochondrodysplasia	خلل التنسج السني الغضروفي
+odontohypophosphatasia	نقص الفوسفاتاز السني
+odontoleukodystrophy	حثل المادة البيضاء السني
+oesophagostomiasis	داء الفتحات المريئية
+oligoasthenoteratozoospermia	قلة النطاف ووهنها وتشوهها
+oligoastrocytoma	ورم نجمي دبقي قليل التغصن
+oligosaccharidosis	داء السكريات قليلة التعدد
+omodysplasia	خلل تنسج الكتف (أوموديسبلازيا)
+onychoheterotopia	نمو الظفر في غير موضعه
+opsismodysplasia	خلل التنسج المتأخر النضج (أوبسيسموديسبلازيا)
+osteoblastoma	ورم أرومي عظمي
+osteochondroma	ورم عظمي غضروفي
+osteocraniostenosis	تضيق القحف العظمي
+osteomalacia	تلين العظام
+osteomesopyknosis	زيادة كثافة وسط الفقرات
+osteoradionecrosis	نخر العظم الإشعاعي
+otorrhagia	نزف الأذن
+otosalpingitis	التهاب الأذن وقناة أوستاش
+ovarioleukodystrophy	حثل المادة البيضاء مع قصور المبيض
+oxoglutaricaciduria	بيلة حمض الأوكسوغلوتاريك
+palsy	شلل
+pancolitis	التهاب القولون الشامل
+pancreatoblastoma	ورم أرومي بنكرياسي
+panhypopituitarism	قصور النخامية الشامل
+parachordoma	ورم نظير الحبل الظهري
+pentasomy	تخمس صبغي
+perineurioma	ورم حول العصب
+phosphohydroxylysinuria	بيلة فوسفو هيدروكسي ليسين
+piedra	بيدرا (عدوى فطرية في الشعر)
+pilomatrixoma	ورم أرومة الشعر
+pineocytoma	ورم الخلايا الصنوبرية
+pinta	بينتا (عدوى جلدية جرثومية)
+pneumocephalus	وجود الهواء داخل الجمجمة
+pneumocystosis	داء المتكيسات الرئوية
+pneumopericardium	وجود الهواء حول القلب
+podocytopathy	اعتلال الخلايا القدمية الكلوية
+polyneuritis	التهاب الأعصاب المتعدد
+poroma	ورم مسام الغدة العرقية
+posthitis	التهاب القلفة
+proctocolitis	التهاب المستقيم والقولون
+proctosigmoiditis	التهاب المستقيم والسيني
+prostatocystitis	التهاب البروستاتا والمثانة
+prurigo	الحكاك
+pseudohermaphroditism	خنوثة كاذبة
+pseudolymphoma	لمفومة كاذبة
+pyelitis	التهاب حويضة الكلية
+pyelocystitis	التهاب حويضة الكلية والمثانة
+pyknoachondrogenesis	انعدام تكون الغضروف مع كثافة العظام
+pythiosis	داء البيثيوم
+radiculitis	التهاب الجذر العصبي
+rasopathy	اعتلال مسار RAS
+rhabdomyolysis	انحلال العضلات المخططة
+rhinophyma	فيمة الأنف (تضخم جلد الأنف)
+rhombencephalosynapsis	التحام نصفي المخيخ
+rickettsiosis	داء الريكتسيات
+saccharopinuria	بيلة السكاروبين
+sarcocystosis	داء المتكيسات العضلية
+sarcoglycanopathy	اعتلال الساركوغليكان
+sarcopenia	ضمور العضلات مع التقدم في العمر
+schwannomatosis	الورام الشفاني
+scleritis	التهاب الصلبة
+sclerocornea	تصلب القرنية
+sclerodermatomyositis	تصلب الجلد مع التهاب العضلات
+scleroperikeratitis	التهاب الصلبة ومحيط القرنية
+sclerosteosis	تصلب العظام المفرط (سكليروستيوسيس)
+sialidosis	داء السياليداز
+sialuria	بيلة حمض السياليك
+silicotuberculosis	سل مع داء السيليكا
+sitosterolemia	فرط ستيرولات النبات في الدم
+spermatocele	قيلة منوية
+sphingolipidosis	داء الشحميات السفينغولية
+spondyloarthropathy	اعتلال المفاصل الفقارية
+spongiosis	تسفنج البشرة
+staphyloenterotoxemia	تسمم الدم المعوي بالعنقوديات
+steatitis	التهاب النسيج الدهني
+steatosis	تنكس دهني
+suntan	سمرة الشمس
+synucleinopathy	اعتلال السينوكلين
+taeniasis	داء الشريطيات
+teratocarcinoma	سرطانة مسخية
+teratogenicity	القدرة على إحداث تشوهات الجنين
+toxascariasis	داء التوكساسكاريس
+toxocariasis	داء السهميات (توكسوكارا)
+tracheobronchitis	التهاب الرغامى والقصبات
+trichinosis	داء الشعرينات
+trichoblastoma	ورم أرومي شعري
+trichostrongyloidiasis	داء الأسطوانيات الشعرية
+trichostrongylosis	داء الأسطوانيات الشعرية
+tubulinopathy	اعتلال التوبولين
+tularemia	التولاريمية (حمى الأرانب)
+tympanitis	التهاب طبلة الأذن
+ureteritis	التهاب الحالب
+ureterolithiasis	حصى الحالب
+visna	فيسنا (مرض فيروسي في الأغنام)
+xanthomatosis	الورام الأصفر
+xenograft	طعم أجنبي
+xerostomia	جفاف الفم
+zygomycosis	داء الفطريات الاقترانية
+erythroleukemia	ابيضاض الدم المحمر
+hydrophobia	رهاب الماء
+impetigo	القوباء
+burn	حرق
+gonorrhea	السيلان
+polyendocrinopathy	اعتلال الغدد الصماء المتعدد
+49,xxxyy syndrome	متلازمة 49,XXXYY
+acalculous cholecystitis	التهاب المرارة بلا حصى
+acheiria, bilateral	غياب اليدين الخلقي، ثنائي الجانب
+acheiria, unilateral	غياب اليد الخلقي، أحادي الجانب
+acrocardiofacial syndrome	متلازمة الأطراف والقلب والوجه
+acrocraniofacial dysostosis	خلل التعظم في الأطراف والقحف والوجه
+acrofrontofacionasal dysostosis	خلل التعظم في الأطراف والجبهة والوجه والأنف
+acroleukopathy, symmetric	ابيضاض جلد الأطراف المتناظر
+acromelic dysplasia	خلل تنسج نهايات الأطراف
+acromicric dysplasia	خلل التنسج مع صغر الأطراف
+acrootoocular syndrome	متلازمة الأطراف والأذن والعين
+acropectoral syndrome	متلازمة الأطراف والصدر
+acropectororenal dysplasia	خلل تنسج الأطراف والصدر والكلية
+acropectorovertebral dysplasia	خلل تنسج الأطراف والصدر والفقرات
+acrorenal syndrome	متلازمة الأطراف والكلية
+acute ethmoiditis	التهاب الجيوب الغربالية الحاد
+acute pericementitis	التهاب دواعم السن الحاد
+adactylia, unilateral	غياب الأصابع الخلقي، أحادي الجانب
+adamantinomatous craniopharyngioma	ورم قحفي بلعومي مينائي
+papillary craniopharyngioma	ورم قحفي بلعومي حليمي
+adenomatosis, pulmonary	الورام الغدي الرئوي
+adrenal hyperandrogenism	فرط الأندروجين الكظري
+adrenogenital syndrome	المتلازمة الكظرية التناسلية
+adverse effect	تأثير جانبي ضار
+aggressive insulitis	التهاب جزر البنكرياس العدواني
+benign insulitis	التهاب جزر البنكرياس الحميد
+aica-ribosiduria	بيلة ريبوسيد AICA
+alobar holoprosencephaly	اندماج مقدم الدماغ اللافصي
+semilobar holoprosencephaly	اندماج مقدم الدماغ شبه الفصي
+microform holoprosencephaly	اندماج مقدم الدماغ الطفيف
+septopreoptic holoprosencephaly	اندماج مقدم الدماغ الحاجزي أمام البصري
+alopecia mucinosa	الثعلبة المخاطية
+alopecia totalis	الثعلبة الكلية (فقدان شعر الرأس كله)
+alpha-actinopathy	اعتلال ألفا أكتين
+alpha-mannosidosis	داء المانوز ألفا
+beta-mannosidosis	داء المانوز بيتا
+amebic dysentery	الزحار الأميبي
+ameloonychohypohidrotic syndrome	متلازمة المينا والأظفار ونقص التعرق
+anaerobic balanitis	التهاب الحشفة اللاهوائي
+anaerobic pneumonia	ذات الرئة اللاهوائية
+anaplastic ganglioglioma	ورم دبقي عقدي كشمي
+anauxetic dysplasia	خلل التنسج مع قصر القامة الشديد (أناوكستيك)
+aneurysm, false	أم الدم الكاذبة
+angina pectoris	الذبحة الصدرية
+angioma serpiginosum	الورم الوعائي الساعي
+angioosteohypertrophic syndrome	متلازمة تضخم الأوعية والعظام
+angioosteohypotrophic syndrome	متلازمة الأوعية مع ضمور العظام
+antiemetic effect	تأثير مضاد للقيء
+antiphospholipid syndrome	متلازمة أضداد الفوسفوليبيد
+antitragus size	حجم المرزة المقابلة في الأذن
+argininosuccinic aciduria	بيلة حمض الأرجينينوسكسينيك
+arteriosclerosis obliterans	تصلب الشرايين المسد
+arteriosclerotic retinopathy	اعتلال الشبكية الناجم عن تصلب الشرايين
+arthritis, sacroiliac	التهاب المفصل العجزي الحرقفي
+aseptic loosening	ارتخاء المفصل الصناعي من دون عدوى
+aspiration pneumonia	ذات الرئة الاستنشاقية
+atactic disorder	اضطراب رنحي
+atrial standstill	توقف الأذينين
+atrophoderma vermiculata	ضمور الجلد الدودي الشكل
+auriculocondylar syndrome	المتلازمة الأذنية اللقمية
+auroneurodental syndrome	متلازمة الأذن والأعصاب والأسنان
+autonomic dysreflexia	خلل المنعكسات اللاإرادية
+basosquamous carcinoma	سرطانة قاعدية حرشفية
+benign mastocytoma	ورم الخلايا البدينة الحميد
+benign mesonephroma	ورم الكلوة المتوسطة الحميد
+benign pecoma	ورم PEComa الحميد
+lung pecoma	ورم PEComa في الرئة
+bifid uvula	انشقاق اللهاة
+bilateral oophorectomy	استئصال المبيضين
+bipartite talus	عظم الكاحل المنشطر
+blepharocheilodontic syndrome	متلازمة الجفن والشفة والأسنان
+branchiootic syndrome	المتلازمة الغلصمية الأذنية
+bronchioloalveolar carcinoma	سرطانة قصيبية سنخية
+bronchogenic carcinoma	سرطانة قصبية المنشأ
+bronchogenic cyst	كيسة قصبية المنشأ
+bulbar polio	شلل الأطفال البصلي
+cadaver dissection	تشريح الجثة
+campomelic dysplasia	خلل التنسج مع انحناء الأطراف
+camptosynpolydactyly, complex	انثناء الأصابع والتصاقها وتعددها، معقد
+cardia cancer	سرطان فؤاد المعدة
+cardioacrofacial dysplasia	خلل تنسج القلب والأطراف والوجه
+cardioectodermal syndrome	المتلازمة القلبية الأديمية الظاهرة
+cardioembolic stroke	السكتة الدماغية الناجمة عن صمة قلبية
+cardiofaciocutaneous syndrome	المتلازمة القلبية الوجهية الجلدية
+cardiofacioneurodevelopmental syndrome	متلازمة القلب والوجه والنمو العصبي
+cardiogenetic disease	مرض قلبي وراثي
+cardiospondylocarpofacial syndrome	متلازمة القلب والفقرات والرسغ والوجه
+cardiovascular cancer	سرطان القلب والأوعية الدموية
+cardioverter defibrillator	جهاز مزيل الرجفان القالب للنظم
+carney complex	مركب كارني
+carney triad	ثالوث كارني
+carpotarsal osteochondromatosis	الورام العظمي الغضروفي في الرسغ والكاحل
+central neurocytoma	ورم الخلايا العصبية المركزي
+extraventricular neurocytoma	ورم الخلايا العصبية خارج البطينات
+cerebellar liponeurocytoma	ورم الخلايا العصبية الشحمي المخيخي
+cerebral microbleeds	نزوف دماغية دقيقة
+cerebrocostomandibular syndrome	متلازمة الدماغ والأضلاع والفك السفلي
+cerebrooculonasal syndrome	متلازمة الدماغ والعين والأنف
+cerebrorenodigital syndrome	متلازمة الدماغ والكلية والأصابع
+cerebroretinal vasculopathy	اعتلال أوعية الدماغ والشبكية
+cerulean cataract	الساد الأزرق
+cervical lymphadenitis	التهاب العقد اللمفية في الرقبة
+cervical metaplasia	حؤول عنق الرحم
+gastric metaplasia	حؤول المعدة
+cervicofacial actinomycosis	داء الشعيات في الرقبة والوجه
+cestode infections	عدوى الديدان الشريطية
+trematode infections	عدوى الديدان المثقوبة
+chikungunya encephalitis	التهاب الدماغ بفيروس شيكونغونيا
+chondroblastic osteosarcoma	ساركوما عظمية غضروفية الأرومات
+osteoblastic osteosarcoma	ساركوما عظمية بانية للعظم
+chondroid chordoma	ورم الحبل الظهري الغضروفي
+spinal chordoma	ورم الحبل الظهري في العمود الفقري
+chondroid hamartoma	ورم عابي غضروفي
+chordoid meningioma	ورم سحائي شبيه بالحبل الظهري
+choreatic disease	مرض رقصي
+choroidal neovascularization	تكون أوعية جديدة في المشيمية
+chromophobe adenoma	ورم غدي كاره للصباغ
+chronic canaliculitis	التهاب القنيات الدمعية المزمن
+clonal hematopoiesis	تكون الدم النسيلي
+closed iniencephaly	انشقاق القذال المغلق
+open iniencephaly	انشقاق القذال المفتوح
+cocoon syndrome	متلازمة الشرنقة
+commotio cordis	ارتجاج القلب
+complete cryptophthalmia	اختفاء العين الكامل
+isolated cryptophthalmia	اختفاء العين المعزول
+partial cryptophthalmia	اختفاء العين الجزئي
+congenital achiasma	غياب التصالب البصري الخلقي
+congenital entropion	انقلاب الجفن إلى الداخل الخلقي
+congenital epulis	ورم اللثة الخلقي
+congenital microcoria	صغر الحدقة الخلقي
+congenital symblepharon	التصاق الجفن بالمقلة الخلقي
+conjunctival deposit	ترسبات الملتحمة
+corneal deposit	ترسبات القرنية
+corneal astigmatism	لابؤرية القرنية
+coronary restenosis	عودة تضيق الشريان التاجي
+corticobasal syndrome	المتلازمة القشرية القاعدية
+coxoauricular syndrome	متلازمة الورك والأذن
+cranio-osteoarthropathy	اعتلال القحف والعظام والمفاصل
+craniodiaphyseal dysplasia	خلل التنسج القحفي الجدلي
+craniometaphyseal dysplasia	خلل التنسج القحفي الكردوسي
+craniofacial conodysplasia	خلل التنسج المخروطي القحفي الوجهي
+craniofacial dyssynostosis	خلل التحام عظام القحف والوجه
+craniofacial microsomia	صغر نصف الوجه والقحف
+craniofaciocardiohepatic syndrome	متلازمة القحف والوجه والقلب والكبد
+craniofaciofrontodigital syndrome	متلازمة القحف والوجه والجبهة والأصابع
+craniomicromelic syndrome	متلازمة القحف وقصر الأطراف
+craniotelencephalic dysplasia	خلل تنسج القحف والدماغ الانتهائي
+crohn jejunitis	داء كرون في الصائم
+crohn jejunoileitis	داء كرون في الصائم واللفائفي
+crohn's colitis	داء كرون في القولون
+cryptococcal meningitis	التهاب السحايا بالمستخفيات
+cystic hygroma	ورم لمفي كيسي (هيغروما)
+cystic nephroma	ورم كلوي كيسي
+mesoblastic nephroma	ورم الكلية المتوسطي الأرومة
+cystine urolithiasis	حصى السيستين البولية
+cytomegalovirus pneumonia	ذات الرئة بالفيروس المضخم للخلايا
+decubitus ulcer	قرحة الفراش (قرحة الضغط)
+dedifferentiated chondrosarcoma	ساركوما غضروفية فاقدة التمايز
+dedifferentiated liposarcoma	ساركوما شحمية فاقدة التمايز
+dendritic keratitis	التهاب القرنية الشجيري
+dermochondrocorneal dystrophy	حثل الجلد والغضروف والقرنية
+dermotrichic syndrome	متلازمة الجلد والشعر
+device complication	مضاعفات الجهاز الطبي
+diaphragmatic eventration	ارتفاع الحجاب الحاجز
+diastrophic dysplasia	خلل التنسج الحثلي (دياستروفيك)
+pseudodiastrophic dysplasia	خلل التنسج الحثلي الكاذب
+diencephalic astrocytomas	أورام نجمية في الدماغ البيني
+diencephalic cancer	سرطان الدماغ البيني
+diffuse melanocytosis	كثرة الخلايا الميلانينية المنتشرة
+digitotalar dysmorphism	تشوه الأصابع والكاحل
+diphtheritic myocarditis	التهاب عضلة القلب الخناقي
+faucial diphtheria	خناق الحلق
+disseminated chorioretinitis	التهاب المشيمية والشبكية المنتشر
+disseminated sporotrichosis	داء الشعريات المبوغة المنتشر
+diverticular disease	داء الرتوج
+drug psychosis	ذهان ناجم عن المخدرات أو الأدوية
+eccrine porocarcinoma	سرطانة مسام الغدة العرقية
+embryonic lethality	موت الأجنة
+emphysematous cholecystitis	التهاب المرارة الغازي
+encephaloclastic disorder	اضطراب تخرب الدماغ
+endomyocardial fibrosis	تليف الشغاف وعضلة القلب
+enteric anendocrinosis	غياب الخلايا الصماء المعوية
+epicanthal fold	طية زاوية العين الداخلية
+epidemic keratoconjunctivitis	التهاب القرنية والملتحمة الوبائي
+epididymal neoplasm	ورم البربخ
+epididymo-orchitis	التهاب البربخ والخصية
+epiphyses, slipped	انزلاق المشاشة
+epithelioid hemangioendothelioma	ورم بطاني وعائي شبه ظهاري
+kaposiform hemangioendothelioma	ورم بطاني وعائي شبيه بكابوزي
+erythroderma desquamativum	احمرار الجلد التوسفي
+erythroid neoplasm	ورم سلالة الكريات الحمراء
+erythrokeratodermia variabilis	احمرار وتقرن الجلد المتغير
+erythropoietic protoporphyria	البروتوبورفيرية المكونة للحمر
+essential strabismus	الحول الأساسي
+essential thrombocythemia	كثرة الصفيحات الأساسية
+extracutaneous mastocytoma	ورم الخلايا البدينة خارج الجلد
+skin mastocytoma	ورم الخلايا البدينة الجلدي
+extraosseous osteosarcoma	ساركوما عظمية خارج العظم
+eye discharge	إفرازات العين
+eyebrow/eyelashes distichiasis	ازدواج صف الأهداب أو الحاجب
+faciocardiorenal syndrome	متلازمة الوجه والقلب والكلية
+faciodigitogenital syndrome	متلازمة الوجه والأصابع والأعضاء التناسلية
+familial anetoderma	ارتخاء الجلد البقعي العائلي
+familial angiolipomatosis	الورام الشحمي الوعائي العائلي
+familial cylindromatosis	الورام الأسطواني العائلي
+familial hypodysfibrinogenemia	نقص وخلل فيبرينوجين الدم العائلي
+familial keratoacanthoma	الورم الشائك المتقرن العائلي
+fecal incontinence	سلس البراز
+fetal erythroblastosis	داء أرومات الحمر الجنيني
+fetomaternal transfusion	انتقال دم الجنين إلى الأم
+fibromyxoid tumor	ورم ليفي مخاطي
+fibronectin glomerulopathy	اعتلال الكبيبات بالفيبرونكتين
+fibrosarcomatous osteosarcoma	ساركوما عظمية ليفية
+filarial elephantiasis	داء الفيل الفيلاري
+follow-up	متابعة طبية
+fountain syndrome	متلازمة فاونتن
+fried syndrome	متلازمة فريد
+grange syndrome	متلازمة غرانج
+german syndrome	متلازمة جيرمان
+steel syndrome	متلازمة ستيل (Steel)
+primrose syndrome	متلازمة بريمروز
+fractures, ununited	كسور غير ملتئمة
+functional laterality	تفضيل أحد جانبي الجسم
+fundus albipunctatus	قاع العين ذو النقط البيضاء
+fundus pulverulentus	قاع العين الغباري
+tigroid fundus	قاع العين النمري
+gangrenous appendicits	التهاب الزائدة الدودية الغنغريني
+gastroesophageal disease	مرض المعدة والمريء
+generalized scaling	توسف الجلد المعمم
+genetic acrokeratoderma	تقرن جلد الأطراف الوراثي
+genetic erythrokeratoderma	احمرار وتقرن الجلد الوراثي
+genetic polyendocrinopathy	اعتلال الغدد الصماء المتعدد الوراثي
+glabellar hemangioma	ورم وعائي بين الحاجبين
+glanzmann thrombasthenia	وهن الصفيحات لغلانزمان
+glomus tumor	ورم كبي (غلوموس)
+glomuvenous malformation	تشوه وريدي كبي
+glossopalatine ankylosis	التصاق اللسان بالحنك
+gonococcal endophthalmia	التهاب باطن العين بالمكورات البنية
+gonococcal iridocyclitis	التهاب القزحية والجسم الهدبي بالمكورات البنية
+gonococcal synovitis	التهاب الغشاء الزليلي بالمكورات البنية
+gonococcal urethritis	التهاب الإحليل بالمكورات البنية
+granulomatous angiitis	التهاب الأوعية الحبيبي
+graves disease	داء غريفز (فرط نشاط الغدة الدرقية)
+graves ophthalmopathy	اعتلال العين في داء غريفز
+heartwater disease	داء موه القلب (هارتووتر)
+heat stroke	ضربة الحر
+helix rolling	انطواء حتار الأذن
+helminthiasis, animal	داء الديدان في الحيوانات
+hemangiopericytic tumor	ورم الخلايا الحوطية الوعائية
+hemifacial hypertrophy	تضخم نصف الوجه
+hemifacial myohyperplasia	فرط تنسج عضلات نصف الوجه
+hepatoerythropoietic porphyria	البرفيرية الكبدية المكونة للحمر
+hereditary geniospasm	رعشة الذقن الوراثية
+hereditary neutrophilia	كثرة العدلات الوراثية
+herpes labialis	هربس الشفة
+herpetic vulvovaginitis	التهاب الفرج والمهبل الهربسي
+trichomonal vulvovaginitis	التهاب الفرج والمهبل بالمشعرات
+hidradenitis suppurativa	التهاب الغدد العرقية القيحي
+histiocytoid cardiomyopathy	اعتلال عضلة القلب شبيه المنسجات
+histoplasma pericarditis	التهاب التامور بالنوسجات
+hypercalcemic sarcoidosis	الساركويد مع فرط الكالسيوم
+hypercholanemia, familial	فرط الأحماض الصفراوية في الدم العائلي
+hyperlordotic gait	مشية مع فرط تقعر أسفل الظهر
+hypertensive nephropathy	اعتلال الكلية الناجم عن ارتفاع ضغط الدم
+hyperthyroxinemia, dystransthyretinemic	فرط ثيروكسين الدم الناجم عن خلل الترانسثيريتين
+hypnic headache	صداع النوم
+hypocalcemic rickets	الكساح الناجم عن نقص الكالسيوم
+hypouricemia, renal	نقص حمض اليوريك في الدم، كلوي
+ichthyosis hystrix	السماك الشوكي (هيستريكس)
+idiopathic camptocormia	انحناء الجذع مجهول السبب
+infectious ectromelia	جدري الفئران
+infectious embryofetopathy	اعتلال الجنين العدوائي
+internal hordeolum	شعيرة الجفن الداخلية
+internalizing disorder	اضطراب نفسي داخلي التوجه
+intestinal impaction	انحشار الأمعاء
+intimal sarcoma	ساركوما الطبقة الباطنة للأوعية
+intramuscular hemangioma	ورم وعائي داخل العضلة
+intraneural perineurioma	ورم حول العصب داخل العصب
+malignant perineurioma	ورم حول العصب الخبيث
+intraocular medulloepithelioma	ورم ظهاري نخاعي داخل العين
+isochromosomy yp	صبغي متساو Yp
+isochromosomy yq	صبغي متساو Yq
+isochromosome y	صبغي متساو Y
+isolated amyelia	غياب النخاع الشوكي المعزول
+isolated distichiasis	ازدواج صف الأهداب المعزول
+isolated hemihyperplasia	فرط تنسج نصف الجسم المعزول
+isolated hyperchlorhidrosis	فرط الكلور في العرق المعزول
+isolated hyperferritinemia	فرط فيريتين الدم المعزول
+isolated scaphocephaly	الرأس الزورقي المعزول
+isovaleric acidemia	حمضية الدم بحمض الإيزوفاليريك
+ito hypomelanosis	نقص الميلانين لإيتو
+jugulotympanic paraganglioma	ورم المستقتمات الوداجي الطبلي
+parasympathetic paraganglioma	ورم المستقتمات اللاودي
+sympathetic paraganglioma	ورم المستقتمات الودي
+juvenile dermatomyositis	التهاب الجلد والعضلات اليفعي
+juvenile osteochondrosis	تنكس عظمي غضروفي يفعي
+juvenile polymyositis	التهاب العضلات المتعدد اليفعي
+juxtacortical osteosarcoma	ساركوما عظمية مجاورة لقشرة العظم
+keratinopathic ichthyosis	السماك الناجم عن خلل الكيراتين
+kinsship syndrome	متلازمة KINSSHIP
+kyphomelic dysplasia	خلل التنسج مع انحناء الأطراف القصيرة
+ladd syndrome	متلازمة LADD
+lamellar ichthyosis	السماك الصفائحي
+laryngopharyngeal reflux	الارتجاع الحنجري البلعومي
+lateral epicondylitis	مرفق التنس (التهاب اللقيمة الوحشية)
+leprosy, paucibacillary	الجذام قليل العصيات
+leptomeningeal metastasis	نقائل السحايا الرقيقة
+leri pleonosteosis	فرط التعظم لليري
+leukemoid reaction	تفاعل شبيه بابيضاض الدم
+leukonychia totalis	ابيضاض الأظفار الكلي
+leukoplakia, hairy	الطلاوة البيضاء المشعرة
+lichen nitidus	الحزاز اللامع
+lichen planopilaris	الحزاز المسطح الشعري
+lingual goiter	دراق لساني
+lingual thyroid	غدة درقية لسانية
+lipoatrophic diabetes	السكري مع ضمور الدهون
+lipoprotein glomerulopathy	اعتلال الكبيبات بالبروتين الشحمي
+livedo reticularis	التزرق الشبكي
+loricrin keratoderma	تقرن الجلد المرتبط باللوريكرين
+lung lymphangioleiomyomatosis	الورام العضلي الأملس الوعائي اللمفي في الرئة
+lymphoid hemopathy	اعتلال الدم اللمفاوي
+myeloid hemopathy	اعتلال الدم النقوي
+lymphomatoid papulosis	الحطاط اللمفوماني
+maculopapular eruption	طفح بقعي حطاطي
+malignant myoepithelioma	ورم ظهاري عضلي خبيث
+malunion fracture	كسر ملتئم التئاما معيبا
+mandibuloacral dysplasia	خلل تنسج الفك السفلي والأطراف
+medical procedure	إجراء طبي
+megabladder, congenital	ضخامة المثانة الخلقية
+melanotic neurilemmoma	ورم شفاني ميلانيني
+meningeal melanocytoma	ورم الخلايا الميلانينية السحائي
+meningothelial meningioma	ورم سحائي ظهاري
+metaplastic meningioma	ورم سحائي حؤولي
+psammomatous meningioma	ورم سحائي رملي
+secretory meningioma	ورم سحائي إفرازي
+metanephric adenoma	ورم غدي كلوي بعدي
+metaphyseal acroscyphodysplasia	خلل التنسج الكردوسي الكأسي في الأطراف
+metaphyseal anadysplasia	خلل التنسج الكردوسي العابر
+metatropic dysplasia	خلل التنسج المتغير (ميتاتروبيك)
+metopic craniosynostosis	التحام الدرز الجبهي الباكر
+microtriplication 11q24.1	تكرار ثلاثي دقيق في 11q24.1
+miliaria rubra	الدخنية الحمراء (طفح الحر)
+milker's nodule	عقيدة الحالبين
+monoclonal gammopathy	اعتلال الغلوبولين المناعي وحيد النسيلة
+monogenic diabetes	السكري أحادي الجين
+monogenic epilepsy	الصرع أحادي الجين
+mononeuritis multiplex	التهاب الأعصاب المفردة المتعدد
+morton neuroma	ورم مورتون العصبي
+muscle strain	إجهاد العضلات (شد عضلي)
+mycoplasma encephalitis	التهاب الدماغ بالمفطورات
+myomatous neoplasm	ورم عضلي
+necrobiotic xanthogranuloma	ورم حبيبي أصفر نخري
+neointimal hyperplasia	فرط تنسج البطانة الجديدة للأوعية
+neovascular glaucoma	زرق الأوعية المستحدثة
+neuralgic amyotrophy	ضمور عضلي مع ألم عصبي
+neurenteric cyst	كيسة عصبية معوية
+neuroblastic tumor	ورم الأرومات العصبية
+neurocardiofaciodigital syndrome	متلازمة الأعصاب والقلب والوجه والأصابع
+neurofaciodigitorenal syndrome	متلازمة الأعصاب والوجه والأصابع والكلية
+neuroocular syndrome	المتلازمة العصبية العينية
+neurooculocardiogenitourinary syndrome	متلازمة الأعصاب والعين والقلب والجهاز البولي التناسلي
+neurooculorenal syndrome	المتلازمة العصبية العينية الكلوية
+neurotic disorder	اضطراب عصابي
+neutropenic enterocolitis	التهاب الأمعاء والقولون مع قلة العدلات
+neutrophilic bronchiectasis	توسع القصبات العدلي
+nonischemic cardiomyopathy	اعتلال عضلة القلب غير الإقفاري
+notochordal tumor	ورم الحبل الظهري
+ocular onchocerciasis	داء كلابية الذنب العيني (عمى الأنهار)
+ocular siderosis	ترسب الحديد في العين
+oculoauricular syndrome	المتلازمة العينية الأذنية
+oculocerebrocutaneous syndrome	متلازمة العين والدماغ والجلد
+oculocerebrodental syndrome	متلازمة العين والدماغ والأسنان
+oculomucocutaneous syndrome	متلازمة العين والأغشية المخاطية والجلد
+oculoosteocutaneous syndrome	متلازمة العين والعظام والجلد
+oculootodental syndrome	متلازمة العين والأذن والأسنان
+oculotrichoanal syndrome	متلازمة العين والشعر والشرج
+oculovertebral syndrome	متلازمة العين والفقرات
+odontotrichomelic syndrome	متلازمة الأسنان والشعر والأطراف
+oligoastrocytic tumor	ورم نجمي دبقي قليل التغصن
+oligocone trichromacy	قلة مخاريط الشبكية مع رؤية ثلاثية الألوان
+ophthalmomandibulomelic dysplasia	خلل تنسج العين والفك السفلي والأطراف
+optic papillitis	التهاب الحليمة البصرية
+oral leukoedema	وذمة بيضاء في الفم
+oroficial granulomatosis	الورام الحبيبي الفموي الوجهي
+osteochondritis dissecans	التهاب العظم والغضروف السالخ
+osteoglophonic dysplasia	خلل التنسج العظمي الأجوف
+osteootohepatoenteric syndrome	متلازمة العظام والأذن والكبد والأمعاء
+otofaciocervical syndrome	متلازمة الأذن والوجه والرقبة
+ovarian gynandroblastoma	ورم أرومي ذكري أنثوي في المبيض
+pancreatic gastrinoma	ورم غاستريني في البنكرياس
+pancreatic glucagonoma	ورم غلوكاغوني في البنكرياس
+pancreatic insulinoma	ورم إنسوليني في البنكرياس
+pancreatic somatostatinoma	ورم سوماتوستاتيني في البنكرياس
+pancreatic vipoma	ورم فيبوما في البنكرياس
+pancreaticobiliary malunion	الاتصال الشاذ بين قناتي البنكرياس والصفراء
+paralysis, obstetric	الشلل الولادي
+paralytic poliomyelitis	شلل الأطفال الشللي
+paralytic strabismus	الحول الشللي
+paraphilic disorder	اضطراب الشذوذ الجنسي (بارافيليا)
+parietal foramina	ثقوب العظم الجداري
+parkinsonian disorder	اضطراب باركنسوني
+paroxysmal hemicrania	ألم نصف الرأس الانتيابي
+pars planitis	التهاب الجزء المسطح من العين
+pathologic nystagmus	رأرأة مرضية
+pathological gambling	القمار المرضي
+paucigranulocytic bronchiectasis	توسع القصبات قليل المحببات
+pelviscapular dysplasia	خلل تنسج الحوض والكتف
+pemphigus vulgaris	الفقاع الشائع
+peri-implantitis	التهاب حول الغرسة السنية
+periampullary adenoma	ورم غدي حول أمبولة فاتر
+periapical granuloma	ورم حبيبي حول ذروة السن
+pericytic neoplasm	ورم الخلايا الحوطية
+perimeningeal infections	عدوى حول السحايا
+periodontitis, aggressive	التهاب دواعم السن العدواني
+periosteal chondroma	ورم غضروفي سمحاقي
+periosteal chondrosarcoma	ساركوما غضروفية سمحاقية
+periprosthetic fractures	كسور حول المفصل الصناعي
+periprosthetic osteolysis	انحلال العظم حول المفصل الصناعي
+petaloid toenail	ظفر قدم بتلي الشكل
+phacogenic glaucoma	زرق ناجم عن عدسة العين
+phakomatosis cesioflammea	الورام العدسي الأزرق اللهبي
+phakomatosis cesiomarmorata	الورام العدسي الأزرق الرخامي
+phakomatosis pigmentovascularis	الورام العدسي الصباغي الوعائي
+phakomatosis spilorosea	الورام العدسي البقعي الوردي
+pharyngoconjunctival fever	الحمى البلعومية الملتحمية
+phencyclidine abuse	إساءة استعمال الفينسيكليدين
+phototoxic dermatitis	التهاب الجلد السمي الضوئي
+pili bifurcati	تشعب الشعر
+pili gemini	الشعر التوأم
+placental retention	احتباس المشيمة
+placental villitis	التهاب زغابات المشيمة
+plexiform ameloblastoma	ورم أرومي مينائي ضفيري
+plexiform neurofibroma	ورم ليفي عصبي ضفيري
+pneumococcal bacteremia	تجرثم الدم بالمكورات الرئوية
+pneumococcal meningitis	التهاب السحايا بالمكورات الرئوية
+pneumococcal pneumonia	ذات الرئة بالمكورات الرئوية
+pneumovirus infections	عدوى الفيروسات الرئوية
+posterior meningocele	قيلة سحائية خلفية
+postgastrectomy syndrome	متلازمة ما بعد استئصال المعدة
+postherpetic neuralgia	الألم العصبي التالي للهربس
+postinfectious encephalitis	التهاب الدماغ التالي للعدوى
+postinfectious vasculitis	التهاب الأوعية الدموية التالي للعدوى
+postpericardiotomy syndrome	متلازمة ما بعد بضع التامور
+postprandial hyperlipidemia	فرط شحميات الدم بعد الأكل
+postprandial hypotension	انخفاض ضغط الدم بعد الأكل
+primary erythermalgia	احمرار الأطراف المؤلم الأولي
+prolymphocytic leukemia	ابيضاض الدم بطلائع اللمفاويات
+prostate calculus	حصاة البروستاتا
+urethral calculus	حصاة الإحليل
+proteostasis deficiencies	خلل توازن البروتينات
+protozoal dysentery	الزحار بالأوليات
+prurigo nodularis	الحكاك العقيدي
+pseudoaminopterin syndrome	متلازمة الأمينوبترين الكاذبة
+pseudofolliculitis barbae	التهاب جريبات اللحية الكاذب
+pseudomembranous enterocolitis	التهاب الأمعاء والقولون الغشائي الكاذب
+pseudomyxoma peritonei	الورم المخاطي الكاذب في الصفاق
+pseudoprogeria syndrome	متلازمة الشيخوخة المبكرة الكاذبة
+pseudoxanthoma elasticum	الورم الأصفر الكاذب المرن
+psoriasis vulgaris	الصدفية الشائعة
+pulmonary aspergilloma	ورم رشاشي رئوي
+pulmonary blastoma	ورم أرومي رئوي
+pulverulent cataract	الساد الغباري
+purpura fulminans	الفرفرية الخاطفة
+pyoderma gangrenosum	تقيح الجلد الغنغريني
+rare dyslipidemia	خلل شحميات الدم النادر
+syndromic dyslipidemia	خلل شحميات الدم المتلازمي
+rare hypolipidemia	نقص شحميات الدم النادر
+ravine syndrome	متلازمة رافين
+rahman syndrome	متلازمة رحمن
+renal colic	المغص الكلوي
+renal glycosuria	بيلة سكرية كلوية
+respiratory aspiration	استنشاق مواد إلى الرئة
+respiratory depression	تثبيط التنفس
+restrictive dermopathy	اعتلال الجلد المقيد
+reticular pseudodrusen	براريق كاذبة شبكية
+retinal break	تمزق الشبكية
+retinohepatoendocrinologic syndrome	متلازمة الشبكية والكبد والغدد الصماء
+retrobulbar hemorrhage	نزف خلف المقلة
+retrobulbar neuritis	التهاب العصب البصري خلف المقلة
+retrocochlear disease	مرض خلف القوقعة
+salmonella discitis	التهاب القرص بالسالمونيلا
+salmonella gastroenteritis	التهاب المعدة والأمعاء بالسالمونيلا
+salmonella infections	عدوى السالمونيلا
+salpingo-oophoritis	التهاب البوق والمبيض
+schistosomiasis japonica	داء البلهارسيا اليابانية
+schistosomiasis mansoni	داء البلهارسيا المنسونية
+scimitar syndrome	متلازمة السيف المعقوف
+scleredema adultorum	وذمة الجلد الصلبة عند البالغين
+sigmoid neoplasm	ورم القولون السيني
+skin sensitization	تحسس الجلد
+somatoform disorder	اضطراب جسدي الشكل
+spermatocytic seminoma	ورم منوي نطفي الخلايا
+spinal osteochondrosis	تنكس عظمي غضروفي في العمود الفقري
+spinal osteophytosis	نوابت عظمية في العمود الفقري
+spitzoid melanoma	ميلانوما شبيهة بسبيتز
+spondylocamptodactyly syndrome	متلازمة الفقرات وانثناء الأصابع
+spondylodysplastic dysplasia	خلل التنسج الفقاري
+spondyloperipheral dysplasia	خلل التنسج الفقاري المحيطي
+spondylosis, cervical	تنكس فقرات الرقبة
+staphylococcal pneumonia	ذات الرئة بالمكورات العنقودية
+staphylococcal toxemia	تسمم الدم بالمكورات العنقودية
+staphylococcus discitis	التهاب القرص بالمكورات العنقودية
+status epilepticus	الحالة الصرعية المستمرة
+stenosing tenosynovitis	التهاب غمد الوتر المضيق
+streptococcal meningitis	التهاب السحايا بالمكورات العقدية
+streptococcal pharyngitis	التهاب البلعوم بالمكورات العقدية
+striatonigral degeneration	التنكس المخططي الأسود
+subependymal glioma	ورم دبقي تحت البطانة العصبية
+submandibular adenitis	التهاب الغدة تحت الفك السفلي
+subphrenic abscess	خراج تحت الحجاب الحاجز
+syphilitic encephalitis	التهاب الدماغ الزهري
+syringocystadenoma papilliferum	ورم غدي كيسي عرقي حليمي
+testicular hydrocele	قيلة مائية في الخصية
+tetragametic chimerism	الخيمرية رباعية الأعراس
+tetramelic monodactyly	إصبع واحد في كل من الأطراف الأربعة
+thoracomelic dysplasia	خلل تنسج الصدر والأطراف
+thyrocerebrorenal syndrome	متلازمة الدرقية والدماغ والكلية
+thyroid hemiagenesis	غياب نصف الغدة الدرقية
+tibial adamantinoma	ورم مينائي في الظنبوب
+tinea imbricata	سعفة متراكبة
+tinea unguium	سعفة الأظفار
+toxic dermatosis	جلاد سمي
+tracheobronchial amyloidosis	داء نشواني في الرغامى والقصبات
+tragus size	حجم وتدة الأذن
+trichodental syndrome	متلازمة الشعر والأسنان
+trichohepatoneurodevelopmental syndrome	متلازمة الشعر والكبد والنمو العصبي
+trichomonas balanoposthitis	التهاب الحشفة والقلفة بالمشعرات
+trichorhinophalangeal syndrome	متلازمة الشعر والأنف والسلاميات
+trichorrhexis invaginata	شعر الخيزران (تقصف الشعر الانغلافي)
+truncal dystonia	خلل توتر الجذع
+tuberculosis, avian	سل الطيور
+tuberculosis, bovine	سل الأبقار
+tuberculous empyema	دبيلة سلية
+ureaplasma urethritis	التهاب الإحليل بالميورة
+uridine-cytidineuria	بيلة اليوريدين والسيتيدين
+urocanic aciduria	بيلة حمض اليوروكانيك
+uterine hyperstimulation	فرط تنبيه الرحم
+uterine inertia	قصور تقلصات الرحم
+uvea neoplasm	ورم العنبية
+uveoparotid fever	الحمى العنبية النكفية
+vacuolar neuromyopathy	اعتلال العصب والعضل الفجوي
+vascular ectasia	توسع الأوعية
+vasculitic neuropathy	اعتلال الأعصاب الناجم عن التهاب الأوعية
+velopharyngeal dysfunction	خلل وظيفة شراع الحنك والبلعوم
+vertebrobasilar insufficiency	القصور الفقري القاعدي
+visuospatial impairment	ضعف الإدراك البصري المكاني
+vitreous syneresis	تميع الجسم الزجاجي
+vulvar syringoma	ورم الغدد العرقية في الفرج
+vulvar trichoepithelioma	ورم ظهاري شعري في الفرج
+waldenstrom macroglobulinemia	غلوبولينمية فالدنشتروم الكبروية
+weil's disease	داء ويل
+wet beriberi	البريبري الرطب
+xanthogranulomatous pyelonephritis	التهاب الحويضة والكلية الحبيبي الأصفر
+yang deficiency	نقص اليانغ (الطب الصيني)
+usher syndrome	متلازمة أوشر
+fibrodysplasia ossificans progressiva	خلل التنسج الليفي المعظم المترقي
+acquired immunodeficiency	نقص المناعة المكتسب
+chronic endometritis	التهاب بطانة الرحم المزمن
+ataxia	رنح
+hyperopia, high	طول النظر الشديد
+bullous keratopathy	اعتلال القرنية الفقاعي
