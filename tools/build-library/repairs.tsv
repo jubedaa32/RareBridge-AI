@@ -257,3 +257,72 @@ bn	asthma		আস্থমা	হাঁপানি
 hi	whorl\w*	prostitut	वेश्या	भँवरदार
 hi	paranoid		पागल	पैरानॉयड (अत्यधिक शक वाला)
 bn	naive		বোকা|বদমেজাজি	নাইভ
+hi	\w*blasts?	explosi|blast injur	विस्फोटों	ब्लास्ट कोशिकाओं
+hi	\w*blasts?	explosi|blast injur	विस्फोटक कोशिकाओं|विस्फोट कोशिकाओं	ब्लास्ट कोशिकाओं
+hi	\w*blast\w*	explosi|blast injur	विस्फोटक|विस्फोट	ब्लास्ट
+hi	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus	बछड़ों|बछड़े की|बछड़ा|बछड़े	पिंडली की मांसपेशी
+hi	temporal	temporary|temporally|transient	अस्थायी	टेम्पोरल
+hi	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		संस्कृतियों|संस्कृति	कल्चर
+hi	mass(es)?	population|public	जनता	गाँठें
+hi	labou?r	manual	प्रसूति श्रम|श्रम	प्रसव
+hi	soles?|plantar	\bonly\b	एकमात्र	तलवे के
+hi	\w*lids?|palpebral		ढक्कन	पलक
+hi	\w*secret\w*	occult|secretly	गुप्त(?= होत| कर)	स्रावित
+hi	\w*secret\w*	occult|secretly	गुप्त|गोपनीय	स्रावी
+hi	joints?	combined|compound|conjoined	संयुक्त(?= गतिशीलता| हाइपरलैक्सिटी| शिथिलता| कैप्सूल)	जोड़ों की
+hi	colon|colonic	colony|colonies	उपनिवेशिक|उपनिवेश	बड़ी आंत के
+hi	\w*vill(ous|i|us)	notorious	कुख्यात|खलनायक	विलस
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণগুলির	ব্লাস্ট কোষগুলির
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণগুলি	ব্লাস্ট কোষগুলি
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণের|বিস্ফোরনের	ব্লাস্ট কোষের
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণ	ব্লাস্ট
+bn	\w*nails?		পেরেকের	নখের
+bn	\w*nails?		পেরেক	নখ
+bn	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus	বাছুরের|বাছুর(?= পেশ)	পায়ের গুলের
+bn	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus	বাছুর	পায়ের গুল
+bn	temporal	temporary|temporally|transient	অস্থায়ী|সাময়িক	টেম্পোরাল
+bn	mass(es)?	population|public	জনসাধারণের	পিণ্ডের
+bn	mass(es)?	population|public	জনসাধারণ	পিণ্ড
+bn	labou?r	manual	শ্রমের	প্রসবের
+bn	labou?r	manual	প্রসব শ্রম|প্রসূতি শ্রম|শ্রম	প্রসব
+bn	soles?|plantar	\bonly\b	একমাত্রটি	তলাটি
+bn	soles?|plantar	\bonly\b	একমাত্র	তলার
+bn	\w*lids?|palpebral		ঢাকনাটির|ঢাকনার	চোখের পাতার
+bn	\w*lids?|palpebral		ঢাকনা	চোখের পাতা
+bn	\w*secret\w*	occult|secretly	গোপন(?= কর)	নিঃসরণ
+bn	\w*secret\w*	occult|secretly	গোপনীয়|গোপন	নিঃসরণকারী
+bn	\w*vill(ous|i|us)		কুৎসিত|দুষ্টু	ভিলাস
+bn	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		সংস্কৃতির	কালচারের
+bn	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		সংস্কৃতিতে	কালচারে
+bn	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		সংস্কৃতিক|সংস্কৃতি	কালচার
+ar	\w*blast\w*	explosi|blast injur	للانفجارات	للخلايا الأرومية
+ar	\w*blast\w*	explosi|blast injur	الانفجارات	الخلايا الأرومية
+ar	\w*blast\w*	explosi|blast injur	الانفجار	الأرومية
+ar	\w*blast\w*	explosi|blast injur	انفجار	أرومية
+ar	\w*nails?		بمسامير	بأظافر
+ar	\w*nails?		مسامير	أظافر
+ar	\w*nails?		المسمار	الظفر
+ar	\w*nails?		مسمار	ظفر
+ar	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus|ephemeral	العجول|العجل	ربلة الساق
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	والنخيل	وراحتي اليدين
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخيل	راحتي اليدين
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخيلية	الراحية
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخيلي	الراحي
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخلة	راحة اليد
+ar	soles?|\w*plantar		والنعال|ونعال	وباطن القدمين
+ar	soles?|\w*plantar		النعال|نعال	باطن القدمين
+ar	soles?|\w*plantar	\bonly\b	والوحيد	وباطن القدم
+ar	pupils?|pupillary		تلميذ	حدقة
+ar	moles?	hydatidiform	الخلد	الشامات
+ar	hydatidiform		الخلد عداري الكامل	الرحى العدارية الكاملة
+ar	hydatidiform		الخلد الكامل	الرحى الكاملة
+ar	hydatidiform		الخلد عداري|الخلد هيداتيديفورم	الرحى العدارية
+ar	hydatidiform		الخلد	الرحى
+ar	joints?		استبدال مشترك	استبدال مفصل
+ar	joints?		مرض مشترك تنكسي	مرض مفصلي تنكسي
+ar	joints?		الكبسولة المشتركة	الكبسولة المفصلية
+ar	joints?		وانقباضات مشتركة	وتقفعات مفصلية
+zh	short palm		短棕榈树	手掌短
+zh	Pfeiffer-Palm		费伊弗-棕榈	费伊弗-帕尔姆
+ar	palmo\w*|\w*plantar		والخضاري	والأخمصي
+hi	anoctaminopathy\w*		Anoctaminopathy-5	एनोक्टामिनोपैथी-5
