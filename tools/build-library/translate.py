@@ -409,7 +409,9 @@ def problem(english, text, lang):
 
 
 def ask(english, lang, temperature=0.0, hints=True):
-    words = [(m[0], row[lang].split('|')[0]) for pattern, row in GLOSSARY if '\\w' not in row['en'] and row[lang] and (m := pattern.search(english))][:8] if hints is True else list(hints.items()) if hints else []
+    """Hints are the first word of each glossary entry, so that has to be a whole word; one Chinese
+    character alone is only there for the check (told 皮, the model never writes 皮肤)."""
+    words = [(m[0], row[lang].split('|')[0]) for pattern, row in GLOSSARY if '\\w' not in row['en'] and row[lang] and (lang != 'zh' or len(row[lang].split('|')[0]) > 1) and (m := pattern.search(english))][:8] if hints is True else list(hints.items()) if hints else []
     prompt = (ASK_TERM if english.isalpha() else ASK).format(LANGUAGES[lang], english)
     if words:
         prompt = 'Reference the following translations:\n' + '\n'.join(f'{a} translates to {b}' for a, b in words) + '\n\n' + prompt
@@ -422,9 +424,10 @@ def ask(english, lang, temperature=0.0, hints=True):
 def hy(lang, tries=None):
     tries = tries or (((0.0, True), (0.0, False), (0.5, True)) if lang == 'zh' else ((0.0, False), (0.0, True), (0.5, True)))
     pool = concurrent.futures.ThreadPoolExecutor(32)
+    plain_first = ((0.0, False), (0.0, True), (0.5, True))
 
     def one(english):
-        for temperature, hints in tries:
+        for temperature, hints in plain_first if len(english) >= 100 else tries:
             text = ask(english, lang, temperature, hints)
             if not problem(english, text, lang):
                 break
