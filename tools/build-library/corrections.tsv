@@ -122,7 +122,7 @@ rectal signet ring cell adenocarcinoma				سرطان المستقيم الغدي
 gastric small cell neuroendocrine carcinoma				سرطان المعدة العصبي الصماوي صغير الخلايا	
 leptomeningeal melanoma				الورم الميلانيني في السحايا الرقيقة	
 Peutz-Jeghers polyp		波伊茨-耶格斯息肉		سليلة بوتز-جيغرز	
-Peutz-Jeghers polyp of the stomach				سليلة بوتز-جيغرز في المعدة	
+Peutz-Jeghers polyp of the stomach			पेट का प्यूट्ज़-जेगर्स पॉलिप	سليلة بوتز-جيغرز في المعدة	পাকস্থলীর পিউটজ-জেগার্স পলিপ
 transient neonatal diabetes, dominant/recessive				السكري الوليدي العابر، سائد/متنحٍ	
 congenital myasthenic syndrome, dominant/recessive				متلازمة الوهن العضلي الخلقي، سائدة/متنحية	
 neuronal ceroid-lipofuscinosis, dominant/recessive				داء الليبوفوسين السيرويدي العصبي، سائد/متنحٍ	
@@ -133,7 +133,7 @@ uterine corpus epithelioid leiomyoma				ورم جسم الرحم العضلي ا
 uterine corpus choriocarcinoma				سرطانة مشيمائية في جسم الرحم	
 uterine corpus neuroendocrine neoplasm				ورم عصبي صماوي في جسم الرحم	
 autosomal dominant oculocutaneous albinism				المهق العيني الجلدي الجسمي السائد	
-PBRM1-related BAFopathy		PBRM1相关BAF复合体病		اعتلال معقد BAF المرتبط بمورثة PBRM1	
+PBRM1-related BAFopathy		PBRM1相关BAF复合体病	PBRM1 से संबंधित BAF-विकार	اعتلال معقد BAF المرتبط بمورثة PBRM1	PBRM1-সম্পর্কিত BAF-ব্যাধি
 Benign Salivary Gland Myoepithelioma				ورم عضلي ظهاري حميد في الغدة اللعابية	
 cryptogenic late-onset epileptic spasms				التشنجات الصرعية المتأخرة مجهولة السبب	
 phalangeal microgeodic syndrome		指骨微小囊状病变综合征		متلازمة التجاويف الدقيقة في السلاميات	
@@ -491,7 +491,7 @@ astrocytic tumor		星形细胞肿瘤
 primary hyperthyroidism		原发性甲状腺功能亢进症			
 appendix neuroendocrine tumor G1		阑尾神经内分泌肿瘤G1级			
 small intestinal neuroendocrine tumor G1		小肠神经内分泌肿瘤G1级			
-adult polyglucosan body disease		成人多聚葡聚糖体病			
+adult polyglucosan body disease	enfermedad por cuerpos de poliglucosano del adulto	成人多聚葡聚糖体病			
 hereditary sclerosing poikiloderma, Weary type		遗传性硬化性皮肤异色病，Weary型			
 inherited rippling muscle disease		遗传性波纹肌病			
 Miyoshi muscular dystrophy		三好型肌营养不良			
@@ -1089,7 +1089,7 @@ immunodeficiency 101 (varicella zoster virus-specific)		免疫缺陷101型（水
 long COVID-19		长期新冠（新冠后遗症）			
 post-COVID-19 disorder		新冠后疾病			
 BAFopathy		BAF复合体病			
-ACTL6A-related BAFopathy		ACTL6A相关BAF复合体病			
+ACTL6A-related BAFopathy		ACTL6A相关BAF复合体病	ACTL6A से संबंधित BAF-विकार		ACTL6A-সম্পর্কিত BAF-ব্যাধি
 wooly hair, autosomal recessive 1, with or without hypotrichosis		常染色体隐性羊毛状发1型，伴或不伴少毛症			
 woolly hair, autosomal recessive 2, with or without hypotrichosis		常染色体隐性羊毛状发2型，伴或不伴少毛症			
 DEGCAGS syndrome		DEGCAGS综合征			
@@ -1244,7 +1244,7 @@ autosomal recessive bestrophinopathy		常染色体隐性卵黄状黄斑病变（
 autosomal recessive titinopathy		常染色体隐性肌联蛋白病			
 autosomal dominant titinopathy		常染色体显性肌联蛋白病			
 Avulavirus infectious disease		禽腮腺炎病毒感染			
-Bacteroidaceae infectious disease		拟杆菌科感染			
+Bacteroidaceae infectious disease		拟杆菌科感染		مرض معدٍ بالعصوانيات	
 Bacteroides infectious disease		拟杆菌感染			
 Bartholin gland adenomyoma		巴氏腺腺肌瘤			
 Bartholin gland neoplasm		巴氏腺肿瘤			
@@ -1603,12 +1603,12 @@ autosomal dominant ichthyosis vulgaris		常染色体显性寻常型鱼鳞病
 Rubinstein-Taybi syndrome due to CREBBP mutations		CREBBP突变所致鲁宾斯坦-泰比综合征			
 anhidrotic ectodermal dysplasia-immunodeficiency-osteopetrosis-lymphedema syndrome		无汗性外胚层发育不良-免疫缺陷-石骨症-淋巴水肿综合征			
 neonatal intrahepatic cholestasis due to citrin deficiency		希特林蛋白缺乏所致新生儿肝内胆汁淤积症			
-dopa-responsive dystonia due to sepiapterin reductase deficiency		墨蝶呤还原酶缺乏所致多巴反应性肌张力障碍			
+dopa-responsive dystonia due to sepiapterin reductase deficiency		墨蝶呤还原酶缺乏所致多巴反应性肌张力障碍		خلل التوتر المستجيب للدوبا بسبب نقص مختزلة السيبيابترين	
 laminopathy type Decaudain-Vigouroux		Decaudain-Vigouroux型核纤层蛋白病			
 qualitative or quantitative defects of protein involved in O-glycosylation of alpha-dystroglycan		参与α-抗肌萎缩相关糖蛋白O-糖基化的蛋白质的质或量缺陷			
 neuromuscular disease caused by qualitative or quantitative defects of dystrophin		抗肌萎缩蛋白质或量缺陷所致神经肌肉疾病			
 neuromuscular disease caused by qualitative or quantitative defects of alpha-dystroglycan		α-抗肌萎缩相关糖蛋白质或量缺陷所致神经肌肉疾病			
-primary qualitative or quantitative defects of alpha-dystroglycan		α-抗肌萎缩相关糖蛋白的原发性质或量缺陷			
+primary qualitative or quantitative defects of alpha-dystroglycan		α-抗肌萎缩相关糖蛋白的原发性质或量缺陷		عيوب أولية نوعية أو كمية في ألفا-ديستروغليكان	
 infantile spams-psychomotor retardation-progressive brain atrophy-basal ganglia disease syndrome		婴儿痉挛-精神运动发育迟缓-进行性脑萎缩-基底节病综合征			
 microcephaly, facial dysmorphism, renal agenesis, and ambiguous genitalia syndrome		小头畸形、面部畸形、肾缺如及生殖器性别不明综合征			
 noonan syndrome		努南综合征			
@@ -1669,7 +1669,7 @@ ileal neuroendocrine tumor G1		回肠神经内分泌肿瘤G1级
 sporadic porphyria cutanea tarda		散发性迟发性皮肤卟啉病			
 sudden infant death-dysgenesis of the testes syndrome		婴儿猝死-睾丸发育不良综合征			
 ileal neuroendocrine tumor, well differentiated, low or intermediate grade		回肠神经内分泌肿瘤，分化良好，低或中级别			
-Oculo-oto-facial dysplasia		眼-耳-面发育不良			
+Oculo-oto-facial dysplasia		眼-耳-面发育不良		خلل تنسج العين والأذن والوجه	
 Appendix Goblet Cell Carcinoid		阑尾杯状细胞类癌			
 gastric lymphoma		胃淋巴瘤			
 lymphoplasmacytic lymphoma		淋巴浆细胞性淋巴瘤			
@@ -1848,3 +1848,160 @@ charcot-marie-tooth disease, axonal, type 2t			एक्सोनल शार�
 Charcot-Marie-Tooth disease type 1G			शार्को-मैरी-टूथ रोग टाइप 1G		শার্কো-মারি-টুথ রোগ টাইপ 1G
 autosomal dominant intermediate Charcot-Marie-Tooth disease type G			ऑटोसोमल प्रभावी मध्यवर्ती शार्को-मैरी-टूथ रोग टाइप G		অটোজোমাল প্রকট মধ্যবর্তী শার্কো-মারি-টুথ রোগ টাইপ G
 mitochondrial complex V deficiency, nuclear type 6			माइटोकॉन्ड्रियल कॉम्प्लेक्स V की कमी, न्यूक्लियर टाइप 6		মাইটোকন্ড্রিয়াল কমপ্লেক্স V-এর ঘাটতি, নিউক্লিয়ার টাইপ 6
+Rare genetic developmental defect during embryogenesis				عيب نمائي وراثي نادر أثناء التكوين الجنيني	
+multiple congenital anomalies/dysmorphic syndrome without intellectual disability				متلازمة الشذوذات الخلقية المتعددة/التشوه الشكلي دون إعاقة ذهنية	
+Rare genetic palpebral, lacrimal system and conjunctival disease				مرض وراثي نادر في الجفن والجهاز الدمعي والملتحمة	
+multiple congenital anomalies/dysmorphic syndrome-intellectual disability				متلازمة الشذوذات الخلقية المتعددة/التشوه الشكلي-إعاقة ذهنية	
+Berardinelli-Seip congenital lipodystrophy				حثل شحمي خلقي من نوع بيراردينيلي-سيب	
+polycystic lipomembranous osteodysplasia with sclerosing leukoencephaly				خلل التنسج العظمي الشحمي الغشائي متعدد الكيسات مع اعتلال بيضاء الدماغ المصلب	
+hereditary hyperferritinemia with congenital cataracts				فرط فيريتين الدم الوراثي مع ساد خلقي	
+multiple epiphyseal dysplasia, Lowry type				خلل التنسج المشاشي المتعدد، نوع لوري	
+multiple congenital anomalies due to 14q32.2 maternally expressed gene defect				شذوذات خلقية متعددة بسبب عيب الجين المعبر عنه من الأم في 14q32.2	
+multiple congenital anomalies due to 14q32.2 imprinting defect				شذوذات خلقية متعددة بسبب عيب البصمة الوراثية في 14q32.2	
+infantile osteopetrosis with neuroaxonal dysplasia				تصخر العظم الطفلي مع خلل التنسج العصبي المحواري	
+multiple epiphyseal dysplasia, Al-Gazali type				خلل التنسج المشاشي المتعدد، نوع الغزالي	
+infantile cerebellar-retinal degeneration				التنكس المخيخي الشبكي الطفلي	
+multiple benign circumferential skin creases on limbs				تجاعيد جلدية حلقية حميدة متعددة في الأطراف	
+multiple benign circumferential skin creases on limbs 1				تجاعيد جلدية حلقية حميدة متعددة في الأطراف 1	
+multiple epiphyseal dysplasia, Beighton type				خلل التنسج المشاشي المتعدد، نوع بيتون	
+multiple congenital anomalies-hypotonia-seizures syndrome 1				متلازمة الشذوذات الخلقية المتعددة-نقص التوتر العضلي-النوبات 1	
+multiple congenital anomalies-hypotonia-seizures syndrome 2				متلازمة الشذوذات الخلقية المتعددة-نقص التوتر العضلي-النوبات 2	
+multiple congenital anomalies-hypotonia-seizures syndrome 3				متلازمة الشذوذات الخلقية المتعددة-نقص التوتر العضلي-النوبات 3	
+multiple congenital anomalies-neurodevelopmental syndrome, X-linked				متلازمة الشذوذات الخلقية المتعددة والنمو العصبي المرتبطة بالصبغي إكس	
+multiple epiphyseal dysplasia, with severe proximal femoral dysplasia				خلل التنسج المشاشي المتعدد مع خلل تنسج شديد في أعلى عظم الفخذ	
+multiple epiphyseal dysplasia, with miniepiphyses				خلل التنسج المشاشي المتعدد مع مشاشات صغيرة	
+multiple symmetric lipomatosis				الورام الشحمي المتماثل المتعدد	
+benign paroxysmal torticollis of infancy				الصعر الانتيابي الحميد لدى الرضع	
+multiple acyl-CoA dehydrogenase deficiency				نقص نازعات هيدروجين أسيل-CoA المتعدد	
+multiple acyl-CoA dehydrogenase deficiency, severe neonatal type				نقص نازعات هيدروجين أسيل-CoA المتعدد، النوع الوليدي الشديد	
+multiple acyl-CoA dehydrogenase deficiency, mild type				نقص نازعات هيدروجين أسيل-CoA المتعدد، النوع الخفيف	
+idiopathic CD4 lymphocytopenia				قلة اللمفاويات CD4 مجهولة السبب	
+idiopathic CD4-positive T-lymphocytopenia				قلة اللمفاويات التائية الإيجابية لـ CD4 مجهولة السبب	
+focal palmoplantar keratoderma with joint keratoses				تقرن الجلد الراحي الأخمصي البؤري مع تقرانات المفاصل	
+benign paroxysmal tonic upgaze of childhood with ataxia				انحراف النظر التوتري الانتيابي الحميد إلى الأعلى لدى الأطفال مع رنح	
+diffuse palmoplantar keratoderma - acrocyanosis syndrome				متلازمة تقرن الجلد الراحي الأخمصي المنتشر-زراق الأطراف	
+ovarian adenoma benign				ورم غدي حميد في المبيض	
+multiple cutaneous and mucosal venous malformations				تشوهات وريدية متعددة في الجلد والأغشية المخاطية	
+pemphigus herpetiformis				الفقاع الحلئي الشكل	
+impetigo herpetiformis				القوباء الحلئية الشكل	
+juvenile dermatitis herpetiformis				التهاب الجلد الحلئي الشكل اليفعي	
+Multiple non-ossifying fibromatosis				الأورام الليفية غير المعظمة المتعددة	
+multiple fibroadenoma of the breast				أورام غدية ليفية متعددة في الثدي	
+senile degeneration of brain				التنكس الشيخوخي للدماغ	
+stromal predominant kidney Wilms tumor				ورم ويلمز في الكلية ذو الغالبية السدوية	
+benign familial nocturnal alternating hemiplegia of childhood				الشلل النصفي المتناوب الليلي العائلي الحميد لدى الأطفال	
+Buschke Lowenstein tumor				ورم بوشكه-لوفنشتاين	
+porokeratotic eccrine ostial and dermal duct nevus				وحمة تقرنية مسامية في فتحات وقنوات الغدد العرقية	
+herpes zoster dermatitis				التهاب الجلد بالهربس النطاقي	
+renal pelvis inverted papilloma				ورم حليمي مقلوب في حوض الكلية	
+Vagus Nerve Paraganglioma				ورم المستقتمات في العصب المبهم	
+syngnathia multiple anomalies				التحام الفكين مع شذوذات متعددة	
+prominent glabella-microcephaly-hypogenitalism syndrome				متلازمة بروز المقطب-صغر الرأس-نقص نمو الأعضاء التناسلية	
+upper thoracic spina bifida aperta				السنسنة المشقوقة المفتوحة في أعلى الصدر	
+hereditary inclusion body myopathy-joint contractures-ophthalmoplegia syndrome				متلازمة اعتلال العضلات الوراثي ذي الأجسام المشتملة-تقفعات المفاصل-شلل العين	
+colobomatous microphthalmia-rhizomelic dysplasia syndrome				متلازمة صغر العين الثلامي-خلل تنسج الأطراف الجذري	
+extrahepatic bile duct signet ring cell carcinoma				سرطانة الخلايا الخاتمية في القناة الصفراوية خارج الكبد	
+follicular atrophoderma-basal cell carcinoma				ضمور الجلد الجريبي-سرطانة الخلايا القاعدية	
+Trichomonas cystitis				التهاب المثانة بالمشعرات	
+Malignant Peripheral Nerve Sheath Tumor with Mesenchymal Differentiation				ورم خبيث في غمد العصب المحيطي مع تمايز ميزنشيمي	
+anti-topoisomerase-I-antibody-positive systemic scleroderma				تصلب الجلد الجهازي الإيجابي لأضداد التوبوإيزوميراز I	
+AQP4-IgG-negative neuromyelitis optica				التهاب النخاع والعصب البصري السلبي لـ AQP4-IgG	
+diffuse hemispheric glioma, H3 G34-mutant				ورم دبقي منتشر في نصف الكرة المخية ذو طفرة H3 G34	
+neoplasm of mature T-cells or NK-cells				ورم الخلايا التائية الناضجة أو الخلايا القاتلة الطبيعية	
+human T-lymphotropic virus 1 infectious disease				العدوى بفيروس اللمفاويات التائية البشري 1	
+congenital adrenal hyperplasia due to 17-alpha-hydroxylase deficiency				تضخم الغدة الكظرية الخلقي بسبب نقص 17-ألفا-هيدروكسيلاز	
+3-methylcrotonyl-CoA carboxylase 2 deficiency			3-मिथाइलक्रोटोनिल-CoA कार्बोक्सिलेज़ 2 की कमी	نقص كربوكسيلاز 3-ميثيل كروتونيل-CoA 2	3-মিথাইলক্রোটোনিল-CoA কার্বক্সিলেজ 2-এর ঘাটতি
+3-methylcrotonyl-CoA carboxylase deficiency			3-मिथाइलक्रोटोनिल-CoA कार्बोक्सिलेज़ की कमी	نقص كربوكسيلاز 3-ميثيل كروتونيل-CoA	3-মিথাইলক্রোটোনিল-CoA কার্বক্সিলেজের ঘাটতি
+hyperammonemia due to N-acetylglutamate synthase deficiency			N-एसिटाइलग्लूटामेट सिंथेज़ की कमी के कारण रक्त में अमोनिया की अधिकता	فرط أمونيا الدم بسبب نقص إن-أسيتيل غلوتامات سينثاز	N-অ্যাসিটাইলগ্লুটামেট সিন্থেজের ঘাটতির কারণে রক্তে অ্যামোনিয়ার আধিক্য
+succinyl-CoA:3-ketoacid CoA transferase deficiency			सक्सिनिल-CoA:3-कीटोएसिड CoA ट्रांसफ़रेज़ की कमी	نقص ناقلة CoA بين سكسينيل-CoA والأحماض الكيتونية-3	সাক্সিনিল-CoA:3-কিটোঅ্যাসিড CoA ট্রান্সফারেজের ঘাটতি
+3-hydroxyisobutyryl-CoA hydrolase deficiency			3-हाइड्रॉक्सीआइसोब्यूटिरिल-CoA हाइड्रोलेज़ की कमी	نقص هيدرولاز 3-هيدروكسي إيزوبوتيريل-CoA	3-হাইড্রক্সিআইসোবিউটিরিল-CoA হাইড্রোলেজের ঘাটতি
+pili torti-developmental delay-neurological abnormalities syndrome				متلازمة الشعر الملتوي-تأخر النمو-الشذوذات العصبية	
+46,XY disorder of sex development due to 17-beta-hydroxysteroid dehydrogenase 3 deficiency				اضطراب تطور الجنس 46,XY بسبب نقص نازعة هيدروجين 17-بيتا-هيدروكسي ستيرويد 3	
+glutathione synthetase deficiency with 5-oxoprolinuria				نقص إنزيم سينثيتاز الغلوتاثيون مع بيلة 5-أوكسوبرولين	
+TH-deficient dopa-responsive dystonia				خلل التوتر المستجيب للدوبا بسبب نقص TH	
+aromatic L-amino acid decarboxylase deficiency				نقص نازعة كربوكسيل الأحماض الأمينية العطرية	
+long chain 3-hydroxyacyl-CoA dehydrogenase deficiency			दीर्घ-शृंखला 3-हाइड्रॉक्सीएसिल-CoA डिहाइड्रोजनेज़ की कमी	نقص نازعة هيدروجين 3-هيدروكسي أسيل-CoA طويلة السلسلة	দীর্ঘ-শৃঙ্খল 3-হাইড্রক্সিঅ্যাসিল-CoA ডিহাইড্রোজিনেজের ঘাটতি
+3-hydroxyacyl-CoA dehydrogenase deficiency			3-हाइड्रॉक्सीएसिल-CoA डिहाइड्रोजनेज़ की कमी	نقص نازعة هيدروجين 3-هيدروكسي أسيل-CoA	3-হাইড্রক্সিঅ্যাসিল-CoA ডিহাইড্রোজিনেজের ঘাটতি
+2-methylbutyryl-CoA dehydrogenase deficiency				نقص نازعة هيدروجين 2-ميثيل بوتيريل-CoA	
+hypermethioninemia with deficiency of S-adenosylhomocysteine hydrolase				فرط ميثيونين الدم مع نقص هيدرولاز إس-أدينوزيل هوموسيستين	
+immunodeficiency due to ficolin3 deficiency			फ़िकोलिन 3 की कमी के कारण प्रतिरक्षा कमी	نقص المناعة بسبب نقص الفيكولين 3	ফিকোলিন 3-এর ঘাটতির কারণে রোগপ্রতিরোধ ঘাটতি
+TCR-alpha-beta-positive T-cell deficiency				نقص الخلايا التائية الإيجابية لـ TCR ألفا-بيتا	
+combined immunodeficiency due to CD3gamma deficiency				نقص المناعة المشترك بسبب نقص CD3 غاما	
+T-B+ severe combined immunodeficiency due to IL-7Ralpha deficiency			IL-7R अल्फा की कमी के कारण T-B+ गंभीर संयुक्त प्रतिरक्षा कमी	نقص المناعة المشترك الشديد T-B+ بسبب نقص IL-7R ألفا	IL-7R আলফার ঘাটতির কারণে T-B+ গুরুতর সম্মিলিত রোগপ্রতিরোধ ঘাটতি
+T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta				نقص المناعة المشترك الشديد T-B+ بسبب CD3 دلتا/CD3 إبسيلون/CD3 زيتا	
+qualitative or quantitative defects of protein O-mannosyltransferase 1			प्रोटीन O-मैनोसिलट्रांसफ़रेज़ 1 के गुणात्मक या मात्रात्मक दोष	عيوب نوعية أو كمية في ناقلة المانوز O للبروتين 1	প্রোটিন O-ম্যানোসাইলট্রান্সফারেজ 1-এর গুণগত বা পরিমাণগত ত্রুটি
+qualitative or quantitative defects of protein O-mannosyltransferase 2			प्रोटीन O-मैनोसिलट्रांसफ़रेज़ 2 के गुणात्मक या मात्रात्मक दोष	عيوب نوعية أو كمية في ناقلة المانوز O للبروتين 2	প্রোটিন O-ম্যানোসাইলট্রান্সফারেজ 2-এর গুণগত বা পরিমাণগত ত্রুটি
+qualitative or quantitative defects of alphaB-cristallin				عيوب نوعية أو كمية في ألفا-بي كريستالين	
+acral self-healing collodion baby				طفل الكولوديون الطرفي ذاتي الشفاء	
+pre-descemet corneal dystrophy				حثل القرنية أمام غشاء ديسيميه	
+classic congenital adrenal hyperplasia due to 21-hydroxylase deficiency, simple virilizing form			21-हाइड्रॉक्सिलेज़ की कमी के कारण क्लासिक जन्मजात अधिवृक्क अतिवृद्धि, सरल पुरुषीकरण रूप	تضخم الغدة الكظرية الخلقي الكلاسيكي بسبب نقص 21-هيدروكسيلاز، الشكل المسترجل البسيط	21-হাইড্রক্সিলেজের ঘাটতির কারণে ক্লাসিক জন্মগত অ্যাড্রেনাল হাইপারপ্লাসিয়া, সরল পুরুষালি রূপ
+Li-fraumeni-like syndrome				متلازمة شبيهة بلي-فراوميني	
+17,20-lyase deficiency, isolated			पृथक 17,20-लाइएज़ की कमी	نقص 17,20-لياز المعزول	বিচ্ছিন্ন 17,20-লায়েজের ঘাটতি
+IDH-mutant anaplastic astrocytoma				ورم نجمي كشمي ذو طفرة IDH	
+IDH-wildtype glioblastoma				ورم أرومي دبقي دون طفرة IDH	
+IDH-mutant and 1p/19q-codeleted oligodendroglioma				ورم الدبقيات قليلة التغصن ذو طفرة IDH وحذف 1p/19q المشترك	IDH মিউটেশন ও 1p/19q যৌথ ডিলিশনযুক্ত অলিগোডেন্ড্রোগ্লিওমা
+astrocytoma, IDH-mutant, grade 3				ورم نجمي ذو طفرة IDH، الدرجة 3	
+Mendelian susceptibility to mycobacterial diseases due to complete IFNgammaR2 deficiency			IFN-γR2 की पूर्ण कमी के कारण माइकोबैक्टीरियल रोगों के प्रति मेंडेलियन संवेदनशीलता	القابلية المندلية لأمراض المتفطرات بسبب النقص الكامل لـ IFN-γR2	IFN-γR2-এর সম্পূর্ণ ঘাটতির কারণে মাইকোব্যাকটেরিয়াল রোগের প্রতি মেন্ডেলীয় সংবেদনশীলতা
+IMPDH1-related retinopathy				اعتلال الشبكية المرتبط بـ IMPDH1	
+ankrd1-related dilated cardiomyopathy				اعتلال عضلة القلب التوسعي المرتبط بـ ANKRD1	
+PMM2-congenital disorder of glycosylation			PMM2-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		PMM2-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+MGAT2-congenital disorder of glycosylation			MGAT2-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		MGAT2-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+SLC35A2-congenital disorder of glycosylation			SLC35A2-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		SLC35A2-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+SSR4-congenital disorder of glycosylation			SSR4-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		SSR4-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG3-congenital disorder of glycosylation			ALG3-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG3-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+MPI-congenital disorder of glycosylation			MPI-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		MPI-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG6-congenital disorder of glycosylation 1C			ALG6-संबंधित जन्मजात ग्लाइकोसिलेशन विकार 1C		ALG6-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি 1C
+SLC35A1-congenital disorder of glycosylation			SLC35A1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		SLC35A1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+MOGS-congenital disorder of glycosylation			MOGS-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		MOGS-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+B4GALT1-congenital disorder of glycosylation			B4GALT1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		B4GALT1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG12-congenital disorder of glycosylation			ALG12-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG12-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG2-congenital disorder of glycosylation			ALG2-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG2-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+DPAGT1-congenital disorder of glycosylation			DPAGT1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		DPAGT1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG8-congenital disorder of glycosylation			ALG8-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG8-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG1-congenital disorder of glycosylation			ALG1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG9-congenital disorder of glycosylation			ALG9-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG9-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+COG7-congenital disorder of glycosylation			COG7-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		COG7-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+MPDU1-congenital disorder of glycosylation			MPDU1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		MPDU1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+DK1-congenital disorder of glycosylation			DK1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		DK1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+COG8-congenital disorder of glycosylation			COG8-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		COG8-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+COG1-congenital disorder of glycosylation			COG1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		COG1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+RFT1-congenital disorder of glycosylation			RFT1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		RFT1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+SRD5A3-congenital disorder of glycosylation			SRD5A3-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		SRD5A3-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+DPM3-congenital disorder of glycosylation			DPM3-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		DPM3-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+COG4-congenital disorder of glycosylation			COG4-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		COG4-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+COG5-congenital disorder of glycosylation			COG5-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		COG5-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG11-congenital disorder of glycosylation			ALG11-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG11-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+DDOST-congenital disorder of glycosylation			DDOST-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		DDOST-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+COG6-congenital disorder of glycosylation			COG6-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		COG6-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+TMEM165-congenital disorder of glycosylation			TMEM165-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		TMEM165-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+PGM1-congenital disorder of glycosylation			PGM1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		PGM1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+STT3A-congenital disorder of glycosylation			STT3A-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		STT3A-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+STT3B-congenital disorder of glycosylation			STT3B-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		STT3B-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+XYLT1-congenital disorder of glycosylation			XYLT1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		XYLT1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+MAN1B1-congenital disorder of glycosylation			MAN1B1-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		MAN1B1-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+ALG14-congenital disorder of glycosylation			ALG14-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		ALG14-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+B3GALT6-congenital disorder of glycosylation			B3GALT6-संबंधित जन्मजात ग्लाइकोसिलेशन विकार		B3GALT6-সম্পর্কিত জন্মগত গ্লাইকোসাইলেশন ব্যাধি
+Chudley-McCullough syndrome			चडली-मैककुलॉ सिंड्रोम		চাডলি-ম্যাককালাক সিন্ড্রোম
+Phelan-McDermid syndrome			फेलन-मैकडर्मिड सिंड्रोम		ফেলান-ম্যাকডারমিড সিন্ড্রোম
+metaphyseal chondromatosis with D-2-hydroxyglutaric aciduria			D-2-हाइड्रॉक्सीग्लूटेरिक एसिडुरिया के साथ मेटाफ़िसियल कॉन्ड्रोमैटोसिस		D-2-হাইড্রক্সিগ্লুটারিক অ্যাসিডুরিয়াসহ মেটাফিজিয়াল কন্ড্রোম্যাটোসিস
+D-2-hydroxyglutaric aciduria			D-2-हाइड्रॉक्सीग्लूटेरिक एसिडुरिया		D-2-হাইড্রক্সিগ্লুটারিক অ্যাসিডুরিয়া
+D,L-2-hydroxyglutaric aciduria			D,L-2-हाइड्रॉक्सीग्लूटेरिक एसिडुरिया		D,L-2-হাইড্রক্সিগ্লুটারিক অ্যাসিডুরিয়া
+DeSanto-Shinawi syndrome due to WAC point mutation			WAC बिंदु उत्परिवर्तन के कारण डीसैंटो-शिनावी सिंड्रोम		WAC পয়েন্ট মিউটেশনের কারণে ডিস্যান্টো-শিনাউই সিন্ড্রোম
+DeSanto-Shinawi Syndrome due to 10p11.21p12.31 microdeletion			10p11.21p12.31 माइक्रोडिलीशन के कारण डीसैंटो-शिनावी सिंड्रोम		10p11.21p12.31 মাইক্রোডিলিশনের কারণে ডিস্যান্টো-শিনাউই সিন্ড্রোম
+hypercholesterolemia due to cholesterol 7alpha-hydroxylase deficiency			कोलेस्ट्रॉल 7-अल्फा-हाइड्रॉक्सिलेज़ की कमी के कारण उच्च कोलेस्ट्रॉल		কোলেস্টেরল 7-আলফা-হাইড্রক্সিলেজের ঘাটতির কারণে উচ্চ কোলেস্টেরল
+classic congenital adrenal hyperplasia due to 21-hydroxylase deficiency, salt wasting form			21-हाइड्रॉक्सिलेज़ की कमी के कारण क्लासिक जन्मजात अधिवृक्क अतिवृद्धि, लवण-हानि रूप		21-হাইড্রক্সিলেজের ঘাটতির কারণে ক্লাসিক জন্মগত অ্যাড্রেনাল হাইপারপ্লাসিয়া, লবণ-ক্ষয় রূপ
+primary intracranial sarcoma, DICER1-mutant			DICER1 उत्परिवर्तन वाला प्राथमिक इंट्राक्रैनियल सार्कोमा		DICER1 মিউটেশনযুক্ত প্রাথমিক ইন্ট্রাক্রেনিয়াল সারকোমা
+Morimoto-Ryu-Malicdan neuromuscular syndrome			मोरिमोतो-र्यू-मलिकदान न्यूरोमस्कुलर सिंड्रोम		মোরিমোতো-রিউ-মালিকদান নিউরোমাসকুলার সিন্ড্রোম
+Elevated circulating 7-dehydrocholesterol concentration			रक्त में 7-डिहाइड्रोकोलेस्ट्रॉल का बढ़ा हुआ स्तर		রক্তে 7-ডিহাইড্রোকোলেস্টেরলের মাত্রা বৃদ্ধি
+heterotaxy, visceral, x-linked			एक्स-लिंक्ड आंतरिक अंगों की हेटेरोटैक्सी		এক্স-সংযুক্ত অভ্যন্তরীণ অঙ্গের হেটেরোট্যাক্সি
+central nervous system mesenchymal non-meningothelial tumor			केंद्रीय तंत्रिका तंत्र का मेसेनकाइमल गैर-मेनिंगोथीलियल ट्यूमर		কেন্দ্রীয় স্নায়ুতন্ত্রের মেসেনকাইমাল অ-মেনিনগোথেলিয়াল টিউমার
+X-linked severe congenital neutropenia			एक्स-लिंक्ड गंभीर जन्मजात न्यूट्रोपेनिया		এক্স-সংযুক্ত গুরুতর জন্মগত নিউট্রোপেনিয়া
+choanal atresia-hearing loss-cardiac defects-craniofacial dysmorphism syndrome					কোয়ানাল অ্যাট্রেসিয়া-শ্রবণশক্তি হ্রাস-হৃদযন্ত্রের ত্রুটি-মাথা ও মুখের বিকৃতি সিন্ড্রোম
+Tako-tsubo cardiomyopathy					তাকোৎসুবো কার্ডিওমায়োপ্যাথি
+congenital heart malformation					জন্মগত হৃদযন্ত্রের ত্রুটি
+DNM1-encephalopathy and neurodevelopmental disorder					DNM1-এনসেফালোপ্যাথি ও স্নায়ুবিকাশজনিত ব্যাধি
+Hiatt-Neu-Cooper neurodevelopmental syndrome					হায়াট-নিউ-কুপার স্নায়ুবিকাশজনিত সিন্ড্রোম
+immunodeficiency, common variable, 15	inmunodeficiencia común variable 15				
+Paraplegia - brachydactyly - cone-shaped epiphysis	paraplejía-braquidactilia-epífisis en forma de cono				
+free sialic acid storage disease, infantile form			मुक्त सियालिक एसिड भंडारण रोग, शिशु रूप		
+conjunctival degeneration			नेत्रश्लेष्मला का अधःपतन		

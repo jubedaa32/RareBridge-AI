@@ -18,6 +18,12 @@ def table(name, lang):
     return {row['en']: row[lang] for row in rows if row.get(lang)}
 
 
+def tidy(text):
+    """Drop Orphanet's own notes ("OBSOLETO: ") and put right a Hindi visarga typed as a colon."""
+    text = re.sub(r'^(OBSOLET[OE]|NO ES ENFERMEDAD[^:]*): *', '', text or '')
+    return re.sub(r'(अध|अन्त): ?', r'\1ः', text).replace('नि: शुल्क', 'मुक्त')
+
+
 def write(lang, name, data):
     with open(os.path.join(OUT, lang, f'{name}.json'), 'w', encoding='utf8') as file:
         json.dump(data, file, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
@@ -64,16 +70,18 @@ def main(work):
             name = by_hand(d['name']) or own['names'].get(id) or consistent(d['name'], machine.get(d['name']))
             english = shorten(d['description'])
             text = own['texts'].get(id) or consistent(english, machine.get(english))
+            name, text = tidy(name), tidy(text)
             if name:
                 names[id] = name
             else:
                 left['names'].append(d['name'])
             if english and not text:
                 left['texts'].append(english)
-            files[shard(id, DISEASE_FILES)][id] = [name or '', text or '']
+            files[shard(id, DISEASE_FILES)][id] = [name, text]
         terms = [{} for _ in range(SYMPTOM_FILES)]
         for id, english in symptoms.items():
             name = by_hand(english) or people[lang]['symptoms'].get(id) or consistent(english, machine.get(english))
+            name = tidy(name)
             if name:
                 terms[shard(id, SYMPTOM_FILES)][id] = name
             else:
