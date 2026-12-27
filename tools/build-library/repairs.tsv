@@ -132,3 +132,16 @@ bn	limbs?		লম্ব	অঙ্গ
 es	nails?		clavo	uña
 es	nails?		clavos	uñas
 es	joints?		junta	articulación
+ar	pupil\w*		للتلميذ	للحدقة
+ar	pupil\w*		بتلاميذ	بحدقات
+ar	pupil\w*		للبؤبؤ	للحدقة
+ar	pupil\w*		البؤبؤ|بؤبؤ	الحدقة
+ar	joint contractures?		انقباضات مشتركة|انقباضات المفاصل|تقلصات مشتركة	تقفعات مفصلية
+ar	limb-girdle		للأطراف|الأطراف|أطرافه|في الأطراف	حزام الأطراف
+ar	limb-girdle		حزام حزام	حزام
+ar	coloboma\w*	colon|colorect	بأورام القولون|أورام القولون	ثلامات
+ar	abduct\w*|valgus|varus		اختطاف	تبعيد
+ar	susceptibility		زيادة التعرض ل	زيادة القابلية ل
+ar	short-limb		بالتقزم القصير الحاف|التقزم القصير الحاف	بالتقزم مع قصر الأطراف
+hi	recessive		मंदी	रिसेसिव
+hi	gait		चाल-चलन	चाल

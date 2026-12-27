@@ -5,7 +5,7 @@
 The file split must match js/services/library.js. Prints what is still missing.
 """
 import csv, json, os, re, sys
-from translate import LANGUAGES, load, shorten, usable
+from translate import LANGUAGES, load, missing, shorten, usable
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'data', 'i18n')
@@ -35,7 +35,8 @@ def main(work):
     for lang in LANGUAGES:
         os.makedirs(os.path.join(OUT, lang), exist_ok=True)
         machine = {}
-        for row in load(work, lang):
+        # The Arabic with the most of its terms right; of equals, the one made with the term list. The second try in Hindi and Bengali.
+        for row in sorted(load(work, lang), key=lambda row: (missing(row, lang), row['by'] not in ('terms', 'again'))):
             if usable(row, lang):
                 machine.setdefault(row['e'], row['t'])
         fixed = {english.lower(): name for english, name in table('corrections.tsv', lang).items()}

@@ -64,10 +64,19 @@ Every condition page works in all six. Where each part comes from:
 ### Rebuilding data/i18n
 
 `fetch.py`, `plan.py`, `translate.py` and `pack.py` in `tools/build-library/` run in that order; each
-explains itself at the top. `glossary.tsv` lists critical medical words with their accepted
-translations. A machine translation is thrown away if one is missing or wrong, if a number or a "not"
-is lost, or if it is half in English. These checks do not replace a fluent medical reader.
-**To correct a name**, add it to `corrections.tsv`, which overrides everything else, and run `pack.py`.
+explains itself at the top. A machine translation is thrown away if a critical word is missing or wrong,
+if a number or a "not" is lost, or if it is half in English. These checks do not replace a fluent
+medical reader. The lists they use can all be edited by hand:
+
+| File | What it holds |
+| --- | --- |
+| `corrections.tsv` | Right names. Overrides everything else, so **this is where to correct a name** |
+| `texts.tsv` | Descriptions written by hand, for those no model got right |
+| `glossary.tsv` | Critical medical words with their accepted translations |
+| `words-ar.tsv`, `words-zh.tsv`, `words-hi-bn.tsv` | Words the models are told, and checked against |
+| `repairs.tsv` | Wrong senses to replace, such as "vessel" as a ship |
+
+After a change, run `pack.py`. It also lists anything still missing.
 
 To add a language, copy `js/i18n/en.js`, translate it, and add it to both lists in `js/i18n/index.js`.
 The tests fail if a string is missing.
@@ -81,7 +90,7 @@ The tests fail if a string is missing.
 
 Open Targets, Human Phenotype Ontology, Europe PMC, ClinicalTrials.gov, Wikipedia and Wikidata.
 Spanish rare disease names and definitions: Orphadata, © Orphanet (INSERM), CC BY 4.0, shortened.
-Machine translation: Helsinki-NLP OPUS-MT (CC BY 4.0, Apache 2.0), Tencent Hy-MT3 (Apache 2.0) and, for
-some Hindi and Bengali names, Meta NLLB-200, whose licence does not allow commercial use.
+Machine translation: Helsinki-NLP OPUS-MT (CC BY 4.0, Apache 2.0) and Tencent Hy-MT3 (Apache 2.0).
+Some Arabic medical terms: Wikidata (CC0).
 
 RareBridge AI is for education only. It is not medical advice, and its text has not been clinically reviewed.

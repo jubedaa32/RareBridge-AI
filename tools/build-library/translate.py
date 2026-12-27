@@ -6,7 +6,10 @@ marian  Helsinki-NLP opus-mt models, converted with ct2-transformers-converter: 
         Arabic (opus-mt-tc-big, CC-BY-4.0), Hindi and Bengali (opus-mt-tc-bible-big, Apache-2.0)
 nbest   The same models: the first of their ten best answers that passes the checks
 parts   Long names, one finding at a time, for what is left at the end
+again     short Hindi and Bengali names, and odd ones, again by Hy with the glossary
+terms     Arabic names again, by Hy, told the Arabic of every term in words-ar.tsv
 template  The descriptions that are one fixed sentence about a condition and a gene
+rescue    shorter, with hy's translations
 shorter Descriptions without the sentences that fail, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
         at whatever the others got wrong, this time with the glossary in the request
@@ -42,6 +45,15 @@ plain = lambda text: re.sub(r'[\u0300-\u036f\u064b-\u0652\u0640]', '', unicodeda
 composed = lambda text: unicodedata.normalize('NFC', text)  # One spelling for Bengali and Hindi dotted letters.
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'glossary.tsv'), encoding='utf8') as file:
     GLOSSARY = [(re.compile(rf"\b({row['en']})\b", re.I), {**{lang: composed(row[lang]) for lang in ('zh', 'hi', 'bn')}, 'en': row['en'], 'es': plain(row['es']), 'ar': plain(row['ar'])}) for row in csv.DictReader(file, delimiter='\t')]
+# The Chinese model invents literal readings of Greek and Latin terms ("stomatocytosis" as mouth cells),
+# so it is told the right ones first, and checked against them.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-zh.tsv'), encoding='utf8') as file:
+    GLOSSARY += [(re.compile(rf"\b({row['en']})\b", re.I), {'en': row['en'], 'zh': row['zh'], 'es': '', 'hi': '', 'ar': '', 'bn': ''}) for row in csv.DictReader(file, delimiter='\t')]
+
+# Everyday words these two languages got wrong in short names, where nothing around them tells which
+# sense is meant ("right" as correct, "digit" as number). Not asked of whole sentences.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-hi-bn.tsv'), encoding='utf8') as file:
+    GLOSSARY += [(re.compile(rf"\b({row['en']})\b", re.I), {'en': row['en'], 'hi': composed(row['hi']), 'bn': composed(row['bn']), 'es': '', 'zh': '', 'ar': '', 'short': True}) for row in csv.DictReader(file, delimiter='\t')]
 
 
 # Words that are only ever here because the English one has a second meaning: abduction, arrest,
@@ -80,6 +92,8 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'repairs.tsv'
 
 def repair(english, text, lang):
     text = composed(text)
+    if lang == 'zh':  # "Chromosome 22 22q11.2"
+        text = re.sub(r'(\d+|[XY])号?染色体(?=\1[pq])', '染色体', text)
     if lang == 'bn':
         text = text.replace('\u043e\u043b', 'ল')  # Two Cyrillic letters one model puts inside "poly".
         # "Harmful" is this model's word for both; the other word in the sentence tells which is meant.
@@ -113,12 +127,91 @@ def spell(word):
     return word
 
 
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-ar.tsv'), encoding='utf8') as file:
+    WORDS_AR = {row['en']: row['ar'] for row in csv.DictReader(file, delimiter='\t')}
+PHRASES_AR = [(re.compile(rf'(?<![\w-]){re.escape(x)}s?(?!\w)', re.I), x) for x in sorted((x for x in WORDS_AR if ' ' in x or '-' in x), key=len, reverse=True)]
+# Other right words for the same thing.
+ALSO_AR = {'leukemia': 'سرطان الدم', 'lymphoma': 'الغدد الليمفاوية', 'neuropathy': 'الاعتلال العصبي', 'mitochondrial': 'ميتوكوندريا', 'seizures': 'نوبات',
+           'tumor': 'أورام', 'neoplasm': 'أورام', 'disease': 'أمراض', 'disease ': 'داء', 'carcinoma': 'سرطان', 'adenocarcinoma': 'سرطان غدي', 'type': 'نوع', 'metabolic': 'أيض',
+           'progressive': 'تقدمي', 'bilateral': 'ثنائي', 'unilateral': 'جانب واحد', 'cataract': 'إعتام عدسة العين', 'neurodevelopmental disorder': 'اضطراب النمو العصبي',
+           'intellectual developmental disorder': 'اضطراب النمو الفكري', 'hypotonia': 'نقص التوتر', 'dystrophy': 'ضمور', 'muscular dystrophy': 'ضمور العضلات',
+           'hereditary': 'وراثة', 'familial': 'عائلي', 'autosomal dominant': 'جسمي سائد', 'deficiency': 'نقص', 'x-linked': 'مرتبط', 'spastic paraplegia': 'الشلل النصفي التشنجي'}
+
+
+def terms_ar(english):
+    """The known terms in a name with their Arabic: whole phrases first, then the words around them."""
+    found, rest = {}, english
+    for pattern, phrase in PHRASES_AR:
+        if pattern.search(rest):
+            found[phrase], rest = WORDS_AR[phrase], pattern.sub(' ', rest)
+    found.update({w.lower(): WORDS_AR[w.lower()] for w in re.findall('[A-Za-z]{3,}', rest) if w.lower() in WORDS_AR})
+    return found
+
+
+def stems(text):
+    text = re.sub('[أإآ]', 'ا', plain(text)).translate(str.maketrans('ىةؤئ', 'يهوي'))
+    return [re.sub('^(?:[وبلفك]?ال|لل)', '', word) for word in re.findall(r'[\u0600-\u06ff]{3,}', text)]
+
+
+def missing(row, lang):
+    """How many of the known terms in an Arabic name are not in its translation."""
+    if lang != 'ar' or len(row['e']) > 150:
+        return 0
+    own = ' '.join(stems(row['t']))
+    has = lambda term: all(word[:4 if len(word) > 4 else 3] in own for word in stems(term))
+    return sum(not has(arabic) and not (english in ALSO_AR and has(ALSO_AR[english])) for english, arabic in terms_ar(row['e']).items())
+
+
+def terms(folder, lang):
+    """Arabic names once more, by Hy, told the Arabic of every known term. Without that it invents meanings."""
+    pool = concurrent.futures.ThreadPoolExecutor(32)
+
+    def one(english):
+        best = None
+        for temperature in (0.0, 0.5, 0.8):
+            text = ask(english, lang, temperature, terms_ar(english))
+            row = {'e': english, 't': text}
+            score = 9 if problem(english, text, lang) else missing(row, lang)
+            if best is None or score < best[0]:
+                best = (score, text)
+            if not score:
+                break
+        return best[1]
+    return lambda batch: list(pool.map(one, batch))
+
+
+def again(lang):
+    """Short names and symptoms once more, by Hy with the glossary: fewer wrong senses than Marian without context."""
+    return hy(lang, ((0.0, True), (0.5, True), (0.0, False)))
+
+
+def odd_ones(rows, wanted, lang):
+    """Names in which a word is translated unlike it is in the other names with that word."""
+    best, wanted = {}, set(wanted)
+    for row in rows:
+        if row['e'] in wanted and usable(row, lang):
+            best.setdefault(row['e'], {word[:4] for word in re.findall(r'[\u0900-\u09ff]{3,}', row['t'])})
+    total, having = collections.Counter(x for own in best.values() for x in own), collections.defaultdict(list)
+    for name in best:
+        for word in set(re.findall('[a-z]{4,}', name.lower())):
+            having[word].append(name)
+    odd = set()
+    for names in having.values():
+        if len(names) < 4:
+            continue
+        here = collections.Counter(x for name in names for x in best[name])
+        usual = {x for x, n in here.items() if n >= max(2, .12 * len(names)) and n / len(names) > 5 * total[x] / len(best)}
+        unlike = [name for name in names if not usual & best[name]]
+        if usual and len(unlike) < .4 * len(names):
+            odd.update(unlike)
+    return odd
+
+
 def word_table(rows, lang):
     """Single terms, to replace the ones left in English."""
     table = {}
     if lang == 'ar':
-        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-ar.tsv'), encoding='utf8') as file:
-            table = {row['en']: row['ar'] for row in csv.DictReader(file, delimiter='\t')}
+        table = {english: arabic for english, arabic in WORDS_AR.items() if english.isalpha()}
     for row in rows:
         if row['e'].isalpha() and not problem(row['e'], row['t'], lang):
             table.setdefault(row['e'].lower(), row['t'].strip(' .।'))
@@ -139,7 +232,7 @@ def fill(english, text, lang, table):
 
 def usable(row, lang):
     """Whether a translation may be published. A shorter one was checked sentence by sentence."""
-    return bool(row['t']) if row['by'] in ('shorter', 'template') else not problem(row['e'], row['t'], lang)
+    return bool(row['t']) if row['by'] in ('hand', 'shorter', 'rescue', 'template') else not problem(row['e'], row['t'], lang)
 
 
 def load(folder, lang):
@@ -149,7 +242,10 @@ def load(folder, lang):
     table = word_table(rows, lang)
     for row in rows:
         row['t'] = fill(row['e'], row['t'], lang, table)
-    return rows
+    # The descriptions no engine gets right, written by hand from their first sentence.
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texts.tsv'), encoding='utf8') as file:
+        by_hand = [row for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE) if row['lang'] == lang]
+    return [{'e': row['en'], 't': row['text'], 'by': 'hand', 'bad': None} for row in by_hand] + rows
 
 
 SENTENCE = re.compile(r'.+?(?:[.!?](?=\s+[A-Z]|$)|$)')
@@ -195,6 +291,9 @@ def problem(english, text, lang):
     if len(english) > 30 and not low < ratio < high:
         return 'length'
     if lang in SCRIPT:
+        if lang == 'zh':  # Chinese medical writing keeps the names of the people a condition is called after.
+            for name in re.findall(r'\b[A-Z][a-z]+(?:-[A-Z][a-z]+)+|\b[A-Z][a-z]+(?= (?:syndrome|disease|anemia|type|malformation|anomaly))', english):
+                text = text.replace(name, '')
         own = len(re.findall(SCRIPT[lang], text))
         latin = len(re.findall(r'[A-Za-z]', re.sub(r'\b[A-Z0-9][A-Za-z0-9-]*[A-Z0-9]\b', '', text)))
         if not own and re.search(r'[a-z]{4}', english):
@@ -220,13 +319,13 @@ def problem(english, text, lang):
         return 'lost word'
     simple = plain(text) if lang in ('es', 'ar') else composed(text)
     for english_word, row in GLOSSARY:
-        if english_word.search(english) and not re.search(row[lang], simple, re.I):
+        if row[lang] and not ('short' in row and len(english) >= 100) and english_word.search(english) and not re.search(row[lang], simple, re.I):
             return 'glossary: ' + row['en'].split('|')[0]
     return None
 
 
 def ask(english, lang, temperature=0.0, hints=True):
-    words = [(m[0], row[lang].split('|')[0]) for pattern, row in GLOSSARY if '\\w' not in row['en'] and row[lang] and (m := pattern.search(english))] if hints else []
+    words = [(m[0], row[lang].split('|')[0]) for pattern, row in GLOSSARY if '\\w' not in row['en'] and row[lang] and (m := pattern.search(english))][:8] if hints is True else list(hints.items()) if hints else []
     prompt = (ASK_TERM if english.isalpha() else ASK).format(LANGUAGES[lang], english)
     if words:
         prompt = 'Reference the following translations:\n' + '\n'.join(f'{a} translates to {b}' for a, b in words) + '\n\n' + prompt
@@ -236,11 +335,12 @@ def ask(english, lang, temperature=0.0, hints=True):
     return '' if answer['finish_reason'] == 'length' else re.sub(r'[ \t]+', ' ', answer['message']['content']).strip()
 
 
-def hy(lang):
+def hy(lang, tries=None):
+    tries = tries or (((0.0, True), (0.0, False), (0.5, True)) if lang == 'zh' else ((0.0, False), (0.0, True), (0.5, True)))
     pool = concurrent.futures.ThreadPoolExecutor(32)
 
     def one(english):
-        for temperature, hints in ((0.0, False), (0.0, True), (0.5, True)):
+        for temperature, hints in tries:
             text = ask(english, lang, temperature, hints)
             if not problem(english, text, lang):
                 break
@@ -354,10 +454,10 @@ def template(folder, lang):
     return lambda batch: [one(text) for text in batch]
 
 
-def shorter(folder, lang):
+def shorter(folder, lang, engine=None):
     """The last resort for a description: only its sentences that pass every check by themselves.
     The first says what the condition is, so it has to stay, if need be with fewer of its findings."""
-    engine = marian(lang, 4) if lang in MARIAN else hy(lang)
+    engine = engine or (marian(lang, 4) if lang in MARIAN else hy(lang))
     table = word_table(load(folder, lang), lang)
 
     def cuts(sentence):
@@ -367,9 +467,18 @@ def shorter(folder, lang):
 
     def run(batch):
         split = [[x.strip() for x in SENTENCE.findall(text) if x.strip()] for text in batch]
-        unique = list(dict.fromkeys(x for sentences in split for x in cuts(sentences[0]) + sentences[1:]))
-        done = {x: fill(x, text, lang, table) for x, text in zip(unique, engine(unique))}
-        passes = {x: done[x] for x in unique if not problem(x, done[x], lang)}
+        passes, seen = {}, set()
+
+        def attempt(wanted):
+            new = [x for x in dict.fromkeys(wanted) if x not in seen]
+            seen.update(new)
+            for x, text in zip(new, engine(new) if new else []):
+                text = fill(x, text, lang, table)
+                if not problem(x, text, lang):
+                    passes[x] = text
+        attempt(x for sentences in split for x in sentences)
+        for first, last in ((1, 2), (2, 5), (5, 9)):  # Shorter first sentences only where the longer ones failed.
+            attempt(x for sentences in split if not any(y in passes for y in cuts(sentences[0])) for x in cuts(sentences[0])[first:last])
         out = []
         for sentences in split:
             first = next((passes[x] for x in cuts(sentences[0]) if x in passes), '')
@@ -378,28 +487,36 @@ def shorter(folder, lang):
     return run
 
 
+def rescue(folder, lang):
+    """The same as shorter, asking Hy instead. Not for Arabic, where Hy invents meanings."""
+    return shorter(folder, lang, hy(lang))
+
+
 def main(folder, lang, part, engine, seconds=6900):
     path, good, tried, rows = f'{folder}/{lang}.jsonl', set(), set(), load(folder, lang)
     for row in rows:
         tried.add((row['e'], row['by']))
-        if usable(row, lang):
+        if usable(row, lang) and (engine != 'terms' or not missing(row, lang)) and engine != 'again':
             good.add(row['e'])
     if part == 'words':
         wanted = [w.lower() for row in rows if row['e'] not in good for w in leftovers(row['t'], len(row['e']) >= 130)]
         wanted = [w for w, _ in collections.Counter(wanted).most_common()]
     else:
         wanted = json.load(open(f'{folder}/todo-{lang}.json'))[part]
+        if engine == 'again':
+            odd = odd_ones(rows, wanted, lang)
+            wanted = [name for name in wanted if len(name.split()) <= (4 if part == 'symptoms' else 2) or name in odd]
     todo = [t for t in dict.fromkeys(wanted) if t not in good and (t, engine) not in tried]
     print(lang, part, engine, 'to do', len(todo), 'characters', sum(map(len, todo)), flush=True)
     if not todo:
         return
-    run = globals()[engine](folder, lang) if engine in ('parts', 'template', 'shorter') else globals()[engine](lang)
+    run = globals()[engine](folder, lang) if engine in ('parts', 'template', 'shorter', 'rescue', 'terms') else globals()[engine](lang)
     start, bad, chars, size = time.time(), 0, 0, 256
     with open(path, 'a', encoding='utf8') as out:
         for i in range(0, len(todo), size):
             batch = todo[i:i + size]
             for english, text in zip(batch, run([tidy(t) for t in batch])):
-                why = ('empty' if not text else None) if engine in ('shorter', 'template') else problem(english, text, lang)
+                why = ('empty' if not text else None) if engine in ('shorter', 'rescue', 'template') else problem(english, text, lang)
                 out.write(json.dumps({'e': english, 't': text, 'by': engine, 'bad': why}, ensure_ascii=False) + '\n')
                 bad += bool(why); chars += len(english)
             out.flush()
