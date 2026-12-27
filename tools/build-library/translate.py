@@ -311,7 +311,7 @@ def fill(english, text, lang, table):
         text = LEFTOVER.sub(lambda m: table.get(m[0].lower(), m[0]) if len(m[0]) > 4 else m[0], text)
     if lang == 'ar' and len(leftovers(text, False)) <= max(2, len(words(english)) / 6):
         text = LEFTOVER.sub(lambda m: spell(m[0]) if len(m[0]) > 4 else m[0], text)
-    return text
+    return repair(english, text, lang)  # The words filled in can carry wrong senses too.
 
 
 def usable(row, lang):

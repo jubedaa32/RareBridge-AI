@@ -326,3 +326,20 @@ zh	short palm		短棕榈树	手掌短
 zh	Pfeiffer-Palm		费伊弗-棕榈	费伊弗-帕尔姆
 ar	palmo\w*|\w*plantar		والخضاري	والأخمصي
 hi	anoctaminopathy\w*		Anoctaminopathy-5	एनोक्टामिनोपैथी-5
+bn	cataracts?		অপার্শ্বকাঠিনী|চক্ষা-ক্লাস্টার|চক্ষা-কাটা|চক্ষ্যকোঠরি|ক্যাট্রাক্ট	ছানি
+bn	trachea\w*		তরঙ্গনালী	শ্বাসনালী
+bn	laryn\w*	thora|chest	থোরাসিক	স্বরযন্ত্রের
+bn	laryn\w*	trache|windpipe|airway|bronch|respirat	শ্বাসনালী	স্বরযন্ত্র
+bn	immunodeficien\w*		অনুজীবনশীলতা-অপর্যাপ্ততা|অনুজীবনশীলতা	রোগপ্রতিরোধ ক্ষমতার অভাব
+bn	splenic		স্প্লেনিক	প্লীহার
+bn	eyelids?		পল্লাপ|চোখপেলক	চোখের পাতা
+bn	eyelids?	eyelash|lashes	চোখের পাপড়ি	চোখের পাতা
+bn	seizures?		সিজারিসের	খিঁচুনির
+bn	seizures?		সিজারের	খিঁচুনির
+bn	seizures?		সিজারিস|সিজার	খিঁচুনি
+bn	cleft palate|cleft lip/palate		ক্লেফ্ট প্যালেট	তালু কাটা
+bn	cleft lip/palate		প্যালেট	তালু
+bn	prostatitis		প্রোস্টাটাইটিস|প্রস্টেটাইটিস	প্রোস্টেটের প্রদাহ
+bn	cysts?		ক্যাস্ট	সিস্ট
+bn	neoplasms?		নিউপ্লাজম	টিউমার
+bn	systolic		সিস্টอล	সিস্টোলিক
