@@ -109,7 +109,7 @@ syndromic X-linked intellectual disability Claes-Jensen type				الإعاقة �
 El Hayek-Chahrour neurodevelopmental disorder				اضطراب الحايك-شحرور النمائي العصبي	
 Dentici-Novelli neurodevelopmental syndrome				متلازمة دنتيتشي-نوفيلي النمائية العصبية	
 familial pseudohyperkalemia				فرط بوتاسيوم الدم الكاذب العائلي	
-dehydrated hereditary stomatocytosis with or without pseudohyperkalemia and/or perinatal edema				كثرة الكريات الفموية الوراثية الجفافية مع أو بدون فرط بوتاسيوم الدم الكاذب و/أو وذمة ما حول الولادة	
+dehydrated hereditary stomatocytosis with or without pseudohyperkalemia and/or perinatal edema				كثرة الكريات الفموية الوراثية الجفافية مع أو بدون فرط بوتاسيوم الدم الكاذب و/أو وذمة ما حول الولادة	সিউডোহাইপারক্যালেমিয়া ও/বা জন্মকালীন পানি জমাসহ বা ছাড়া ডিহাইড্রেটেড বংশগত স্টোমাটোসাইটোসিস
 lentigo maligna melanoma				الورم الميلانيني النمشي الخبيث	
 omphalocele syndrome, Shprintzen-Goldberg type				متلازمة القيلة السرية من نوع شبرينتزن-غولدبرغ	
 T+ B+ severe combined immunodeficiency				نقص المناعة المشترك الشديد (خلايا T+ B+)	
@@ -251,7 +251,7 @@ overnutrition			अतिपोषण		অতিরিক্ত পুষ্ট�
 pancreatectomy			अग्नाशय निकालने की सर्जरी		অগ্ন্যাশয় অপসারণের অস্ত্রোপচার
 panhypopituitarism		全垂体功能减退症	पैनहाइपोपिट्यूटरिज्म		প্যানহাইপোপিটুইটারিজম
 parachordoma		副脊索瘤	पैराकॉर्डोमा		প্যারাকর্ডোমা
-Petechiae			पेटीकिया (त्वचा पर खून के छोटे लाल बिंदु)		পেটেকিয়া (ত্বকে রক্তের ছোট লাল বিন্দু)
+Petechiae			त्वचा पर छोटे लाल-बैंगनी धब्बे		পেটেকিয়া (ত্বকে রক্তের ছোট লাল বিন্দু)
 piedra		毛结节菌病	पिएड्रा (बालों का फंगल संक्रमण)		পিয়েড্রা (চুলের ছত্রাক সংক্রমণ)
 pilomatrixoma		毛母质瘤	पाइलोमैट्रिक्सोमा		পাইলোমেট্রিক্সোমা
 pleurisy			फेफड़ों की झिल्ली की सूजन (प्लूरिसी)		ফুসফুসের আবরণীর প্রদাহ (প্লুরিসি)
@@ -394,7 +394,7 @@ nephronophthisis		肾单位肾痨
 oligosaccharidosis		寡糖贮积症			
 panuveitis		全葡萄膜炎			
 porencephaly		脑穿通畸形			
-porphyria		卟啉病			
+porphyria		卟啉病	पोर्फिरिया		
 RASopathy		RAS信号通路病			
 retinoschisis		视网膜劈裂			
 sclerocornea		硬化性角膜（角膜巩膜化）			
@@ -407,21 +407,21 @@ achromatopsia		全色盲
 acrofacial dysostosis		肢端面骨发育不全			
 acromelic dysplasia		肢端发育不良			
 anaplastic cancer		间变性癌			
-atactic disorder		共济失调性疾病			
+atactic disorder		共济失调性疾病			অ্যাটাক্সিয়াজনিত ব্যাধি
 bilateral polymicrogyria		双侧多小脑回			
 birdshot chorioretinopathy		鸟枪弹样脉络膜视网膜病变			
 cardiogenetic disease		遗传性心脏病			
-cecal disorder		盲肠疾病			
+cecal disorder		盲肠疾病	अंधनाल (सीकम) का विकार		সিকামের রোগ
 chronic rhinosinusitis		慢性鼻窦炎			
 citrin deficiency		希特林蛋白缺乏症			
 classic lissencephaly		经典型无脑回畸形			
 congenital microcoria		先天性小瞳孔			
-constitutional neutropenia		先天性中性粒细胞减少症			
+constitutional neutropenia		先天性中性粒细胞减少症	जन्मजात न्यूट्रोपेनिया		জন্মগত নিউট্রোপেনিয়া
 cornea plana		扁平角膜			
 cranioectodermal dysplasia		颅骨外胚层发育不良			
-deficiency anemia		营养缺乏性贫血			
+deficiency anemia		营养缺乏性贫血	पोषक तत्वों की कमी से एनीमिया		পুষ্টির ঘাটতিজনিত রক্তাল্পতা
 diaphragm disorder		膈肌疾病			
-dyskeratosis congenita		先天性角化不良			
+dyskeratosis congenita		先天性角化不良			জন্মগত ডিসকেরাটোসিস
 encephaloclastic disorder		脑组织破坏性疾病			
 endometrial disorder		子宫内膜疾病			
 Eyelid malformation		眼睑畸形			
@@ -445,7 +445,7 @@ infectious encephalitis		感染性脑炎
 isolated microphthalmia		孤立性小眼球			
 Kartagener Syndrome		卡塔格内综合征			
 keratinization disease		角化异常疾病			
-lichen disease		苔藓类皮肤病			
+lichen disease		苔藓类皮肤病	लाइकेन रोग		লাইকেন রোগ
 lymphoid neoplasm		淋巴系统肿瘤			
 mesothelial neoplasm		间皮肿瘤			
 mandibulofacial dysostosis		下颌面骨发育不全			
@@ -454,11 +454,11 @@ multiminicore myopathy		多微小轴空肌病
 myeloid hemopathy		髓系血液病			
 nemaline myopathy		杆状体肌病			
 neuroaxonal dystrophy		神经轴索营养不良			
-pachyonychia congenita		先天性厚甲症			
+pachyonychia congenita		先天性厚甲症	जन्मजात पैकीओनीकिया (मोटे नाखून)		জন্মগত প্যাকিওনিকিয়া (পুরু নখ)
 parkinsonian disorder		帕金森样疾病			
 Peters anomaly		彼得斯异常			
 phacogenic glaucoma		晶状体源性青光眼			
-pituitary deficiency		垂体功能减退症			
+pituitary deficiency		垂体功能减退症	पीयूष ग्रंथि (पिट्यूटरी) की कमी		পিটুইটারি গ্রন্থির ঘাটতি
 pleural neoplasm		胸膜肿瘤			
 pulmonary emphysema		肺气肿			
 retroperitoneal cancer		腹膜后癌症			
@@ -476,7 +476,7 @@ uveal cancer		葡萄膜癌
 uveal melanoma		葡萄膜黑色素瘤			
 vein disorder		静脉疾病			
 vitreoretinal degeneration		玻璃体视网膜变性			
-vitreous disorder		玻璃体疾病			
+vitreous disorder		玻璃体疾病	आँख के विट्रियस जेल का विकार		চোখের ভিট্রিয়াস জেলের রোগ
 vitreous syneresis		玻璃体液化			
 exfoliation syndrome		剥脱综合征			
 Kallmann syndrome		卡尔曼综合征			
@@ -493,7 +493,7 @@ appendix neuroendocrine tumor G1		阑尾神经内分泌肿瘤G1级
 small intestinal neuroendocrine tumor G1		小肠神经内分泌肿瘤G1级			
 adult polyglucosan body disease	enfermedad por cuerpos de poliglucosano del adulto	成人多聚葡聚糖体病			
 hereditary sclerosing poikiloderma, Weary type		遗传性硬化性皮肤异色病，Weary型			
-inherited rippling muscle disease		遗传性波纹肌病			
+inherited rippling muscle disease		遗传性波纹肌病			বংশগত রিপলিং পেশির রোগ
 Miyoshi muscular dystrophy		三好型肌营养不良			
 Usher syndrome type 2D		Usher综合征2D型			
 dependence on enabling machines and devices		依赖辅助机器和设备			
@@ -515,7 +515,7 @@ Poroma		汗孔瘤
 Pythiosis		腐霉病			
 Sclerodermatomyositis		硬皮病皮肌炎重叠症			
 Spongiosis		皮肤海绵水肿			
-acheiria		先天性无手			
+acheiria		先天性无手	जन्म से हाथ का न होना		জন্ম থেকে হাত না থাকা
 acrocephalopolydactyly		尖头多指畸形			
 acrocephalopolysyndactyly		尖头多指并指畸形			
 acrogeria		肢端早老症			
@@ -562,12 +562,12 @@ ganglioneuroma		神经节细胞瘤
 geotrichosis		地丝菌病			
 glossodynia		舌痛			
 haemonchiasis		血矛线虫病			
-hawkinsinuria		霍金斯素尿症			
+hawkinsinuria		霍金斯素尿症	हॉकिन्सिन्यूरिया		
 homocarnosinosis		高肌肽症			
 hydranencephaly		积水性无脑畸形			
 hyperekplexia		过度惊跳症			
-hyperphalangy		多节指骨畸形			
-hypersulfaturia		高硫酸盐尿			
+hyperphalangy		多节指骨畸形			হাইপারফ্যালাঞ্জি (আঙুলে অতিরিক্ত হাড়)
+hypersulfaturia		高硫酸盐尿	पेशाब में सल्फेट की अधिकता		প্রস্রাবে অতিরিক্ত সালফেট
 hypochondrogenesis		软骨生成低下症			
 hypodermyiasis		皮蝇蛆病			
 hypotropia		下斜视			
@@ -610,7 +610,7 @@ posthitis		包皮炎
 proctocolitis		直肠结肠炎			
 prurigo		痒疹			
 pycnodysostosis		致密性成骨不全症			
-pyelocystitis		肾盂膀胱炎			
+pyelocystitis		肾盂膀胱炎	गुर्दे और मूत्राशय की सूजन		
 retinitis		视网膜炎			
 saccharopinuria		酵母氨酸尿症			
 sarcoglycanopathy		肌聚糖蛋白病			
@@ -620,7 +620,7 @@ scleroperikeratitis		巩膜角膜炎
 sclerosteosis		骨硬化症（SOST相关）			
 setariasis		腹腔丝虫病			
 sialuria		唾液酸尿症			
-steatitis		脂肪组织炎			
+steatitis		脂肪组织炎	वसा ऊतक की सूजन		
 synpolydactyly		并指多指畸形			
 taeniasis		带绦虫病			
 tetrasomy		四体性			
@@ -634,19 +634,19 @@ tympanosclerosis		鼓室硬化
 visna		维斯纳病（绵羊脑炎）			
 hidradenitis		汗腺炎			
 hidradenoma		汗腺腺瘤			
-xerostomia		口干症			
+xerostomia		口干症	मुँह सूखना		মুখ শুকিয়ে যাওয়া
 narcolepsy		发作性睡病			
 3MC syndrome		3MC综合征			
 48,XXXY syndrome		48,XXXY综合征			
 AFib amyloidosis		AFib淀粉样变性（纤维蛋白原型）			
 ADan amyloidosis		ADan淀粉样变性			
-ALys amyloidosis		ALys淀粉样变性（溶菌酶型）			
+ALys amyloidosis		ALys淀粉样变性（溶菌酶型）	ALys एमिलॉयडोसिस		
 AREDYLD syndrome		AREDYLD综合征			
 Acrootoocular syndrome		肢端-耳-眼综合征			
 Acropectorovertebral dysplasia		肢端-胸-椎骨发育不良			
 Adamantinomatous Craniopharyngioma		造釉细胞型颅咽管瘤			
-Aneurysm, False		假性动脉瘤			
-Arts syndrome		Arts综合征			
+Aneurysm, False		假性动脉瘤			মিথ্যা অ্যানিউরিজম
+Arts syndrome		Arts综合征	आर्ट्स सिंड्रोम		
 Bacterial sepsis		细菌性脓毒症			
 Binder syndrome		宾德综合征			
 Blau syndrome		布劳综合征			
@@ -666,7 +666,7 @@ Darwin's tubercule		达尔文结节（耳廓）
 Dent disease		登特病			
 Dravet syndrome		德拉韦综合征			
 Dupuytren Contracture		掌腱膜挛缩症（杜普伊特伦挛缩）			
-EAST syndrome		EAST综合征			
+EAST syndrome		EAST综合征			EAST সিন্ড্রোম
 Embolism, Paradoxical		反常栓塞			
 Enteric anendocrinosis		肠道内分泌细胞缺乏症			
 Fowler syndrome		福勒综合征			
@@ -676,7 +676,7 @@ Fungal sepsis		真菌性脓毒症
 GNPTAB-mucolipidosis		GNPTAB相关黏脂贮积症			
 GNPTG-mucolipidosis		GNPTG相关黏脂贮积症			
 GRACILE syndrome		GRACILE综合征			
-Generalized scaling		全身性脱屑			
+Generalized scaling		全身性脱屑			সারা শরীরে ত্বকের আঁশ ওঠা
 German syndrome		杰曼综合征			
 Genetic acrokeratoderma		遗传性肢端角化病			
 Glanzmann thrombasthenia		格兰茨曼血小板无力症			
@@ -691,7 +691,7 @@ Leri pleonosteosis		勒里骨肥厚症
 MEHMO syndrome		MEHMO综合征			
 MEND syndrome		MEND综合征			
 MIRAGE syndrome		MIRAGE综合征			
-Metaplastic Meningioma		化生性脑膜瘤			
+Metaplastic Meningioma		化生性脑膜瘤	मेटाप्लास्टिक मेनिंजियोमा		
 Neuroma, Morton		莫顿神经瘤			
 Newcastle disease		新城疫			
 Oguchi disease		小口病			
@@ -706,7 +706,7 @@ Retinal pseudodrusen		视网膜假性玻璃膜疣
 Robinow syndrome		罗比诺综合征			
 SERKAL syndrome		SERKAL综合征			
 Sillence syndrome		西伦斯综合征			
-Skull Fractures		颅骨骨折			
+Skull Fractures		颅骨骨折			মাথার খুলির হাড় ভাঙা
 Spinal Osteophytosis		脊柱骨赘形成			
 Spinal Osteochondrosis		脊柱骨软骨病			
 Steel syndrome		斯蒂尔综合征（Steel综合征）			
@@ -714,7 +714,7 @@ Stormorken syndrome		斯托莫肯综合征
 Subdural Effusion		硬膜下积液			
 Trichomonas balanoposthitis		滴虫性龟头包皮炎			
 Ureaplasma urethritis		脲原体尿道炎			
-Uterine Inertia		子宫收缩乏力			
+Uterine Inertia		子宫收缩乏力	गर्भाशय का कमज़ोर संकुचन (प्रसव में)		প্রসবে জরায়ুর দুর্বল সংকোচন
 VACO 481		VACO 481			
 Young syndrome		杨氏综合征（Young综合征）			
 abdominal tuberculosis		腹腔结核			
@@ -725,14 +725,14 @@ acroleukopathy, symmetric		对称性肢端白斑
 acropectororenal dysplasia		肢端-胸-肾发育不良			
 acrorenal syndrome		肢端-肾综合征			
 acute pericementitis		急性牙周膜炎			
-adactylia, unilateral		单侧无指畸形			
-adjustment disorder		适应障碍			
+adactylia, unilateral		单侧无指畸形	जन्म से एक ओर की उंगलियाँ न होना		জন্ম থেকে এক পাশের আঙুল না থাকা
+adjustment disorder		适应障碍			মানিয়ে নেওয়ার ব্যাধি
 alobar holoprosencephaly		无叶型前脑无裂畸形			
 lobar holoprosencephaly		叶状前脑无裂畸形			
 septopreoptic holoprosencephaly		视隔-视前区前脑无裂畸形			
 microform holoprosencephaly		微小型前脑无裂畸形			
 holoprosencephaly		前脑无裂畸形（全前脑）			
-alopecia totalis		全秃			
+alopecia totalis		全秃	सिर के सारे बाल झड़ना		মাথার সব চুল পড়ে যাওয়া
 alpha-actinopathy		α-肌动蛋白病			
 alveolar rhabdomyosarcoma		腺泡状横纹肌肉瘤			
 amelanotic melanoma		无色素性黑色素瘤			
@@ -740,14 +740,14 @@ amelogenesis imperfecta		牙釉质发育不全
 angina unstable		不稳定型心绞痛			
 angioosteohypotrophic syndrome		血管骨萎缩综合征			
 antitragus size		对耳屏大小			
-apodia, bilateral		双侧无足畸形			
-apodia, unilateral		单侧无足畸形			
-acheiria, bilateral		双侧无手畸形			
-acheiria, unilateral		单侧无手畸形			
+apodia, bilateral		双侧无足畸形	जन्म से दोनों पैरों का न होना		জন্ম থেকে দুই পায়ের পাতা না থাকা
+apodia, unilateral		单侧无足畸形	जन्म से एक पैर का न होना		জন্ম থেকে এক পায়ের পাতা না থাকা
+acheiria, bilateral		双侧无手畸形	जन्म से दोनों हाथों का न होना		জন্ম থেকে দুই হাত না থাকা
+acheiria, unilateral		单侧无手畸形	जन्म से एक हाथ का न होना		জন্ম থেকে এক হাত না থাকা
 appendix adenoma		阑尾腺瘤			
 appendix carcinoma		阑尾癌			
-aseptic loosening		（假体）无菌性松动			
-aspiration pneumonitis		吸入性肺损伤（化学性肺炎）			
+aseptic loosening		（假体）无菌性松动			সংক্রমণ ছাড়া কৃত্রিম জোড় ঢিলা হওয়া
+aspiration pneumonitis		吸入性肺损伤（化学性肺炎）	एस्पिरेशन न्यूमोनाइटिस (फेफड़ों में तरल जाने से सूजन)		অ্যাসপিরেশন নিউমোনাইটিস (ফুসফুসে তরল যাওয়ায় প্রদাহ)
 auroneurodental syndrome		耳-神经-牙综合征			
 autonomic dysreflexia		自主神经反射异常			
 autosomal agammaglobulinemia		常染色体无丙种球蛋白血症			
@@ -757,10 +757,10 @@ benign spiradenoma		良性小汗腺螺旋腺瘤
 bifid nose		鼻裂			
 bifid uvula		悬雍垂裂			
 biliary cystadenocarcinoma		胆管囊腺癌			
-bipartite talus		二分距骨			
-black piedra		黑毛结节菌病			
+bipartite talus		二分距骨			দুই অংশে বিভক্ত ট্যালাস হাড়
+black piedra		黑毛结节菌病			ব্ল্যাক পিড্রা (চুলের ছত্রাক)
 blepharocheilodontic syndrome		睑-唇-牙综合征			
-borderline leprosy		界线类麻风			
+borderline leprosy		界线类麻风	बॉर्डरलाइन कुष्ठ रोग		বর্ডারলাইন কুষ্ঠ
 brain compression		脑受压			
 branchiooculofacial syndrome		鳃-眼-面综合征			
 breast adenoma		乳腺腺瘤			
@@ -769,11 +769,11 @@ bulbar polio		延髓型脊髓灰质炎
 cadaver dissection		尸体解剖			
 campomelic dysplasia		弯肢骨发育不良			
 cap myopathy		帽状体肌病			
-cardia cancer		贲门癌			
+cardia cancer		贲门癌			পাকস্থলীর উপরের মুখের (কার্ডিয়া) ক্যান্সার
 cardioacrofacial dysplasia		心-肢端-面发育不良			
 cardiofacioneurodevelopmental syndrome		心-面-神经发育综合征			
 carpotarsal osteochondromatosis		腕跗骨骨软骨瘤病			
-cecal neoplasm		盲肠肿瘤			
+cecal neoplasm		盲肠肿瘤			সিকামের টিউমার
 cecum adenocarcinoma		盲肠腺癌			
 cecum carcinoma		盲肠癌			
 cecum lymphoma		盲肠淋巴瘤			
@@ -784,13 +784,13 @@ choroidal sclerosis		脉络膜硬化
 chronic canaliculitis		慢性泪小管炎			
 cloacal exstrophy		泄殖腔外翻			
 common mesentery		共同肠系膜（肠旋转不良）			
-communicating hydrocephalus		交通性脑积水			
+communicating hydrocephalus		交通性脑积水	कम्युनिकेटिंग हाइड्रोसेफलस (मस्तिष्क में पानी भरना)		কমিউনিকেটিং হাইড্রোসেফালাস (মস্তিষ্কে পানি জমা)
 cone dystrophy		视锥细胞营养不良			
-congenital achiasma		先天性无视交叉			
+congenital achiasma		先天性无视交叉			জন্মগত অ্যাকিয়াসমা (চোখের স্নায়ুর সংযোগ না থাকা)
 congenital afibrinogenemia		先天性无纤维蛋白原血症			
 congenital analbuminemia		先天性无白蛋白血症			
 congenital entropion		先天性睑内翻			
-coxa vara		髋内翻			
+coxa vara		髋内翻			কক্সা ভারা (ঊরুর হাড়ের ঘাড়ের কোণ কমে যাওয়া)
 coxoauricular syndrome		髋-耳综合征			
 coxopodopatellar syndrome		髋-足-髌综合征			
 craniofacial conodysplasia		颅面-锥形骨骺发育不良			
@@ -798,7 +798,7 @@ craniodiaphyseal dysplasia		颅骨骨干发育不良
 craniolenticulosutural dysplasia		颅骨-晶状体-颅缝发育不良			
 craniomicromelic syndrome		颅-短肢综合征			
 craniofacial dyssynostosis		颅面骨缝闭合异常			
-cribriform carcinoma		筛状癌			
+cribriform carcinoma		筛状癌			ক্রিব্রিফর্ম কার্সিনোমা
 deeah syndrome		DEEAH综合征			
 dermatological toxicity		皮肤毒性			
 dermoid cyst		皮样囊肿			
@@ -809,13 +809,13 @@ diastrophic dysplasia		畸形性骨发育不良（扭曲性骨发育不良）
 diencephalic astrocytomas		间脑星形细胞瘤			
 diencephalic cancer		间脑癌			
 digitotalar dysmorphism		指-距骨畸形			
-discharging ear		耳流脓			
-drug psychosis		药物性精神病			
-ear protrusion		招风耳			
+discharging ear		耳流脓	कान बहना		কান থেকে রস পড়া
+drug psychosis		药物性精神病	नशीली दवा से हुई मनोविकृति		মাদকজনিত সাইকোসিস
+ear protrusion		招风耳	बाहर की ओर निकले कान		বাইরের দিকে বেরিয়ে থাকা কান
 emphysematous cholecystitis		气肿性胆囊炎			
 endocervical adenocarcinoma		宫颈管腺癌			
 endocervical carcinoma		宫颈管癌			
-epicanthal fold		内眦赘皮			
+epicanthal fold		内眦赘皮			চোখের ভেতরের কোণে চামড়ার ভাঁজ
 epidemic pleurodynia		流行性胸痛			
 ermine phenotype		白鼬样表型			
 essential fructosuria		特发性果糖尿症			
@@ -834,19 +834,19 @@ faucial diphtheria		咽部白喉
 fetal erythroblastosis		胎儿有核红细胞增多症			
 femoral agenesis/hypoplasia		股骨缺如/发育不全			
 fibrochondrogenesis 1		纤维软骨增生症 1			
-filarial elephantiasis		丝虫性象皮病			
+filarial elephantiasis		丝虫性象皮病			ফাইলেরিয়াজনিত গোদ রোগ
 follow-up		随访			
 formiminoglutamic aciduria		亚胺甲基谷氨酸尿症			
 fountain syndrome		方丹综合征（Fountain综合征）			
 fried syndrome		弗里德综合征（Fried综合征）			
 fumaric aciduria		延胡索酸尿症			
-fundus pulverulentus		粉尘状眼底			
+fundus pulverulentus		粉尘状眼底	फंडस पल्वरुलेंटस (रेटिना का रोग)		ফান্ডাস পালভেরুলেন্টাস (রেটিনার রোগ)
 gangrenous appendicits		坏疽性阑尾炎			
 gastrocutaneous syndrome		胃-皮肤综合征			
 genitopatellar syndrome		生殖器-髌骨综合征			
 geroderma osteodysplastica		骨发育不良性老年样皮肤			
 glomus tumor		血管球瘤			
-glomuvenous malformation		球状细胞静脉畸形			
+glomuvenous malformation		球状细胞静脉畸形			গ্লোমুভেনাস গঠনগত ত্রুটি
 glossopalatine ankylosis		舌腭粘连			
 glottis cancer		声门癌			
 glottis neoplasm		声门肿瘤			
@@ -858,7 +858,7 @@ hemangiopericytic tumor		血管外皮细胞肿瘤
 hereditary geniospasm		遗传性颏肌痉挛			
 hydrolethalus syndrome		致死性脑积水综合征（Hydrolethalus综合征）			
 hypercholanemia, familial		家族性高胆酸血症			
-hyperphalangy, bilateral		双侧多节指骨畸形			
+hyperphalangy, bilateral		双侧多节指骨畸形			দুই পাশে হাইপারফ্যালাঞ্জি (আঙুলে অতিরিক্ত হাড়)
 hyperphalangy, unilateral		单侧多节指骨畸形			
 hyperthyroxinemia, dystransthyretinemic		转甲状腺素蛋白异常性高甲状腺素血症			
 hypocretin deficiency		下丘脑分泌素缺乏			
@@ -873,7 +873,7 @@ infectious ectromelia		鼠痘（传染性缺肢畸形）
 intermittent hydrarthrosis		间歇性关节积液			
 internal hordeolum		内麦粒肿			
 intraneural perineurioma		神经内神经束膜瘤			
-isolated amyelia		孤立性无脊髓畸形			
+isolated amyelia		孤立性无脊髓畸形	पृथक एमायेलिया (मेरुरज्जु का न बनना)		বিচ্ছিন্ন অ্যামাইলিয়া (সুষুম্নাকাণ্ড তৈরি না হওয়া)
 isolated hyperchlorhidrosis		孤立性汗液高氯症			
 isolated osteopoikilosis		孤立性骨斑点症			
 kaposiform hemangioendothelioma		卡波西样血管内皮瘤			
@@ -883,12 +883,12 @@ lateral epicondylitis		网球肘（肱骨外上髁炎）
 leukonychia totalis		全白甲			
 lichen nitidus		光泽苔藓			
 lichen planopilaris		毛发扁平苔藓			
-lingual thyroid		舌甲状腺			
+lingual thyroid		舌甲状腺	जीभ पर स्थित थायरॉइड		জিহ্বায় অবস্থিত থাইরয়েড
 lipoatrophic diabetes		脂肪萎缩性糖尿病			
-lobe attachment		耳垂附着方式			
-lobe size		耳垂大小			
-louping ill		羊跳跃病			
-lung PEComa		肺血管周上皮样细胞瘤			
+lobe attachment		耳垂附着方式			কানের লতির সংযুক্তি
+lobe size		耳垂大小	कान की लौ का आकार		কানের লতির আকার
+louping ill		羊跳跃病	लूपिंग इल (भेड़ों का विषाणु रोग)		লুপিং ইল (ভেড়ার ভাইরাসজনিত রোগ)
+lung PEComa		肺血管周上皮样细胞瘤	फेफड़े का PEComa		ফুসফুসের PEComa
 benign PEComa		良性血管周上皮样细胞瘤			
 malignant perineurioma		恶性神经束膜瘤			
 malonic aciduria		丙二酸尿症			
@@ -914,7 +914,7 @@ neurofaciodigitorenal syndrome		神经-面-指-肾综合征
 neurotic excoriation		神经症性抓痕			
 nipple neoplasm		乳头肿瘤			
 notochordal tumor		脊索肿瘤			
-null syndrome		Null综合征			
+null syndrome		Null综合征	नल सिंड्रोम		
 ocular hypotension		低眼压			
 oculogyric crisis		动眼危象			
 oculotrichoanal syndrome		眼-毛-肛门综合征			
@@ -922,10 +922,10 @@ odontomicronychial dysplasia		牙-小甲发育不良
 odontotrichomelic syndrome		牙-毛发-肢体综合征			
 oligoastrocytic tumor		少突星形细胞肿瘤			
 oligocone trichromacy		少视锥细胞性三色视			
-open iniencephaly		开放性枕骨裂脑露畸形			
+open iniencephaly		开放性枕骨裂脑露畸形			খোলা ইনিয়েনসেফালি
 ophthalmomandibulomelic dysplasia		眼-下颌-肢体发育不良			
 oral leukoedema		口腔白色水肿			
-oroficial granulomatosis		口面部肉芽肿病			
+oroficial granulomatosis		口面部肉芽肿病	ओरोफेशियल ग्रैनुलोमैटोसिस (मुँह-चेहरे की सूजन)		
 orthopedic nursing		骨科护理			
 osteoglophonic dysplasia		骨穴状发育不良			
 osteootohepatoenteric syndrome		骨-耳-肝-肠综合征			
@@ -938,7 +938,7 @@ panic disorder		惊恐障碍
 paraneoplastic polyneuropathy		副肿瘤性多发性神经病			
 parastremmatic dwarfism		扭曲性侏儒症			
 paroxysmal Hemicrania		阵发性偏侧头痛			
-peliosis hepatis		肝紫癜病			
+peliosis hepatis		肝紫癜病	पेलियोसिस हेपेटिस		
 penoscrotal transposition		阴茎阴囊转位			
 pentasomy X		X五体性			
 peptic esophagitis		消化性食管炎			
@@ -949,8 +949,8 @@ phakomatosis pigmentokeratotica		色素角化性斑痣性错构瘤病
 phakomatosis pigmentovascularis		色素血管性斑痣性错构瘤病			
 phakomatosis spilorosea		斑痣玫瑰色斑型斑痣性错构瘤病			
 phlebotomus fever		白蛉热			
-pili bifurcati		分叉发			
-pili gemini		双生发			
+pili bifurcati		分叉发	दो भागों में बँटे बाल (पिली बाइफरकेटी)		দুই ভাগে বিভক্ত চুল (পিলি বাইফারকাটি)
+pili gemini		双生发			পিলি জেমিনি (এক গোড়া থেকে দুটি চুল)
 pilomyxoid astrocytoma		毛黏液样型星形细胞瘤			
 prekallikrein deficiency		前激肽释放酶缺乏			
 primary dysautonomia		原发性自主神经功能障碍			
@@ -960,8 +960,8 @@ pseudoprogeria syndrome		假性早老综合征
 pulmonary blastoma		肺母细胞瘤			
 pyoderma gangrenosum		坏疽性脓皮病			
 pyropoikilocytosis, hereditary		遗传性热异形红细胞增多症			
-radius fracture		桡骨骨折			
-rag2 deficiency		RAG2缺乏症			
+radius fracture		桡骨骨折	रेडियस हड्डी (अग्रबाहु) का टूटना		রেডিয়াস হাড় (অগ্রবাহু) ভাঙা
+rag2 deficiency		RAG2缺乏症			RAG2-এর ঘাটতি
 ravine syndrome		拉维纳综合征（Ravine综合征）			
 restrictive dermopathy		限制性皮肤病			
 reticular pseudodrusen		网状假性玻璃膜疣			
@@ -972,19 +972,19 @@ staphylococcus discitis		葡萄球菌性椎间盘炎
 schneckenbecken dysplasia		蜗牛样骨盆发育不良			
 scleral disorder		巩膜疾病			
 scleredema adultorum		成人硬肿病			
-septic abortion		感染性流产			
+septic abortion		感染性流产	संक्रमण वाला गर्भपात		সংক্রমণযুক্ত গর্ভপাত
 shone complex		肖恩复合征（Shone综合征）			
 sitosterolemia		谷固醇血症			
 skin sensitization		皮肤致敏			
-small kidney		小肾			
+small kidney		小肾	छोटा गुर्दा		ছোট কিডনি
 spitz nevus		斯皮茨痣			
 spitzoid melanoma		斯皮茨样黑色素瘤			
-split foot		裂足			
-split hand		裂手			
-spinal fusion		脊柱融合术			
+split foot		裂足	बीच से बँटा हुआ पैर		মাঝখানে চেরা পায়ের পাতা
+split hand		裂手	बीच से बँटा हुआ हाथ		মাঝখানে চেরা হাত
+spinal fusion		脊柱融合术			মেরুদণ্ডের হাড় জোড়া লাগানো
 spondylocamptodactyly syndrome		脊椎-指屈曲综合征			
 spondyloperipheral dysplasia		脊椎-肢端发育不良			
-status asthmaticus		哮喘持续状态			
+status asthmaticus		哮喘持续状态			তীব্র ও দীর্ঘ হাঁপানির আক্রমণ
 stenosing tenosynovitis		狭窄性腱鞘炎			
 substernal goiter		胸骨后甲状腺肿			
 suprasellar meningioma		鞍上脑膜瘤			
@@ -998,29 +998,29 @@ thoracomelic dysplasia		胸廓-肢体发育不良
 thyroid ectopia		异位甲状腺			
 thyroid hemiagenesis		甲状腺半侧缺如			
 thyroid hypoplasia		甲状腺发育不全			
-thyroid nodule		甲状腺结节			
+thyroid nodule		甲状腺结节			থাইরয়েডের গুটি
 tibial neuropathy		胫神经病			
-tick infestation		蜱虫叮咬侵染			
+tick infestation		蜱虫叮咬侵染	किलनी (टिक) का संक्रमण		
 tinea favosa		黄癣			
 tinea unguium		甲癣			
 transient pseudohypoaldosteronism		暂时性假性醛固酮减少症			
 trichodental syndrome		毛发-牙综合征			
 trichoodontoonychial dysplasia		毛发-牙-甲发育不良			
-trilateral retinoblastoma		三侧性视网膜母细胞瘤			
-tuberculosis, spinal		脊柱结核			
+trilateral retinoblastoma		三侧性视网膜母细胞瘤			ত্রিপার্শ্বীয় রেটিনোব্লাস্টোমা
+tuberculosis, spinal		脊柱结核			মেরুদণ্ডের যক্ষ্মা
 ulerythema ophryogenesis		眉部瘢痕性红斑			
 urachal cyst		脐尿管囊肿			
 urachus cancer		脐尿管癌			
 uridine-cytidineuria		尿苷-胞苷尿症			
 uveoparotid fever		葡萄膜腮腺热			
 vacuolar Neuromyopathy		空泡性神经肌病			
-velopharyngeal dysfunction		腭咽功能障碍			
-venous insufficiency		静脉功能不全			
+velopharyngeal dysfunction		腭咽功能障碍	कोमल तालु और गले की कार्य-गड़बड़ी		
+venous insufficiency		静脉功能不全			শিরার অপর্যাপ্ত কার্যক্ষমতা
 ventricular ectopy		室性异位搏动			
 supraventricular ectopy		室上性异位搏动			
-vitreous hemorrhage		玻璃体出血			
-vitreous prolapse		玻璃体脱出			
-yang deficiency		阳虚（中医）			
+vitreous hemorrhage		玻璃体出血	आँख के विट्रियस जेल में रक्तस्राव		চোখের ভিট্রিয়াস জেলে রক্তপাত
+vitreous prolapse		玻璃体脱出	आँख के विट्रियस जेल का खिसकना		চোখের ভিট্রিয়াস জেল সরে আসা
+yang deficiency		阳虚（中医）	यांग की कमी		
 vaginal discharge		阴道分泌物			
 clonal hematopoiesis		克隆性造血			
 bone chondrosarcoma		骨软骨肉瘤			
@@ -1029,7 +1029,7 @@ choreatic disease		舞蹈症类疾病
 combined small cell lung carcinoma		复合型小细胞肺癌			
 small cell lung carcinoma		小细胞肺癌			
 pouchitis		储袋炎			
-arenavirus hemorrhagic fever		沙粒病毒出血热			
+arenavirus hemorrhagic fever		沙粒病毒出血热			অ্যারেনাভাইরাস রক্তক্ষরণজনিত জ্বর
 Enoplea infectious disease		刺嘴纲线虫感染			
 Nidovirales infectious disease		巢病毒目感染			
 pestivirus infectious disease		瘟病毒感染			
@@ -1038,7 +1038,7 @@ Strongylida infectious disease		圆线目线虫感染
 cervical villoglandular adenocarcinoma		宫颈绒毛管状腺癌			
 non-seminomatous lesion		非精原细胞瘤性病变			
 allergic urticaria		过敏性荨麻疹			
-vibratory urticaria		振动性荨麻疹			
+vibratory urticaria		振动性荨麻疹			কম্পনজনিত আমবাত
 autosomal dominant vibratory urticaria		常染色体显性振动性荨麻疹			
 Fusobacteriaceae infectious disease		梭杆菌科感染			
 ameloonychohypohidrotic syndrome		釉质-甲-少汗综合征			
@@ -1073,7 +1073,7 @@ intellectual disability-hypotonia-skin hyperpigmentation syndrome		智力障碍-
 hyperlipoproteinemia type 3		高脂蛋白血症3型			
 Carpenter syndrome		卡彭特综合征			
 monosomy 9q22.3		9q22.3单体			
-monosomy 13q34		13q34单体			
+monosomy 13q34		13q34单体			13q34 মনোসোমি
 gonosome anomaly		性染色体异常			
 autoimmune urticaria		自身免疫性荨麻疹			
 idiopathic urticaria		特发性荨麻疹			
@@ -1100,7 +1100,7 @@ Dysostosis with combined reduction defects of upper and lower limbs		伴上下�
 intellectual developmental disorder with nasal speech, dysmorphic facies, and variable skeletal anomalies		智力发育障碍，伴鼻音、特殊面容和多种骨骼异常			
 Diets-Jongmans syndrome		迪茨-容曼斯综合征			
 Flavobacteriaceae Infections		黄杆菌科感染			
-sebaceous of Jadassohn nevus		雅达松皮脂腺痣			
+sebaceous of Jadassohn nevus		雅达松皮脂腺痣			জাডাসনের সেবেসিয়াস নেভাস
 Zenker diverticulum		岑克尔憩室（咽食管憩室）			
 Tigroid fundus		豹纹状眼底			
 hypogonadotropic hypogonadism 24 without anosmia		低促性腺激素性性腺功能减退症 24，不伴嗅觉丧失			
@@ -1109,19 +1109,19 @@ Camptosynpolydactyly, complex		复合弯指并多指畸形
 Candidiasis, Invasive		侵袭性念珠菌病			
 Cholecystitis, Acute		急性胆囊炎			
 Dermatitis, Perioral		口周皮炎			
-Diarrhea, Infantile		婴儿期腹泻			
+Diarrhea, Infantile		婴儿期腹泻	शिशुओं में दस्त		শিশুদের ডায়রিয়া
 Epiphyses, Slipped		骨骺滑脱症			
 Leiomyoma, Epithelioid		上皮样平滑肌瘤			
 Leprosy, Paucibacillary		少菌型麻风			
-Leukoplakia, Hairy		毛状白斑			
+Leukoplakia, Hairy		毛状白斑			হেয়ারি লিউকোপ্লাকিয়া (মুখে সাদা দাগ)
 Panniculitis, Peritoneal		腹膜脂膜炎			
 Paralysis, Obstetric		产科瘫痪			
-Tachycardia, Reciprocating		往复式心动过速			
-Tuberculosis, Avian		禽类结核			
-alopecia, isolated		孤立性脱发			
+Tachycardia, Reciprocating		往复式心动过速	रेसिप्रोकेटिंग टैकीकार्डिया (तेज़ धड़कन)		রেসিপ্রোকেটিং ট্যাকিকার্ডিয়া (দ্রুত হৃৎস্পন্দন)
+Tuberculosis, Avian		禽类结核			পাখির যক্ষ্মা
+alopecia, isolated		孤立性脱发	केवल बाल झड़ना (अन्य लक्षणों के बिना)		শুধু চুল পড়া (অন্য উপসর্গ ছাড়া)
 arthritis, sacroiliac		骶髂关节炎			
 breast angiosarcoma		乳腺血管肉瘤			
-breast cyst		乳腺囊肿			
+breast cyst		乳腺囊肿	स्तन की पुटी (सिस्ट)		স্তনের সিস্ট
 breast fibrosarcoma		乳腺纤维肉瘤			
 breast fibrosis		乳腺纤维化			
 breast hemangioma		乳腺血管瘤			
@@ -1139,26 +1139,26 @@ epididymal neoplasm		附睾肿瘤
 epidural neoplasm		硬膜外肿瘤			
 equine neoplasm		马肿瘤			
 fibrosclerosis, multifocal		多灶性纤维硬化			
-fractures, ununited		不愈合骨折			
+fractures, ununited		不愈合骨折			জোড়া না লাগা হাড় ভাঙা
 gallbladder angiosarcoma		胆囊血管肉瘤			
-gallbladder leiomyoma		胆囊平滑肌瘤			
-gallbladder leiomyosarcoma		胆囊平滑肌肉瘤			
+gallbladder leiomyoma		胆囊平滑肌瘤			পিত্তথলির লিওমায়োমা
+gallbladder leiomyosarcoma		胆囊平滑肌肉瘤			পিত্তথলির লিওমায়োসারকোমা
 gallbladder lipoma		胆囊脂肪瘤			
 gallbladder lymphoma		胆囊淋巴瘤			
 gallbladder melanoma		胆囊黑色素瘤			
 gallbladder rhabdomyosarcoma		胆囊横纹肌肉瘤			
 gallbladder sarcoma		胆囊肉瘤			
 gingival neoplasm		牙龈肿瘤			
-heart cancer		心脏癌			
+heart cancer		心脏癌			হৃৎপিণ্ডের ক্যান্সার
 heart fibrosarcoma		心脏纤维肉瘤			
-heart injury		心脏损伤			
+heart injury		心脏损伤			হৃৎপিণ্ডে আঘাত
 heart leiomyosarcoma		心脏平滑肌肉瘤			
 heart lipoma		心脏脂肪瘤			
 heart lymphoma		心脏淋巴瘤			
 heart sarcoma		心脏肉瘤			
 hemangiopericytoma, malignant		恶性血管外皮细胞瘤			
-hypercalcemia, infantile		婴儿型高钙血症			
-hyperopia, high		高远视			
+hypercalcemia, infantile		婴儿型高钙血症			শিশুদের হাইপারক্যালসেমিয়া (রক্তে অতিরিক্ত ক্যালসিয়াম)
+hyperopia, high		高远视			তীব্র দূরদৃষ্টি (হাইপারোপিয়া)
 hypouricemia, renal		肾性低尿酸血症			
 iris neoplasm		虹膜肿瘤			
 jejunal neoplasm		空肠肿瘤			
@@ -1176,10 +1176,10 @@ nephrolithiasis/osteoporosis, hypophosphatemic		低磷肾结石/骨质疏松症
 neuronal tumor		神经元肿瘤			
 nevus, epidermal		表皮痣			
 orbit neoplasm		眶肿瘤			
-palatal neoplasm		腭肿瘤			
+palatal neoplasm		腭肿瘤			তালুর টিউমার
 pelvic neoplasm		盆腔肿瘤			
 periodontitis, aggressive		侵袭性牙周炎			
-polysyndactyly, bilateral		双侧多指并指			
+polysyndactyly, bilateral		双侧多指并指			দুই পাশে পলিসিনড্যাকটিলি (জোড়া ও অতিরিক্ত আঙুল)
 polysyndactyly, unilateral		单侧多指并指			
 rectum rhabdomyosarcoma		直肠横纹肌肉瘤			
 scrotum neoplasm		阴囊肿瘤			
@@ -1208,7 +1208,7 @@ abnormal chest sounds		胸部异常呼吸音
 Acanthamoeba infectious disease		棘阿米巴感染			
 acquired Fanconi syndrome		获得性范可尼综合征			
 acquired cutis laxa		获得性皮肤松弛症			
-acquired pseudoxanthoma elasticum		获得性弹性假黄瘤			
+acquired pseudoxanthoma elasticum		获得性弹性假黄瘤			অর্জিত সিউডোজ্যান্থোমা ইলাস্টিকাম
 inherited pseudoxanthoma elasticum		遗传性弹性假黄瘤			
 acrodermatitis chronica atrophicans		慢性萎缩性肢端皮炎			
 ACTH Syndrome, Ectopic		异位ACTH综合征			
@@ -1237,7 +1237,7 @@ appendix hyperplastic polyp		阑尾增生性息肉
 appendix neuroendocrine neoplasm		阑尾神经内分泌肿瘤			
 appendix villous adenoma		阑尾绒毛状腺瘤			
 aprosencephaly cerebellar dysgenesis		无前脑畸形伴小脑发育不全			
-argyrophilic grain disease		嗜银颗粒病			
+argyrophilic grain disease		嗜银颗粒病	आर्जिरोफिलिक ग्रेन रोग		
 autosomal dominant brachyolmia		常染色体显性短躯干症			
 autosomal recessive brachyolmia		常染色体隐性短躯干症			
 autosomal recessive bestrophinopathy		常染色体隐性卵黄状黄斑病变（bestrophin病）			
@@ -1252,7 +1252,7 @@ benign metanephric tumor		良性后肾肿瘤
 benign vascular tumor		良性血管肿瘤			
 beta-ureidopropionase deficiency		β-脲基丙酸酶缺乏症			
 bilateral perisylvian polymicrogyria		双侧外侧裂周围多小脑回			
-bird fancier's lung		养鸟者肺			
+bird fancier's lung		养鸟者肺			পাখি পালকের ফুসফুস (অ্যালার্জিক ফুসফুসের প্রদাহ)
 bladder urachal adenocarcinoma		膀胱脐尿管腺癌			
 bladder urachal carcinoma		膀胱脐尿管癌			
 congenital urachal anomaly		先天性脐尿管异常			
@@ -1269,7 +1269,7 @@ camptodactyly-taurinuria syndrome		屈曲指-牛磺酸尿综合征
 Carcinoma, Lewis Lung		刘易斯肺癌			
 cardiac ventricle disorder		心室疾病			
 cecal benign neoplasm		盲肠良性肿瘤			
-cecum villous adenoma		盲肠绒毛状腺瘤			
+cecum villous adenoma		盲肠绒毛状腺瘤			সিকামের ভিলাস অ্যাডেনোমা
 central hearing loss		中枢性听力损失			
 Central Cord Syndrome		脊髓中央综合征			
 cervical artery dissection		颈部动脉夹层			
@@ -1289,7 +1289,7 @@ Common Hematopoietic Neoplasm		常见造血系统肿瘤
 congenital amegakaryocytic thrombocytopenia		先天性无巨核细胞性血小板减少症			
 congenital cornea plana		先天性扁平角膜			
 congenital dyserythropoietic anemia		先天性红细胞生成异常性贫血			
-congenital genu flexum		先天性膝屈曲畸形			
+congenital genu flexum		先天性膝屈曲畸形	जन्म से मुड़ा हुआ घुटना		
 congenital primary aphakia		先天性原发性无晶状体			
 cor triatriatum dexter		右侧三房心			
 corpus uteri neoplasm		子宫体肿瘤			
@@ -1304,7 +1304,7 @@ diazoxide-resistant hyperinsulinism		二氮嗪抵抗性高胰岛素血症
 Dictyocaulus infectious disease		网尾线虫感染			
 diffuse cutaneous Leishmaniasis		弥漫性皮肤利什曼病			
 dimethylglycine dehydrogenase deficiency		二甲基甘氨酸脱氢酶缺乏症			
-discrete subaortic stenosis		局限性主动脉瓣下狭窄			
+discrete subaortic stenosis		局限性主动脉瓣下狭窄			ডিসক্রিট সাবঅ্যাওর্টিক স্টেনোসিস
 drug-induced akathisia		药源性静坐不能			
 dyschondrosteosis-nephritis syndrome		软骨骨生成障碍-肾炎综合征			
 dyskeratosis congenita, digenic		双基因型先天性角化不良			
@@ -1357,7 +1357,7 @@ frontal lobe neoplasm		额叶肿瘤
 ghosal hematodiaphyseal dysplasia		戈萨尔血液-骨干发育不良			
 Glomus Jugulare Tumor		颈静脉球瘤			
 glottis verrucous carcinoma		声门疣状癌			
-Gonosome number anomaly		性染色体数目异常			
+Gonosome number anomaly		性染色体数目异常			লিঙ্গ ক্রোমোজোমের সংখ্যাগত অস্বাভাবিকতা
 Gonosome structural anomaly		性染色体结构异常			
 granulosa cell tumor		卵巢颗粒细胞瘤			
 Greig cephalopolysyndactyly syndrome		格雷格头-多指并指综合征			
@@ -1442,16 +1442,16 @@ neurohypophyseal diabetes insipidus		神经垂体性尿崩症
 neuropathy, small fiber		小纤维神经病			
 nevus of Ota		太田痣			
 non-allergic anaphylaxis		非过敏性类严重过敏反应			
-non-compaction cardiomyopathy		心肌致密化不全			
+non-compaction cardiomyopathy		心肌致密化不全	नॉनकॉम्पैक्शन कार्डियोमायोपैथी		
 left ventricular noncompaction		左心室致密化不全			
 non-syndromic synpolydactyly		非综合征性并指多指畸形			
-nuclear oculomotor paralysis		核性动眼神经麻痹			
-nut midline carcinoma		NUT中线癌			
+nuclear oculomotor paralysis		核性动眼神经麻痹			নিউক্লিয়ার অকুলোমোটর পক্ষাঘাত
+nut midline carcinoma		NUT中线癌			NUT মিডলাইন কার্সিনোমা
 occlusion precerebral artery		脑前动脉闭塞			
 ocular growth disorder		眼球生长障碍			
 oculomotor nerve cancer		动眼神经癌			
 oculomotor nerve neoplasm		动眼神经肿瘤			
-oculomotor nerve paralysis		动眼神经麻痹			
+oculomotor nerve paralysis		动眼神经麻痹			অকুলোমোটর স্নায়ুর পক্ষাঘাত
 oculomotor-abducens synkinesis		动眼-外展神经联带运动			
 supranuclear oculomotor palsy		核上性动眼神经麻痹			
 olfactory nerve neoplasm		嗅神经肿瘤			
@@ -1465,7 +1465,7 @@ ovarian granulosa tumour		卵巢颗粒细胞瘤
 ovarian endometrial cancer		卵巢子宫内膜样癌			
 ovarian serous cystadenofibroma		卵巢浆液性囊腺纤维瘤			
 overhydrated hereditary stomatocytosis		水肿型遗传性口形红细胞增多症			
-dehydrated hereditary stomatocytosis		脱水型遗传性口形红细胞增多症			
+dehydrated hereditary stomatocytosis		脱水型遗传性口形红细胞增多症	डिहाइड्रेटेड वंशानुगत स्टोमैटोसाइटोसिस		ডিহাইড্রেটেড বংশগত স্টোমাটোসাইটোসিস
 pancreatic adenosquamous carcinoma		胰腺腺鳞癌			
 pancreatic colipase deficiency		胰腺辅脂酶缺乏症			
 Pancreatic Precancerous Condition		胰腺癌前病变			
@@ -1480,13 +1480,13 @@ Pectobacterium carotovorum infection		胡萝卜软腐果胶杆菌感染
 pediatric cerebral ependymoblastoma		儿童大脑室管膜母细胞瘤			
 peeling skin syndrome		皮肤剥脱综合征			
 pellagra-like syndrome		糙皮病样综合征			
-peripheral precocious puberty		外周性性早熟			
+peripheral precocious puberty		外周性性早熟			পেরিফেরাল অকাল বয়ঃসন্ধি
 central precocious puberty		中枢性性早熟			
 permanent dental caries		恒牙龋			
 Peters plus syndrome		彼得斯附加综合征			
 persistent truncus arteriosus		永存动脉干			
 phosphaturic mesenchymal tumor		高磷酸盐尿性间叶肿瘤			
-pigmented purpuric eruption		色素性紫癜性皮疹			
+pigmented purpuric eruption		色素性紫癜性皮疹	रंगीन पर्प्यूरिक चकत्ते		
 pilar sheath acanthoma		毛鞘棘皮瘤			
 pneumatosis cystoides intestinalis		肠壁囊样积气症			
 poikiloderma with neutropenia		皮肤异色病伴中性粒细胞减少			
@@ -1518,8 +1518,8 @@ renal pelvis carcinoma		肾盂癌
 Reoviridae infectious disease		呼肠孤病毒科感染			
 Rh deficiency syndrome		Rh缺乏综合征			
 rhizomelic chondrodysplasia punctata		肢根型点状软骨发育不良			
-ringed hair disease		环纹发			
-rippling muscle disease		波纹肌病			
+ringed hair disease		环纹发			রিংযুক্ত চুলের রোগ (পিলি অ্যানুলাটি)
+rippling muscle disease		波纹肌病			রিপলিং পেশির রোগ
 Robinow-Sorauf syndrome		罗比诺-索劳夫综合征			
 sebaceous gland neoplasm		皮脂腺肿瘤			
 SELENON-related myopathy		SELENON相关肌病			
@@ -1555,7 +1555,7 @@ TOPORS-related retinopathy		TOPORS相关视网膜病变
 Townes-Brocks syndrome		汤斯-布罗克斯综合征			
 trismus-pseudocamptodactyly syndrome		牙关紧闭-假性屈曲指综合征			
 triosephosphate isomerase deficiency		磷酸丙糖异构酶缺乏症			
-tubular aggregate myopathy		管状聚集体肌病			
+tubular aggregate myopathy		管状聚集体肌病			টিউবুলার অ্যাগ্রিগেট মায়োপ্যাথি
 tubulinopathy-associated dysgyria		微管蛋白病相关脑回发育异常			
 Tumor Lysis Syndrome		肿瘤溶解综合征			
 turnpenny-fry syndrome		特恩彭尼-弗赖综合征			
@@ -1580,8 +1580,8 @@ wooly hair nevus		羊毛状发痣
 Worster-Drought syndrome		沃斯特-德劳特综合征			
 X small rings		X小环状染色体			
 zebra body myopathy		斑马体肌病			
-CHILD syndrome		CHILD综合征			
-Raynaud disease		雷诺病			
+CHILD syndrome		CHILD综合征	CHILD सिंड्रोम		
+Raynaud disease		雷诺病			রেনো রোগ
 Total autosomal monosomy		完全性常染色体单体			
 Total autosomal trisomy		完全性常染色体三体			
 Eye Injuries, Penetrating		穿透性眼外伤			
@@ -1615,7 +1615,7 @@ noonan syndrome		努南综合征
 SYNCRIP-related neurodevelopmental disorder		SYNCRIP相关神经发育障碍			
 HNRNPC-related neurodevelopmental disorder		HNRNPC相关神经发育障碍			
 mosaic neurofibromatosis type 1		嵌合型神经纤维瘤病1型			
-HGSNAT-related retinopathy		HGSNAT相关视网膜病变			
+HGSNAT-related retinopathy		HGSNAT相关视网膜病变			HGSNAT-সম্পর্কিত রেটিনোপ্যাথি
 PLEC-related muscular dystrophy-epidermolysis bullosa simplex spectrum disorder		PLEC相关肌营养不良-单纯型大疱性表皮松解症谱系疾病			
 RNU12-related minor spliceopathy disorder		RNU12相关次要剪接体病			
 Otomandibular dysplasia associated with monogenic syndromes		与单基因综合征相关的耳-下颌发育不良			
@@ -1639,7 +1639,7 @@ polydactyly of a biphalangeal thumb, unilateral		双节拇指型多指，单侧	
 polydactyly of a biphalangeal thumb, bilateral		双节拇指型多指，双侧			দুই পর্বযুক্ত বৃদ্ধাঙ্গুলির অতিরিক্ত আঙুল, উভয় পাশে
 polydactyly of a triphalangeal thumb		三节拇指型多指			তিন পর্বযুক্ত বৃদ্ধাঙ্গুলির অতিরিক্ত আঙুল
 polydactyly of a triphalangeal thumb, unilateral		三节拇指型多指，单侧	तीन पोर वाले अंगूठे की बहुअंगुलिता, एक तरफ		তিন পর্বযুক্ত বৃদ্ধাঙ্গুলির অতিরিক্ত আঙুল, এক পাশে
-polydactyly of a triphalangeal thumb, bilateral		三节拇指型多指，双侧			তিন পর্বযুক্ত বৃদ্ধাঙ্গুলির অতিরিক্ত আঙুল, উভয় পাশে
+polydactyly of a triphalangeal thumb, bilateral		三节拇指型多指，双侧	दोनों ओर तीन हड्डियों वाले अंगूठे के साथ अतिरिक्त उंगली		তিন পর্বযুক্ত বৃদ্ধাঙ্গুলির অতিরিক্ত আঙুল, উভয় পাশে
 stapes ankylosis with broad thumbs and toes		镫骨强直伴拇指和脚趾宽大			চওড়া বৃদ্ধাঙ্গুলি ও পায়ের আঙুলসহ কানের স্টেপিস হাড়ের অনমনীয়তা
 extensor tendons of finger anomalies		手指伸肌腱异常			
 complete atrioventricular canal		完全性房室通道缺损			
@@ -1648,7 +1648,7 @@ transgrediens et progrediens palmoplantar keratoderma		进行性扩展型掌跖�
 rectal medullary carcinoma		直肠髓样癌			
 luminal B breast carcinoma		管腔B型乳腺癌			
 luminal A breast carcinoma		管腔A型乳腺癌			
-carcinoma of the vocal tract		声道癌			
+carcinoma of the vocal tract		声道癌			কণ্ঠনালির কার্সিনোমা
 adult onset pityriasis rubra pilaris		成人型毛发红糠疹			
 juvenile onset pityriasis rubra pilaris		幼年型毛发红糠疹			
 pityriasis rubra pilaris		毛发红糠疹			
@@ -1657,7 +1657,7 @@ Intervertebral Disc Displacement		椎间盘突出（移位）
 Pediculus humanus corporis infestation		体虱感染			
 intestinal schistosomiasis		肠道血吸虫病			
 tremor, hereditary essential, 1		遗传性特发性震颤 1			
-preterm premature rupture of the membranes		早产胎膜早破			
+preterm premature rupture of the membranes		早产胎膜早破			অকালে পানি ভাঙা (গর্ভথলি ফেটে যাওয়া)
 precocious puberty in female		女性性早熟			
 persistent hyperplastic primary vitreous, autosomal recessive		永存原始玻璃体增生症，常染色体隐性			
 Tessier number 5 facial cleft		泰西埃5号面裂			
@@ -1665,11 +1665,11 @@ Cockayne spectrum with or without cerebrooculofacioskeletal syndrome		科凯恩�
 double outlet right ventricle		右心室双出口			
 Central Nervous System Helminthiasis		中枢神经系统蠕虫病			
 cecum neuroendocrine tumor G1		盲肠神经内分泌肿瘤G1级			
-ileal neuroendocrine tumor G1		回肠神经内分泌肿瘤G1级			
+ileal neuroendocrine tumor G1		回肠神经内分泌肿瘤G1级	इलियम (छोटी आंत) का न्यूरोएंडोक्राइन ट्यूमर G1		ইলিয়ামের (ক্ষুদ্রান্ত্র) নিউরোএন্ডোক্রাইন টিউমার G1
 sporadic porphyria cutanea tarda		散发性迟发性皮肤卟啉病			
 sudden infant death-dysgenesis of the testes syndrome		婴儿猝死-睾丸发育不良综合征			
-ileal neuroendocrine tumor, well differentiated, low or intermediate grade		回肠神经内分泌肿瘤，分化良好，低或中级别			
-Oculo-oto-facial dysplasia		眼-耳-面发育不良		خلل تنسج العين والأذن والوجه	
+ileal neuroendocrine tumor, well differentiated, low or intermediate grade		回肠神经内分泌肿瘤，分化良好，低或中级别			ইলিয়ামের (ক্ষুদ্রান্ত্র) নিউরোএন্ডোক্রাইন টিউমার, নিম্ন বা মধ্যম গ্রেড
+Oculo-oto-facial dysplasia		眼-耳-面发育不良		خلل تنسج العين والأذن والوجه	চোখ-কান-মুখের ডিসপ্লাসিয়া
 Appendix Goblet Cell Carcinoid		阑尾杯状细胞类癌			
 gastric lymphoma		胃淋巴瘤			
 lymphoplasmacytic lymphoma		淋巴浆细胞性淋巴瘤			
@@ -1879,7 +1879,7 @@ idiopathic CD4 lymphocytopenia				قلة اللمفاويات CD4 مجهولة �
 idiopathic CD4-positive T-lymphocytopenia				قلة اللمفاويات التائية الإيجابية لـ CD4 مجهولة السبب	
 focal palmoplantar keratoderma with joint keratoses				تقرن الجلد الراحي الأخمصي البؤري مع تقرانات المفاصل	
 benign paroxysmal tonic upgaze of childhood with ataxia				انحراف النظر التوتري الانتيابي الحميد إلى الأعلى لدى الأطفال مع رنح	
-diffuse palmoplantar keratoderma - acrocyanosis syndrome				متلازمة تقرن الجلد الراحي الأخمصي المنتشر-زراق الأطراف	
+diffuse palmoplantar keratoderma - acrocyanosis syndrome			हथेली-तलवे की मोटी त्वचा और एक्रोसायनोसिस सिंड्रोम	متلازمة تقرن الجلد الراحي الأخمصي المنتشر-زراق الأطراف	
 ovarian adenoma benign				ورم غدي حميد في المبيض	
 multiple cutaneous and mucosal venous malformations				تشوهات وريدية متعددة في الجلد والأغشية المخاطية	
 pemphigus herpetiformis				الفقاع الحلئي الشكل	
@@ -1939,7 +1939,7 @@ Li-fraumeni-like syndrome				متلازمة شبيهة بلي-فراوميني
 17,20-lyase deficiency, isolated			पृथक 17,20-लाइएज़ की कमी	نقص 17,20-لياز المعزول	বিচ্ছিন্ন 17,20-লায়েজের ঘাটতি
 IDH-mutant anaplastic astrocytoma				ورم نجمي كشمي ذو طفرة IDH	
 IDH-wildtype glioblastoma				ورم أرومي دبقي دون طفرة IDH	
-IDH-mutant and 1p/19q-codeleted oligodendroglioma				ورم الدبقيات قليلة التغصن ذو طفرة IDH وحذف 1p/19q المشترك	IDH মিউটেশন ও 1p/19q যৌথ ডিলিশনযুক্ত অলিগোডেন্ড্রোগ্লিওমা
+IDH-mutant and 1p/19q-codeleted oligodendroglioma			IDH-उत्परिवर्ती और 1p/19q-विलोपित ओलिगोडेंड्रोग्लियोमा	ورم الدبقيات قليلة التغصن ذو طفرة IDH وحذف 1p/19q المشترك	IDH মিউটেশন ও 1p/19q যৌথ ডিলিশনযুক্ত অলিগোডেন্ড্রোগ্লিওমা
 astrocytoma, IDH-mutant, grade 3				ورم نجمي ذو طفرة IDH، الدرجة 3	
 Mendelian susceptibility to mycobacterial diseases due to complete IFNgammaR2 deficiency			IFN-γR2 की पूर्ण कमी के कारण माइकोबैक्टीरियल रोगों के प्रति मेंडेलियन संवेदनशीलता	القابلية المندلية لأمراض المتفطرات بسبب النقص الكامل لـ IFN-γR2	IFN-γR2-এর সম্পূর্ণ ঘাটতির কারণে মাইকোব্যাকটেরিয়াল রোগের প্রতি মেন্ডেলীয় সংবেদনশীলতা
 IMPDH1-related retinopathy				اعتلال الشبكية المرتبط بـ IMPDH1	
@@ -2751,7 +2751,7 @@ Polyclonal elevation of circulating IgM concentration			रक्त में I
 Proportionate shortening of all digits			सभी उंगलियों का समानुपातिक रूप से छोटा होना		সব আঙুল সমানুপাতিকভাবে ছোট হওয়া
 Bowing of the long bones			लंबी हड्डियों का टेढ़ा होना		লম্বা হাড় বেঁকে যাওয়া
 Plantar crease between first and second toes			पैर की पहली और दूसरी उंगली के बीच तलवे की रेखा		পায়ের প্রথম ও দ্বিতীয় আঙুলের মাঝে তলার ভাঁজ
-Anterior synechiae of the anterior chamber			आंख के अग्र कक्ष में अग्र आसंजन (सिनेकिया)		
+Anterior synechiae of the anterior chamber			आंख के अग्र कक्ष में अग्र आसंजन (सिनेकिया)		চোখের আইরিস সামনের দিকে কর্নিয়ায় লেগে যাওয়া
 Complete right bundle branch block			हृदय की दाहिनी बंडल शाखा का पूर्ण अवरोध		
 Abnormality on pulmonary function testing			फेफड़ों की कार्यक्षमता जांच में असामान्यता		
 Abnormal liver function tests during pregnancy			गर्भावस्था में यकृत जांच के असामान्य परिणाम		
@@ -2761,9 +2761,9 @@ degeneration of macula and posterior pole			मैक्युला और आ�
 lip carcinoma in situ			होंठ का कार्सिनोमा इन सीटू (प्रारंभिक कैंसर)		
 anterior compartment of tibia syndrome			पिंडली का अग्र कम्पार्टमेंट सिंड्रोम		
 posterior cerebral artery infarction			पश्च सेरेब्रल धमनी का रोधगलन (स्ट्रोक)		
-anterior segment dysgenesis			आंख के अग्र भाग का विकृत विकास		
-anterior segment dysgenesis 4			आंख के अग्र भाग का विकृत विकास 4		
-anterior segment dysgenesis 7			आंख के अग्र भाग का विकृत विकास 7		
+anterior segment dysgenesis			आंख के अग्र भाग का विकृत विकास		চোখের সামনের অংশের অস্বাভাবিক বিকাশ
+anterior segment dysgenesis 4			आंख के अग्र भाग का विकृत विकास 4		চোখের সামনের অংশের অস্বাভাবিক বিকাশ 4
+anterior segment dysgenesis 7			आंख के अग्र भाग का विकृत विकास 7		চোখের সামনের অংশের অস্বাভাবিক বিকাশ 7
 FOXC1-related anterior segment dysgenesis			FOXC1 से संबंधित आंख के अग्र भाग का विकृत विकास		FOXC1-সম্পর্কিত চোখের সম্মুখ অংশের বিকৃত বিকাশ
 ichthyosis-cheek-eyebrow syndrome			इक्थियोसिस-गाल-भौंह सिंड्रोम		
 skin creases, congenital symmetric circumferential, 2			जन्मजात सममित गोलाकार त्वचा सिलवटें 2		জন্মগত প্রতিসম বৃত্তাকার ত্বকের ভাঁজ 2
@@ -2823,7 +2823,7 @@ Congenital absence of the eyebrow/eyelashes			भौंहों/पलकों
 Double outlet right ventricle with subaortic ventricular septal defect			महाधमनी के नीचे वेंट्रिकुलर सेप्टल दोष के साथ दाहिने निलय से दोहरा निकास		
 decreased fine motor function			हाथों के बारीक कामों की क्षमता में कमी		
 congenital right-sided heart lesions			हृदय के दाहिने भाग के जन्मजात दोष		
-familial infantile gigantism			पारिवारिक शिशु महाकायता		
+familial infantile gigantism			पारिवारिक शिशु महाकायता		পারিবারিক শৈশবকালীন অতিকায়তা
 Abnormality of extrapyramidal motor function			एक्स्ट्रापिरामिडल मोटर कार्य की असामान्यता		
 Juvenile posterior subcapsular lenticular opacities			किशोरावस्था में लेंस के पश्च उपकैप्सुलर धुंधलापन		
 Posterior subluxation of radial head			रेडियस हड्डी के सिरे का पीछे की ओर आंशिक खिसकना		রেডিয়াস হাড়ের মাথার পেছনে আংশিক স্থানচ্যুতি
@@ -2831,13 +2831,13 @@ Absent proximal finger flexion creases			उंगलियों की नि�
 Posterior fusion of lumbosacral vertebrae			कमर और त्रिकास्थि की कशेरुकाओं का पीछे से जुड़ना		কোমর ও ত্রিকাস্থির কশেরুকার পেছন দিকে জোড়া লাগা
 posterior fusion of lumbosacral vertebrae-blepharoptosis syndrome					কোমর ও ত্রিকাস্থির কশেরুকার পশ্চাৎ সংযুক্তি-চোখের পাতা ঝুলে পড়া সিন্ড্রোম
 Posterior synechiae of the anterior chamber			आंख के अग्र कक्ष में पश्च आसंजन (सिनेकिया)		চোখের সম্মুখ কক্ষে পশ্চাৎ সংযুক্তি (সাইনেকিয়া)
-Anterior beaking of lumbar vertebrae			कमर की कशेरुकाओं का आगे चोंच जैसा उभार		
-Anterior beaking of thoracic vertebrae			छाती की कशेरुकाओं का आगे चोंच जैसा उभार		
+Anterior beaking of lumbar vertebrae			कमर की कशेरुकाओं का आगे चोंच जैसा उभार		কোমরের কশেরুকার সামনে ঠোঁটের মতো উঁচু অংশ
+Anterior beaking of thoracic vertebrae			छाती की कशेरुकाओं का आगे चोंच जैसा उभार		বুকের কশেরুকার সামনে ঠোঁটের মতো উঁচু অংশ
 Anterior beaking of lower thoracic vertebrae			छाती की निचली कशेरुकाओं का आगे चोंच जैसा उभार		
 Anterior bowing of long bones			लंबी हड्डियों का आगे की ओर टेढ़ा होना		লম্বা হাড় সামনের দিকে বেঁকে যাওয়া
 Absent anterior chamber of the eye			आंख के अग्र कक्ष का अभाव		
 Irregular ossification at anterior rib ends			पसलियों के अगले सिरों पर अनियमित हड्डी बनना		
-Anterior rounding of vertebral bodies			कशेरुकाओं का आगे से गोल होना		
+Anterior rounding of vertebral bodies			कशेरुकाओं का आगे से गोल होना		কশেরুকার সামনের দিক গোলাকার হওয়া
 Nevus flammeus of the forehead			माथे पर पोर्ट-वाइन दाग (नेवस फ्लेमियस)		
 Decreased cervical spine flexion due to contractures of posterior cervical muscles			गर्दन की पिछली मांसपेशियों के संकुचन के कारण गर्दन आगे झुकाने में कमी		
 Posterior scalloping of vertebral bodies			कशेरुकाओं के पिछले किनारे का अंदर की ओर धंसना		কশেরুকার পেছনের কিনারা ভেতরের দিকে দেবে যাওয়া
@@ -2869,9 +2869,9 @@ Femoral bowing					ঊরুর হাড় (ফিমার) বেঁকে �
 Lateral femoral bowing					ঊরুর হাড় (ফিমার) বাইরের দিকে বেঁকে যাওয়া
 Distal femoral bowing					ঊরুর হাড়ের (ফিমার) নিচের অংশ বেঁকে যাওয়া
 Femoral bowing present at birth, straightening with time					জন্মের সময় ঊরুর হাড় (ফিমার) বাঁকা, সময়ের সঙ্গে সোজা হয়
-Radial bowing					রেডিয়াস হাড় বেঁকে যাওয়া
+Radial bowing			रेडियस हड्डी (अग्रबाहु) का मुड़ना		রেডিয়াস হাড় (অগ্রবাহু) বেঁকে যাওয়া
 Ulnar bowing					আলনা হাড় বেঁকে যাওয়া
-Fibular bowing					ফিবুলা হাড় বেঁকে যাওয়া
+Fibular bowing			फिबुला हड्डी (पिंडली) का मुड़ना		ফিবুলা হাড় (পায়ের) বেঁকে যাওয়া
 Tibial bowing					টিবিয়া হাড় বেঁকে যাওয়া
 Anterior tibial bowing					টিবিয়া হাড় সামনের দিকে বেঁকে যাওয়া
 Distal tibial bowing					টিবিয়া হাড়ের নিচের অংশ বেঁকে যাওয়া
@@ -2895,7 +2895,7 @@ Complete duplication of thumb phalanx					বৃদ্ধাঙ্গুলি�
 Partial duplication of thumb phalanx					বৃদ্ধাঙ্গুলির হাড় আংশিক দ্বিগুণ হওয়া
 Duplication of thumb phalanx					বৃদ্ধাঙ্গুলির হাড় দ্বিগুণ হওয়া
 Proximal placement of thumb					বৃদ্ধাঙ্গুলি কব্জির কাছাকাছি অবস্থিত
-Distally placed thumb					বৃদ্ধাঙ্গুলি আঙুলের দিকে সরে অবস্থিত
+Distally placed thumb			सामान्य से आगे स्थित अंगूठा		বৃদ্ধাঙ্গুলি আঙুলের দিকে সরে অবস্থিত
 Triangular shaped proximal phalanx of the thumb					বৃদ্ধাঙ্গুলির গোড়ার হাড় ত্রিভুজাকার
 Broad distal phalanx of the thumb					বৃদ্ধাঙ্গুলির ডগার হাড় চওড়া
 Short distal phalanx of the thumb					বৃদ্ধাঙ্গুলির ডগার হাড় ছোট
@@ -2906,12 +2906,12 @@ Dysplastic distal thumb phalanges with a central hole					মাঝখানে 
 Short thumb					ছোট বৃদ্ধাঙ্গুলি
 Long thumb					লম্বা বৃদ্ধাঙ্গুলি
 Broad thumb					চওড়া বৃদ্ধাঙ্গুলি
-Absent thumb					বৃদ্ধাঙ্গুলির অনুপস্থিতি
-Adducted thumb					তালুর দিকে ভাঁজ হয়ে থাকা বৃদ্ধাঙ্গুলি
+Absent thumb			अंगूठे का न होना		বুড়ো আঙুল না থাকা
+Adducted thumb			हथेली की ओर मुड़ा अंगूठा		তালুর দিকে বাঁকানো বুড়ো আঙুল
 Hitchhiker thumb					বাইরের দিকে বাঁকানো বৃদ্ধাঙ্গুলি (হিচহাইকার থাম্ব)
 Spatulate thumbs					চ্যাপ্টা চওড়া ডগার বৃদ্ধাঙ্গুলি
 Thumb symphalangism					বৃদ্ধাঙ্গুলির গাঁট জোড়া লাগা (সিমফ্যালাঞ্জিজম)
-Thumb contracture					বৃদ্ধাঙ্গুলির স্থায়ী সংকোচন
+Thumb contracture			अंगूठे का संकुचन		বুড়ো আঙুলের সংকোচন
 Interphalangeal thumb joint contracture					বৃদ্ধাঙ্গুলির মাঝের গাঁটের স্থায়ী সংকোচন
 Radial deviation of thumb terminal phalanx					বৃদ্ধাঙ্গুলির ডগার হাড় রেডিয়াসের দিকে বেঁকে থাকা
 Ulnar deviation of thumb					বৃদ্ধাঙ্গুলি আলনার দিকে বেঁকে থাকা
@@ -2928,7 +2928,7 @@ Absent distal interphalangeal creases					আঙুলের ডগার দি
 Absent fourth finger distal interphalangeal crease					চতুর্থ আঙুলের ডগার দিকের গাঁটের ভাঁজরেখার অনুপস্থিতি
 Single interphalangeal crease of fifth finger					কনিষ্ঠ আঙুলে একটিমাত্র ভাঁজরেখা
 Abnormal finger flexion crease					আঙুলের অস্বাভাবিক ভাঁজরেখা
-Radially deviated wrists					কব্জি রেডিয়াসের দিকে বেঁকে থাকা
+Radially deviated wrists			अंगूठे की ओर मुड़ी कलाइयाँ		কব্জি রেডিয়াসের দিকে বেঁকে থাকা
 Enlargement of the wrists					কব্জি বড় হয়ে যাওয়া
 Deep longitudinal plantar crease					পায়ের তলায় গভীর লম্বালম্বি ভাঁজ
 Spinous keratoses of palms and soles					হাত ও পায়ের তলায় কাঁটার মতো শক্ত চামড়া
@@ -2937,7 +2937,7 @@ Chin with horizontal crease					থুতনিতে আড়াআড়ি �
 Chin with H-shaped crease					থুতনিতে H আকৃতির ভাঁজ
 Tall chin					লম্বা থুতনি
 Broad chin					চওড়া থুতনি
-Dimple chin					থুতনিতে টোল
+Dimple chin			ठोड़ी में गड्ढा		থুতনিতে টোল
 Chin myoclonus					থুতনির মায়োক্লোনাস (হঠাৎ ঝাঁকুনি)
 Snoring					নাক ডাকা
 Loud snoring					জোরে নাক ডাকা
@@ -2950,7 +2950,7 @@ Thumb deformity - alopecia - pigmentation anomaly					বৃদ্ধাঙ্�
 thumb stiffness-brachydactyly-intellectual disability syndrome					বৃদ্ধাঙ্গুলির অনমনীয়তা-ছোট আঙুল-বুদ্ধিবৃত্তিক প্রতিবন্ধিতা সিন্ড্রোম
 triphalangeal thumbs-brachyectrodactyly syndrome					তিন পর্বযুক্ত বৃদ্ধাঙ্গুলি-ব্র্যাকিএক্ট্রোড্যাকটিলি সিন্ড্রোম
 triphalangeal thumb-polysyndactyly syndrome					তিন পর্বযুক্ত বৃদ্ধাঙ্গুলি-অতিরিক্ত ও জোড়া আঙুল সিন্ড্রোম
-adducted thumbs-arthrogryposis syndrome, Christian type					ভাঁজ হয়ে থাকা বৃদ্ধাঙ্গুলি-আর্থ্রোগ্রাইপোসিস সিন্ড্রোম, ক্রিশ্চিয়ান ধরন
+adducted thumbs-arthrogryposis syndrome, Christian type			मुड़े अंगूठे-आर्थ्रोग्रिपोसिस सिंड्रोम, क्रिश्चियन प्रकार		ভাঁজ হয়ে থাকা বৃদ্ধাঙ্গুলি-আর্থ্রোগ্রাইপোসিস সিন্ড্রোম, ক্রিশ্চিয়ান ধরন
 Absent thumb - short stature - immunodeficiency					বৃদ্ধাঙ্গুলির অনুপস্থিতি - খর্বতা - রোগপ্রতিরোধ ঘাটতি
 infantile spasms-broad thumbs syndrome					শিশুদের খিঁচুনি-চওড়া বৃদ্ধাঙ্গুলি সিন্ড্রোম
 trigonocephaly-broad thumbs syndrome					ট্রাইগোনোসেফালি-চওড়া বৃদ্ধাঙ্গুলি সিন্ড্রোম
@@ -2973,7 +2973,7 @@ Iridescent posterior subcapsular cataract					রংধনু আভাযুক
 Posterior capsular cataract					পোস্টেরিয়র ক্যাপসুলার ছানি
 Posterior cortical cataract					পোস্টেরিয়র কর্টিকাল ছানি
 Dense posterior cortical cataract					ঘন পোস্টেরিয়র কর্টিকাল ছানি
-Posterior Y-sutural cataract					পোস্টেরিয়র Y-সুচার ছানি
+Posterior Y-sutural cataract			लेंस के पिछले Y-आकार के जोड़ का मोतियाबिंद		পোস্টেরিয়র Y-সুচার ছানি
 Posterior lenticonus					পোস্টেরিয়র লেন্টিকোনাস (চোখের লেন্সের পেছন দিক শঙ্কু আকৃতির)
 Posterior staphyloma					পোস্টেরিয়র স্টাফিলোমা (চোখের পেছন দিক ফুলে ওঠা)
 Posterior vitreous detachment					চোখের ভিট্রিয়াসের পেছন দিকের বিচ্ছিন্নতা
@@ -2992,15 +2992,15 @@ Thinning and bulging of the posterior fossa bones					পোস্টেরি�
 late infantile neuronal ceroid lipofuscinosis 10					বিলম্বিত শিশুকালীন নিউরোনাল সেরয়েড লিপোফাসিনোসিস 10
 Rare eyebrow/eyelashes anomaly					ভ্রু/চোখের পাপড়ির বিরল অস্বাভাবিকতা
 Eyelashes hypertrophy					চোখের পাপড়ির অতিরিক্ত বৃদ্ধি
-Absent eyelashes					চোখের পাপড়ির অনুপস্থিতি
-Short eyelashes					ছোট চোখের পাপড়ি
+Absent eyelashes			पलकों के बाल न होना		চোখের পাপড়ি না থাকা
+Short eyelashes			पलकों के छोटे बाल		ছোট চোখের পাপড়ি
 Loss of eyelashes					চোখের পাপড়ি ঝরে যাওয়া
 Sparse or absent eyelashes					চোখের পাপড়ি পাতলা বা অনুপস্থিত
 Aplasia/Hypoplasia of the eyebrow					ভ্রুর অনুপস্থিতি/অপূর্ণ বিকাশ
 abnormal vaginal discharge itching					অস্বাভাবিক যোনিস্রাব ও চুলকানি
 Inability to puff cheeks					গাল ফোলাতে না পারা
-Impaired mastication					চিবানোর অসুবিধা
-Impaired heel-walking ability					গোড়ালিতে ভর দিয়ে হাঁটার অসুবিধা
+Impaired mastication			चबाने में कठिनाई		চিবাতে অসুবিধা
+Impaired heel-walking ability			एड़ी के बल चलने में कठिनाई		গোড়ালিতে ভর দিয়ে হাঁটার অসুবিধা
 Congenital posterior occipital alopecia					মাথার পেছনে জন্মগত চুলের অভাব
 Sparse anterior scalp hair					মাথার সামনের দিকে পাতলা চুল
 Posterior rib gap					পাঁজরের পেছনের অংশে ফাঁক
@@ -3020,3 +3020,1748 @@ Vertical forehead creases					কপালে লম্বালম্বি ভ
 Hypoplastic anterior limbs of the internal capsule					মস্তিষ্কের ইন্টারনাল ক্যাপসুলের সামনের বাহুর অপূর্ণ বিকাশ
 Posterior predominant subcortical band heterotopia					মস্তিষ্কের পেছনে প্রধান সাবকর্টিকাল ব্যান্ড হেটেরোটোপিয়া
 Midline skin dimples over anterior/posterior fontanelles					মাথার সামনের/পেছনের নরম স্থানের ওপর মাঝ বরাবর ত্বকের টোল
+abdominal abscess			पेट का फोड़ा		পেটের ফোড়া
+Abdominal adhesions			पेट के अंदर ऊतकों का चिपकना		পেটের ভেতরের কলা জোড়া লেগে যাওয়া
+Abdominal distention			पेट फूलना		পেট ফুলে যাওয়া
+Abdominal mass			पेट में गाँठ		পেটে পিণ্ড
+Abdominal obesity			पेट का मोटापा		পেটের স্থূলতা
+Abnormal sputum			असामान्य बलगम		অস্বাভাবিক কফ
+Absent earlobe			कान की लौ का न होना		কানের লতি না থাকা
+Absent eyebrow			भौंह का न होना		ভ্রু না থাকা
+Absent fingernail			उंगली का नाखून न होना		আঙুলের নখ না থাকা
+Absent forearm			अग्रबाहु का न होना		অগ্রবাহু না থাকা
+Absent gallbladder			पित्ताशय का न होना		পিত্তথলি না থাকা
+Absent hair			बाल न होना		চুল না থাকা
+Absent hand			हाथ का न होना		হাত না থাকা
+Absent scrotum			अंडकोश की थैली का न होना		অণ্ডথলি না থাকা
+Absent testis			वृषण का न होना		অণ্ডকোষ না থাকা
+Absent toe			पैर की उंगली का न होना		পায়ের আঙুল না থাকা
+Absent toenail			पैर की उंगली का नाखून न होना		পায়ের আঙুলের নখ না থাকা
+Absent tonsils			टॉन्सिल का न होना		টনসিল না থাকা
+Absent vertebra			कशेरुका का न होना		কশেরুকা না থাকা
+Absent mesencephalon			मध्यमस्तिष्क का न होना		মধ্যমস্তিষ্ক না থাকা
+Abnormal reflex			असामान्य प्रतिवर्त		অস্বাভাবিক প্রতিবর্ত ক্রিয়া
+Acanthosis nigricans			एकैन्थोसिस नाइग्रिकन्स (त्वचा का काला और मोटा होना)		অ্যাকান্থোসিস নিগ্রিকানস (ত্বক কালো ও পুরু হওয়া)
+adactylia, bilateral			जन्म से दोनों ओर की उंगलियाँ न होना		জন্ম থেকে দুই পাশের আঙুল না থাকা
+acquired angioedema			अर्जित एंजियोएडिमा		অর্জিত অ্যানজিওইডিমা
+acrokeratosis verruciformis			एक्रोकेराटोसिस वेरुसिफॉर्मिस		অ্যাক্রোকেরাটোসিস ভেরুসিফর্মিস
+AGAT deficiency			AGAT की कमी		AGAT-এর ঘাটতি
+alternating hemiplegia			बारी-बारी से शरीर के एक ओर का लकवा		পালাক্রমে শরীরের এক পাশের পক্ষাঘাত
+animal phobia			जानवरों का अत्यधिक डर		প্রাণীর প্রতি অতিরিক্ত ভয়
+Ankle swelling			टखने में सूजन		গোড়ালি ফোলা
+Anteverted ears			आगे की ओर झुके कान		সামনের দিকে হেলানো কান
+antiemetic effect			उल्टी रोकने वाला प्रभाव		বমি রোধকারী প্রভাব
+Aortic rupture			महाधमनी का फटना		মহাধমনি ফেটে যাওয়া
+Aortic dissection			महाधमनी की दीवार का फटना (डिसेक्शन)		মহাধমনির দেয়াল চিরে যাওয়া (ডিসেকশন)
+Arterial dissection			धमनी की दीवार का फटना (डिसेक्शन)		ধমনির দেয়াল চিরে যাওয়া (ডিসেকশন)
+arteriosclerosis obliterans			धमनियाँ सख्त होकर बंद होना		ধমনি শক্ত হয়ে বন্ধ হয়ে যাওয়া
+Arteriovenous malformation			धमनी-शिरा विकृति		ধমনি-শিরার গঠনগত ত্রুটি
+aspiration pneumonia			एस्पिरेशन निमोनिया (भोजन या तरल फेफड़ों में जाने से)		অ্যাসপিরেশন নিউমোনিয়া (খাবার বা তরল ফুসফুসে যাওয়ায়)
+Attached earlobe			चिपकी हुई कान की लौ		সংযুক্ত কানের লতি
+Uplifted earlobe			ऊपर उठी कान की लौ		উপরে ওঠানো কানের লতি
+Large earlobe			बड़ी कान की लौ		বড় কানের লতি
+Small earlobe			छोटी कान की लौ		ছোট কানের লতি
+Cleft earlobe			कटी हुई कान की लौ		চেরা কানের লতি
+Auricular pit			कान के पास छोटा गड्ढा		কানের কাছে ছোট গর্ত
+Axillary freckling			बगल में झाइयाँ		বগলে ছিট ছিট দাগ
+Inguinal freckling			जांघ के जोड़ में झाइयाँ		কুঁচকিতে ছিট ছিট দাগ
+Back pain			पीठ दर्द		পিঠে ব্যথা
+benign mesothelioma			सौम्य मेसोथेलियोमा		নিরীহ মেসোথেলিওমা
+malignant mesothelioma			घातक मेसोथेलियोमा		ক্ষতিকর মেসোথেলিওমা (ক্যান্সার)
+biliary dyskinesia			पित्त नलिकाओं की गति में गड़बड़ी		পিত্তনালির চলনে গোলমাল
+Bilobate gallbladder			दो भागों वाला पित्ताशय		দুই অংশে বিভক্ত পিত্তথলি
+Bite cells			बाइट कोशिकाएँ (कटी हुई दिखने वाली लाल रक्त कोशिकाएँ)		বাইট কোষ (কামড়ানো মতো দেখতে লোহিত কণিকা)
+bladder calculus			मूत्राशय की पथरी		মূত্রথলির পাথর
+blood transfusion			रक्त चढ़ाना		রক্ত দেওয়া
+border disease			बॉर्डर रोग		বর্ডার রোগ
+Brain abscess			मस्तिष्क का फोड़ा		মস্তিষ্কে ফোড়া
+brain edema			मस्तिष्क में सूजन (पानी भरना)		মস্তিষ্ক ফুলে যাওয়া (ইডিমা)
+Bowel irritability			आंत की अतिसंवेदनशीलता		অন্ত্রের অতিসংবেদনশীলতা
+Breast mass			स्तन में गाँठ		স্তনে পিণ্ড
+Brittle hair			आसानी से टूटने वाले बाल		ভঙ্গুর চুল
+Bulging fontanelle			शिशु के सिर का उभरा हुआ तालू (फॉन्टेनेल)		শিশুর মাথার চাঁদি (ফন্টানেল) ফুলে ওঠা
+Broad ribs			चौड़ी पसलियाँ		চওড়া পাঁজর
+Broad toe			पैर की चौड़ी उंगली		পায়ের চওড়া আঙুল
+cardiac arrest			हृदय गति रुकना (कार्डियक अरेस्ट)		হৃৎস্পন্দন বন্ধ হওয়া (কার্ডিয়াক অ্যারেস্ট)
+cattle disease			मवेशियों का रोग		গবাদি পশুর রোগ
+colonic disorder			बड़ी आंत का विकार		বৃহদন্ত্রের রোগ
+cerebral infarction			मस्तिष्क रोधगलन (रक्त रुकने से स्ट्रोक)		সেরিব্রাল ইনফার্কশন (রক্ত বন্ধ হয়ে স্ট্রোক)
+Cervical insufficiency			गर्भाशय ग्रीवा की कमजोरी		জরায়ুমুখের দুর্বলতা
+cervical lymphadenitis			गर्दन की लसीका ग्रंथियों की सूजन		গলার লসিকা গ্রন্থির প্রদাহ
+Cervical lymphadenopathy			गर्दन की लसीका ग्रंथियों का बढ़ना		গলার লসিকা গ্রন্থি ফুলে যাওয়া
+Cervical ribs			गर्दन की अतिरिक्त पसलियाँ		ঘাড়ের অতিরিক্ত পাঁজর
+cervix disorder			गर्भाशय ग्रीवा का विकार		জরায়ুমুখের রোগ
+cervix erosion			गर्भाशय ग्रीवा का क्षरण		জরায়ুমুখের ক্ষয়
+chronic cervicitis			गर्भाशय ग्रीवा की पुरानी सूजन		জরায়ুমুখের দীর্ঘস্থায়ী প্রদাহ
+Chest tightness			सीने में जकड़न		বুকে চাপ ধরা
+cicatricial alopecia			दाग छोड़ने वाला बाल झड़ना		দাগ সৃষ্টিকারী চুল পড়া
+Cleft mandible			कटा हुआ निचला जबड़ा		চেরা নিচের চোয়াল
+Coarse hair			मोटे-रूखे बाल		মোটা ও রুক্ষ চুল
+Commotio Cordis			सीने पर चोट से हृदय गति रुकना (कमोशियो कॉर्डिस)		বুকে আঘাতে হৃৎস্পন্দন বন্ধ হওয়া (কমোশিও কর্ডিস)
+complement deficiency			कॉम्प्लीमेंट प्रोटीन की कमी		কমপ্লিমেন্ট প্রোটিনের ঘাটতি
+Concave nail			अंदर की ओर धँसा नाखून		ভেতরের দিকে দেবে যাওয়া নখ
+Conical tooth			शंकु आकार का दांत		শঙ্কু আকৃতির দাঁত
+Constitutional symptom			पूरे शरीर से जुड़ा सामान्य लक्षण		সারা শরীরের সাধারণ উপসর্গ
+contact dermatitis			संपर्क से होने वाली त्वचा की सूजन		সংস্পর্শজনিত ত্বকের প্রদাহ
+Corneal ulceration			कॉर्निया में घाव		কর্নিয়ায় ঘা
+cranial malformation			खोपड़ी की विकृति		মাথার খুলির গঠনগত ত্রুটি
+crush injury			कुचलने से चोट		পিষে যাওয়ার আঘাত
+Crumpled ear			मुड़ा-तुड़ा कान		কোঁচকানো কান
+Cupped ear			प्याले जैसा कान		কাপের মতো কান
+Cupped ribs			प्याले जैसे सिरों वाली पसलियाँ		কাপের মতো প্রান্তযুক্ত পাঁজর
+Dark urine			गहरे रंग का पेशाब		গাঢ় রঙের প্রস্রাব
+Decreased lacrimation			आँसू कम बनना		চোখের পানি কম তৈরি হওয়া
+Deformed radius			रेडियस हड्डी (अग्रबाहु) की विकृति		রেডিয়াস হাড়ের (অগ্রবাহু) বিকৃতি
+Delayed thelarche			स्तन विकास देर से शुरू होना		স্তনের বিকাশ দেরিতে শুরু হওয়া
+Premature thelarche			स्तन विकास समय से पहले शुरू होना		স্তনের বিকাশ সময়ের আগে শুরু হওয়া
+Premature pubarche			जघन बाल समय से पहले आना		যৌনকেশ সময়ের আগে গজানো
+deletion 5q35			5q35 विलोपन		5q35 বিলোপন
+Dermal atrophy			त्वचा का पतला होना		ত্বক পাতলা হয়ে যাওয়া
+DHDDS-CDG			DHDDS-CDG		DHDDS-CDG
+diarrheal disease			दस्त का रोग		ডায়রিয়াজনিত রোগ
+Difficulty running			दौड़ने में कठिनाई		দৌড়াতে অসুবিধা
+Diminished movement			हलचल में कमी		নড়াচড়া কমে যাওয়া
+Dislocated wrist			कलाई का जोड़ उतरना		কবজির হাড় সরে যাওয়া
+Elbow dislocation			कोहनी का जोड़ उतरना		কনুইয়ের হাড় সরে যাওয়া
+Shoulder dislocation			कंधे का जोड़ उतरना		কাঁধের হাড় সরে যাওয়া
+Shoulder subluxation			कंधे का जोड़ थोड़ा खिसकना		কাঁধের জোড় আংশিক সরে যাওয়া
+Joint subluxation			जोड़ का थोड़ा खिसकना		জোড় আংশিক সরে যাওয়া
+Joint swelling			जोड़ों में सूजन		অস্থিসন্ধি ফোলা
+Early balding			कम उम्र में गंजापन		অল্প বয়সে টাক পড়া
+Easy fatigability			जल्दी थक जाना		সহজে ক্লান্ত হওয়া
+Ectopia cordis			हृदय का छाती के बाहर होना (एक्टोपिया कॉर्डिस)		হৃৎপিণ্ড বুকের বাইরে থাকা (এক্টোপিয়া কর্ডিস)
+Ectopic testis			वृषण का गलत जगह होना		অণ্ডকোষ ভুল জায়গায় থাকা
+Enlarged epiphyses			हड्डियों के बढ़े हुए सिरे (एपिफाइसिस)		হাড়ের প্রান্ত (এপিফাইসিস) বড় হওয়া
+Irregular epiphyses			हड्डियों के अनियमित सिरे (एपिफाइसिस)		হাড়ের প্রান্ত (এপিফাইসিস) অসমান হওয়া
+Enlarged joints			बढ़े हुए जोड़		বড় হয়ে যাওয়া অস্থিসন্ধি
+Enlarged kidney			बढ़ा हुआ गुर्दा		বড় হয়ে যাওয়া কিডনি
+Enuresis nocturna			रात में बिस्तर गीला करना		রাতে বিছানায় প্রস্রাব করা
+Epidermal thickening			त्वचा की ऊपरी परत का मोटा होना		ত্বকের উপরের স্তর পুরু হওয়া
+Episodic hypertension			रुक-रुक कर उच्च रक्तचाप		থেকে থেকে উচ্চ রক্তচাপ
+Episodic pain			रुक-रुक कर दर्द		থেকে থেকে ব্যথা
+Episodic tachypnea			रुक-रुक कर तेज़ साँस चलना		থেকে থেকে দ্রুত শ্বাস
+Episodic vomiting			रुक-रुक कर उल्टी		থেকে থেকে বমি
+Eruption failure			दांत न निकलना		দাঁত না ওঠা
+Esophageal furrows			ग्रासनली में लंबी धारियाँ		খাদ্যনালিতে লম্বা খাঁজ
+Excessive shyness			अत्यधिक शर्मीलापन		অতিরিক্ত লাজুকতা
+Exercise intolerance			व्यायाम सहन न होना		ব্যায়াম সহ্য না হওয়া
+Exertional dyspnea			मेहनत करने पर साँस फूलना		পরিশ্রমে শ্বাসকষ্ট
+Expressive aphasia			बोलने में कठिनाई वाला वाचाघात (एक्सप्रेसिव एफेसिया)		কথা বলার অক্ষমতা (এক্সপ্রেসিভ অ্যাফেসিয়া)
+Eye Burns			आँख का जलना		চোখ পুড়ে যাওয়া
+Eye poking			आँख में बार-बार उंगली डालना		বারবার চোখে আঙুল দেওয়া
+eye swelling			आँख में सूजन		চোখ ফোলা
+facial cleft			चेहरे में दरार		মুখমণ্ডলে চেরা
+facial dermatosis			चेहरे का त्वचा रोग		মুখের ত্বকের রোগ
+Facial edema			चेहरे पर सूजन		মুখ ফোলা
+Facial grimacing			मुँह बनाना (चेहरे की विकृत हरकत)		মুখ বিকৃত করা
+Facial hypertrichosis			चेहरे पर अत्यधिक बाल		মুখে অতিরিক্ত লোম
+facial paralysis			चेहरे का लकवा		মুখের পক্ষাঘাত
+Fair hair			हल्के रंग के बाल		হালকা রঙের চুল
+Fine hair			महीन बाल		মিহি চুল
+fecal incontinence			मल पर नियंत्रण न रहना		মল ধরে রাখতে না পারা
+Fetal distress			गर्भ में शिशु का संकट		গর্ভে শিশুর বিপন্ন অবস্থা
+Firm muscles			सख्त मांसपेशियाँ		শক্ত পেশি
+Fish odor			मछली जैसी गंध		মাছের মতো গন্ধ
+Fixated interests			कुछ ही चीज़ों में अत्यधिक रुचि		নির্দিষ্ট কিছু বিষয়ে অতিরিক্ত আগ্রহ
+Flank pain			कमर के बगल में दर्द		কোমরের পাশে ব্যথা
+Flat occiput			सिर का सपाट पिछला भाग		মাথার পেছন দিক চ্যাপ্টা
+Prominent occiput			सिर का उभरा पिछला भाग		মাথার পেছন দিক উঁচু
+Foot monodactyly			पैर में केवल एक उंगली होना		পায়ে মাত্র একটি আঙুল থাকা
+Forearm undergrowth			अग्रबाहु का कम विकास		অগ্রবাহুর কম বৃদ্ধি
+Limb undergrowth			अंगों का कम विकास		হাত-পায়ের কম বৃদ্ধি
+Limb overgrowth			अंगों की अतिवृद्धि		হাত-পায়ের অতিবৃদ্ধি
+Fractured radius			रेडियस हड्डी (अग्रबाहु) का टूटना		রেডিয়াস হাড় (অগ্রবাহু) ভাঙা
+functional laterality			शरीर के एक ओर के उपयोग की प्राथमिकता		শরীরের এক পাশ বেশি ব্যবহারের প্রবণতা
+Furrowed tongue			गहरी धारियों वाली जीभ		গভীর খাঁজযুক্ত জিহ্বা
+gastric hemorrhage			पेट में रक्तस्राव		পাকস্থলীতে রক্তপাত
+Gingival fragility			मसूड़ों की नाज़ुकता		মাড়ির ভঙ্গুরতা
+Gingival overgrowth			मसूड़ों का बढ़ना		মাড়ির অতিবৃদ্ধি
+Gingival recession			मसूड़ों का पीछे हटना		মাড়ি সরে যাওয়া
+Gingival bleeding			मसूड़ों से खून आना		মাড়ি থেকে রক্ত পড়া
+Glue ear			कान के अंदर गाढ़ा द्रव भरना (ग्लू इयर)		কানের ভেতরে ঘন তরল জমা (গ্লু ইয়ার)
+gonadal agenesis			जनन ग्रंथियों का न बनना		জননগ্রন্থি তৈরি না হওয়া
+gonadal dysgenesis			जनन ग्रंथियों का असामान्य विकास		জননগ্রন্থির অস্বাভাবিক বিকাশ
+gonadal teratoma			जनन ग्रंथि का टेराटोमा		জননগ্রন্থির টেরাটোমা
+hand eczema			हाथों का एक्जिमा		হাতের একজিমা
+hand dermatosis			हाथों का त्वचा रोग		হাতের ত্বকের রোগ
+Happy demeanor			खुशमिज़ाज स्वभाव		হাসিখুশি স্বভাব
+Head-banging			सिर पटकना		মাথা ঠোকা
+Heart murmur			हृदय की असामान्य ध्वनि (मर्मर)		হৃৎপিণ্ডের অস্বাভাবিক শব্দ (মারমার)
+Heat intolerance			गर्मी सहन न होना		গরম সহ্য না হওয়া
+hepatic lesion			यकृत में घाव या गाँठ		যকৃতে ক্ষত বা পিণ্ড
+hereditary angioedema			वंशानुगत एंजियोएडिमा		বংশগত অ্যানজিওইডিমা
+hereditary ataxia			वंशानुगत अटैक्सिया (संतुलन की कमी)		বংশগত অ্যাটাক্সিয়া (ভারসাম্যহীনতা)
+hereditary nephritis			वंशानुगत गुर्दे की सूजन		বংশগত কিডনি প্রদাহ
+Hip pain			कूल्हे का दर्द		নিতম্বের জোড়ে ব্যথা
+hoarding disorder			चीज़ें जमा करते रहने का विकार		জিনিস জমিয়ে রাখার ব্যাধি
+Horizontal eyebrow			सीधी भौंह		সোজা ভ্রু
+Hyperconvex fingernails			अत्यधिक उभरे हुए नाखून		অতিরিক্ত উত্তল নখ
+Hyperconvex nail			अत्यधिक उभरा हुआ नाखून		অতিরিক্ত উত্তল নখ
+Hyperechogenic kidneys			अल्ट्रासाउंड में अधिक चमकीले दिखने वाले गुर्दे		আল্ট্রাসাউন্ডে বেশি উজ্জ্বল দেখানো কিডনি
+Hyperechogenic pancreas			अल्ट्रासाउंड में अधिक चमकीला दिखने वाला अग्न्याशय		আল্ট্রাসাউন্ডে বেশি উজ্জ্বল দেখানো অগ্ন্যাশয়
+Hyperkinetic movements			अत्यधिक अनैच्छिक हलचल		অতিরিক্ত অনিচ্ছাকৃত নড়াচড়া
+Hypernasal speech			नाक से निकलती आवाज़ में बोलना		নাকি সুরে কথা বলা
+Hypertonic dehydration			हाइपरटोनिक निर्जलीकरण (सोडियम की अधिकता के साथ)		হাইপারটনিক পানিশূন্যতা (সোডিয়ামের আধিক্যসহ)
+Hypnagogic hallucination			नींद आते समय मतिभ्रम		ঘুমিয়ে পড়ার সময় হ্যালুসিনেশন
+Auditory hallucination			आवाज़ें सुनाई देने का मतिभ्रम		শ্রবণ হ্যালুসিনেশন (অবাস্তব শব্দ শোনা)
+Visual hallucination			चीज़ें दिखाई देने का मतिभ्रम		দৃষ্টি হ্যালুসিনেশন (অবাস্তব কিছু দেখা)
+Vivid hallucination			स्पष्ट मतिभ्रम		স্পষ্ট হ্যালুসিনেশন
+idiopathic hypersomnia			अज्ञात कारण से अत्यधिक नींद आना		অজানা কারণে অতিরিক্ত ঘুম
+recurrent hypersomnia			बार-बार अत्यधिक नींद के दौर		বারবার অতিরিক্ত ঘুমের পর্ব
+hypersomnia			अत्यधिक नींद आना		অতিরিক্ত ঘুম
+Ileal stricture			छोटी आंत के अंतिम भाग (इलियम) का सिकुड़ना		ক্ষুদ্রান্ত্রের শেষ অংশ (ইলিয়াম) সরু হওয়া
+Ileoileal intussusception			छोटी आंत के एक भाग का दूसरे में घुस जाना		ক্ষুদ্রান্ত্রের এক অংশ অন্য অংশে ঢুকে যাওয়া
+Immotile cilia			गतिहीन सिलिया (सूक्ष्म रोम)		নিশ্চল সিলিয়া (সূক্ষ্ম রোম)
+Impacted tooth			मसूड़े में फँसा दांत		মাড়িতে আটকে থাকা দাঁত
+Impaired convergence			आँखों को पास की चीज़ पर एक साथ लाने में कठिनाई		কাছের জিনিসে দুই চোখ একসঙ্গে আনতে অসুবিধা
+Inappropriate crying			बेवजह रोना		অকারণে কান্না
+Inappropriate laughter			बेवजह हँसना		অকারণে হাসি
+Incomprehensible speech			समझ में न आने वाली बोली		দুর্বোধ্য কথা
+incontinentia pigmenti			इनकॉन्टिनेंशिया पिगमेंटी		ইনকন্টিনেনশিয়া পিগমেন্টি
+infiltrating angiolipoma			आसपास फैलने वाला एंजियोलिपोमा		আশপাশে ছড়ানো অ্যানজিওলিপোমা
+infiltrating lipoma			आसपास फैलने वाला लिपोमा		আশপাশে ছড়ানো লিপোমা
+Inflammatory arteriopathy			धमनियों का सूजन वाला रोग		ধমনির প্রদাহজনিত রোগ
+Insidious onset			धीरे-धीरे और चुपचाप शुरू होना		ধীরে ও অলক্ষ্যে শুরু হওয়া
+internalizing disorder			भावनाओं को भीतर दबाने वाला विकार		আবেগ ভেতরে চেপে রাখার ব্যাধি
+Intestinal duplication			आंत का दोहराव		অন্ত্রের দ্বিত্ব
+Intestinal perforation			आंत में छेद होना		অন্ত্র ছিদ্র হওয়া
+intracranial hypertension			खोपड़ी के अंदर बढ़ा दबाव		মাথার খুলির ভেতরে চাপ বৃদ্ধি
+intracranial hemorrhage			खोपड़ी के अंदर रक्तस्राव		মাথার খুলির ভেতরে রক্তপাত
+intracerebral hemorrhage			मस्तिष्क के अंदर रक्तस्राव		মস্তিষ্কের ভেতরে রক্তপাত
+Irregular dentition			अनियमित दांत		অসমান দাঁত
+Irregular patellae			घुटने की अनियमित चक्की (पटेला)		হাঁটুর অসমান মালাইচাকি
+Kidney stone			गुर्दे की पथरी		কিডনির পাথর
+kidney disorder			गुर्दे का विकार		কিডনির রোগ
+kidney injury			गुर्दे की चोट		কিডনির আঘাত
+kidney transplant			गुर्दा प्रत्यारोपण		কিডনি প্রতিস্থাপন
+knee injury			घुटने की चोट		হাঁটুর আঘাত
+Large forehead			बड़ा माथा		বড় কপাল
+Small forehead			छोटा माथा		ছোট কপাল
+Language impairment			भाषा में कठिनाई		ভাষাগত সমস্যা
+laryngeal disorder			स्वरयंत्र का विकार		স্বরযন্ত্রের রোগ
+Laryngeal obstruction			स्वरयंत्र में रुकावट		স্বরযন্ত্রে বাধা
+laryngeal tuberculosis			स्वरयंत्र का क्षय रोग (टीबी)		স্বরযন্ত্রের যক্ষ্মা
+LCAT deficiency			LCAT की कमी		LCAT-এর ঘাটতি
+lice infestation			जूँ का संक्रमण		উকুনের সংক্রমণ
+Limb fasciculations			हाथ-पैर की मांसपेशियों का फड़कना		হাত-পায়ের পেশি কাঁপা (ফ্যাসিকুলেশন)
+Tongue fasciculations			जीभ की मांसपेशियों का फड़कना		জিহ্বার পেশি কাঁপা (ফ্যাসিকুলেশন)
+Limited pointing			इशारा करके दिखाने में कमी		আঙুল দিয়ে দেখানো কম
+lingual goiter			जीभ पर थायरॉइड की गाँठ (गॉइटर)		জিহ্বায় থাইরয়েডের ফোলা (গয়টার)
+Lip freckle			होंठ पर झाई		ঠোঁটে ছোট দাগ
+Lip pit			होंठ पर छोटा गड्ढा		ঠোঁটে ছোট গর্ত
+Long toe			पैर की लंबी उंगली		পায়ের লম্বা আঙুল
+Short toe			पैर की छोटी उंगली		পায়ের ছোট আঙুল
+Slender toe			पैर की पतली उंगली		পায়ের সরু আঙুল
+Lumbar hypolordosis			कमर की रीढ़ का सामान्य से कम घुमाव		কোমরের মেরুদণ্ডের বাঁক কম থাকা
+lung transplantation			फेफड़ा प्रत्यारोपण		ফুসফুস প্রতিস্থাপন
+lupus nephritis			ल्यूपस से गुर्दे की सूजन (ल्यूपस नेफ्राइटिस)		লুপাসজনিত কিডনি প্রদাহ (লুপাস নেফ্রাইটিস)
+lupus vulgaris			ल्यूपस वल्गैरिस (त्वचा की टीबी)		লুপাস ভালগারিস (ত্বকের যক্ষ্মা)
+Maintenance insomnia			नींद बनाए रखने में कठिनाई		ঘুম ধরে রাখতে অসুবিধা
+Microscopic hematuria			पेशाब में सूक्ष्म मात्रा में रक्त		প্রস্রাবে অতি সামান্য রক্ত
+Midline liver			शरीर के बीच में स्थित यकृत		শরীরের মাঝখানে অবস্থিত যকৃত
+Missing ribs			कुछ पसलियाँ न होना		কিছু পাঁজর না থাকা
+Moon facies			चाँद जैसा गोल चेहरा		চাঁদের মতো গোল মুখ
+motion sickness			सफर में मिचली (मोशन सिकनेस)		যানবাহনে বমি ভাব (মোশন সিকনেস)
+mouth disorder			मुँह का विकार		মুখের ভেতরের রোগ
+Multilobulated spleen			कई खंडों वाली तिल्ली		বহু খণ্ডযুক্ত প্লীহা
+Multinucleated neuron			कई केंद्रकों वाला न्यूरॉन		বহু নিউক্লিয়াসযুক্ত নিউরন
+Muscle mounding			मांसपेशी में उभार बनना		পেশিতে ঢিবি তৈরি হওয়া
+myocardial disorder			हृदय की मांसपेशी का विकार		হৃৎপেশির রোগ
+Nail pits			नाखूनों में छोटे गड्ढे		নখে ছোট ছোট গর্ত
+Natal tooth			जन्म के समय मौजूद दांत		জন্মের সময় থাকা দাঁত
+neonatal jaundice			नवजात शिशु का पीलिया		নবজাতকের জন্ডিস
+obstructive jaundice			अवरोधी पीलिया		বাধাজনিত জন্ডিস
+Neonatal death			नवजात शिशु की मृत्यु		নবজাতকের মৃত্যু
+Neonatal onset			नवजात अवस्था में शुरू होना		নবজাতক অবস্থায় শুরু
+Neonatal seizure			नवजात शिशु में दौरे		নবজাতকের খিঁচুনি
+nodular goiter			गाँठदार गॉइटर (थायरॉइड का बढ़ना)		গুটিযুক্ত গয়টার (থাইরয়েড বড় হওয়া)
+nontoxic goiter			अविषाक्त गॉइटर (थायरॉइड का बढ़ना)		অবিষাক্ত গয়টার (থাইরয়েড বড় হওয়া)
+nosocomial infection			अस्पताल में होने वाला संक्रमण		হাসপাতালে হওয়া সংক্রমণ
+Numerous nevi			बहुत सारे तिल		অনেক তিল
+Ocular flutter			आँखों का तेज़ फड़फड़ाना		চোখের দ্রুত কাঁপুনি
+ocular hypertension			आँख के अंदर बढ़ा दबाव		চোখের ভেতরে চাপ বৃদ্ধি
+Open bite			दांत बंद करने पर आगे खुली जगह रहना (ओपन बाइट)		দাঁত বন্ধ করলেও ফাঁক থাকা (ওপেন বাইট)
+Opportunistic infection			कमज़ोर प्रतिरक्षा में होने वाला अवसरवादी संक्रमण		দুর্বল রোগ প্রতিরোধে হওয়া সুযোগসন্ধানী সংক্রমণ
+oral tuberculosis			मुँह का क्षय रोग (टीबी)		মুখের যক্ষ্মা
+Oral ulcer			मुँह का छाला		মুখের ঘা
+otitis externa			बाहरी कान की सूजन		বহিঃকর্ণের প্রদাহ
+Out-toeing			पैर बाहर की ओर मुड़े होना		পায়ের পাতা বাইরের দিকে ঘোরানো
+Oval face			अंडाकार चेहरा		ডিম্বাকৃতি মুখ
+Pain insensitivity			दर्द महसूस न होना		ব্যথা অনুভব না হওয়া
+pancreatic agenesis			अग्न्याशय का न बनना		অগ্ন্যাশয় তৈরি না হওয়া
+Parathyroid hypoplasia			पैराथायरॉइड ग्रंथि का अल्पविकास		প্যারাথাইরয়েড গ্রন্থির অপূর্ণ বিকাশ
+Paroxysmal vertigo			अचानक चक्कर आने के दौरे		হঠাৎ মাথা ঘোরার আক্রমণ
+pathological gambling			जुए की लत		জুয়ার আসক্তি
+pathological myopia			गंभीर निकट दृष्टि दोष (पैथोलॉजिकल मायोपिया)		তীব্র ক্ষীণদৃষ্টি (প্যাথলজিক্যাল মায়োপিয়া)
+Pelvic kidney			श्रोणि में स्थित गुर्दा		শ্রোণিতে অবস্থিত কিডনি
+pelvic varices			श्रोणि की फूली हुई नसें		শ্রোণির ফুলে ওঠা শিরা
+Periodic fever			बार-बार आने वाला बुखार		নির্দিষ্ট সময় পরপর জ্বর
+Perseverative thought			एक ही विचार का बार-बार आना		একই চিন্তা বারবার আসা
+Persistent viremia			रक्त में विषाणु का लगातार बने रहना		রক্তে ভাইরাস স্থায়ীভাবে থাকা
+Peyronie disease			पेरोनी रोग		পেরোনি রোগ
+Plantar pits			तलवों में छोटे गड्ढे		পায়ের তলায় ছোট গর্ত
+Plantar warts			तलवों के मस्से		পায়ের তলার আঁচিল
+Poor appetite			भूख कम लगना		ক্ষুধা কম থাকা
+Poor sleep			ठीक से नींद न आना		ঘুম ভালো না হওয়া
+Poor suck			शिशु का ठीक से दूध न चूस पाना		শিশুর দুধ চুষতে দুর্বলতা
+Postural instability			शारीरिक मुद्रा संभालने में अस्थिरता		দেহভঙ্গির অস্থিরতা
+Potter facies			पॉटर चेहरा (गर्भ में पानी की कमी से चेहरे की बनावट)		পটার মুখাবয়ব (গর্ভে পানির অভাবে মুখের গঠন)
+Premature arteriosclerosis			कम उम्र में धमनियों का सख्त होना		অল্প বয়সে ধমনি শক্ত হওয়া
+premature menopause			समय से पहले रजोनिवृत्ति		সময়ের আগে মাসিক বন্ধ হওয়া
+Productive cough			बलगम वाली खांसी		কফযুক্ত কাশি
+Progressive alopecia			धीरे-धीरे बढ़ता बाल झड़ना		ক্রমবর্ধমান চুল পড়া
+Progressive cataract			धीरे-धीरे बढ़ता मोतियाबिंद		ক্রমবর্ধমান ছানি
+Progressive forgetfulness			धीरे-धीरे बढ़ती भूलने की आदत		ক্রমবর্ধমান ভুলে যাওয়া
+Prominent sternum			उभरी हुई छाती की हड्डी (उरोस्थि)		উঁচু বুকের হাড় (স্টার্নাম)
+Short sternum			छोटी छाती की हड्डी (उरोस्थि)		ছোট বুকের হাড় (স্টার্নাম)
+Pronoun reversal			सर्वनामों का उल्टा प्रयोग		সর্বনাম উল্টো ব্যবহার
+Prune belly			प्रून बेली (पेट की मांसपेशियों की कमी से झुर्रीदार पेट)		প্রুন বেলি (পেশির অভাবে কোঁচকানো পেট)
+psychotic disorder			मनोविकृति (साइकोसिस) संबंधी विकार		সাইকোসিসজনিত ব্যাধি
+Psychotic episodes			मनोविकृति (साइकोसिस) के दौर		সাইকোসিসের পর্ব
+psychotic symptoms			मनोविकृति (साइकोसिस) के लक्षण		সাইকোসিসের উপসর্গ
+Pulmonary edema			फेफड़ों में पानी भरना		ফুসফুসে পানি জমা
+Pulmonary infarction			फेफड़े का रोधगलन (रक्त रुकने से ऊतक की मृत्यु)		ফুসফুসের ইনফার্কশন (রক্ত বন্ধ হয়ে কলার মৃত্যু)
+Pulmonary nodule			फेफड़े में छोटी गाँठ		ফুসফুসে ছোট গুটি
+Pulmonary sequestration			पल्मोनरी सीक्वेस्ट्रेशन (फेफड़े का अलग-थलग ऊतक)		পালমোনারি সিকোয়েস্ট্রেশন (ফুসফুসের বিচ্ছিন্ন কলা)
+pulverulent cataract			धूल जैसे कणों वाला मोतियाबिंद		গুঁড়োর মতো ছানি
+Punctate cataract			बिंदुओं वाला मोतियाबिंद		বিন্দু বিন্দু ছানি
+Pursed lips			सिकोड़े हुए होंठ		কুঁচকানো ঠোঁট
+Rectal abscess			मलाशय का फोड़ा		মলাশয়ে ফোড়া
+rectal duplication			मलाशय का दोहराव		মলাশয়ের দ্বিত্ব
+Recurrent gingivitis			बार-बार मसूड़ों की सूजन		বারবার মাড়ির প্রদাহ
+Redundant skin			ढीली अतिरिक्त त्वचा		ঢিলে অতিরিক্ত ত্বক
+Refractory anemia			उपचार का असर न होने वाला एनीमिया		চিকিৎসায় সাড়া না দেওয়া রক্তাল্পতা
+Renal agenesis			गुर्दे का न बनना		কিডনি তৈরি না হওয়া
+Renal atrophy			गुर्दे का सिकुड़ना		কিডনি শুকিয়ে ছোট হওয়া
+renal colic			गुर्दे की पथरी का तेज़ दर्द		কিডনির তীব্র ব্যথা
+Renal duplication			गुर्दे का दोहराव		কিডনির দ্বিত্ব
+renal hypertension			गुर्दे के रोग से उच्च रक्तचाप		কিডনিজনিত উচ্চ রক্তচাপ
+renal tuberculosis			गुर्दे का क्षय रोग (टीबी)		কিডনির যক্ষ্মা
+splenic tuberculosis			तिल्ली का क्षय रोग (टीबी)		প্লীহার যক্ষ্মা
+Splenic cyst			तिल्ली की पुटी (सिस्ट)		প্লীহার সিস্ট
+Splenic rupture			तिल्ली का फटना		প্লীহা ফেটে যাওয়া
+Respiratory acidosis			साँस की कमी से रक्त में अम्लता (श्वसन एसिडोसिस)		শ্বাসজনিত অ্যাসিডোসিস (রক্তে অম্লতা)
+respiratory aspiration			श्वासनली में भोजन या तरल जाना		শ্বাসনালিতে খাবার বা তরল ঢোকা
+respiratory depression			साँस का धीमा और कमज़ोर होना		শ্বাসক্রিয়া ধীর ও দুর্বল হওয়া
+Resting tremor			आराम की अवस्था में कंपन		বিশ্রামের সময় কাঁপুনি
+Restless legs			पैरों में बेचैनी		পায়ে অস্থিরতা
+Restrictive cardiomyopathy			रिस्ट्रिक्टिव कार्डियोमायोपैथी (हृदय की सख्त मांसपेशी)		রেস্ট্রিক্টিভ কার্ডিওমায়োপ্যাথি (শক্ত হৃৎপেশি)
+Rib gap			पसलियों में खाली जगह		পাঁজরে ফাঁক
+Scaling skin			पपड़ीदार त्वचा		ত্বকের আঁশ ওঠা
+scrotal disorder			अंडकोश की थैली का विकार		অণ্ডথলির রোগ
+Small scrotum			छोटी अंडकोश की थैली		ছোট অণ্ডথলি
+secondary vasculitis			द्वितीयक वाहिकाशोथ (रक्त वाहिकाओं की सूजन)		সেকেন্ডারি ভাস্কুলাইটিস (রক্তনালির প্রদাহ)
+Selective mutism			कुछ स्थितियों में न बोलना (सेलेक्टिव म्यूटिज़्म)		নির্দিষ্ট পরিস্থিতিতে কথা না বলা (সিলেক্টিভ মিউটিজম)
+Self-mutilation			खुद को चोट पहुँचाना		নিজেকে আঘাত করা
+senile cataract			वृद्धावस्था का मोतियाबिंद		বার্ধক্যজনিত ছানি
+Separation insecurity			अलग होने का डर		বিচ্ছেদের ভয়
+Serrated incisors			दाँतेदार किनारे वाले सामने के दांत		খাঁজকাটা সামনের দাঁত
+Sex reversal			लिंग परिवर्तन (गुणसूत्र और शारीरिक लिंग में अंतर)		লিঙ্গ বিপর্যয় (ক্রোমোজোম ও শারীরিক লিঙ্গের অমিল)
+sexual dysfunction			यौन क्रिया में समस्या		যৌনক্ষমতার সমস্যা
+Shield chest			ढाल जैसी चौड़ी छाती		ঢালের মতো চওড়া বুক
+Short forearm			छोटी अग्रबाहु		ছোট অগ্রবাহু
+Shoulder dimple			कंधे पर गड्ढा		কাঁধে টোল
+Skin dimple			त्वचा पर गड्ढा		ত্বকে টোল
+Shuffling gait			पैर घसीटकर चलना		পা ঘষে হাঁটা
+Steppage gait			पैर ऊँचा उठाकर चलना (स्टेपेज चाल)		পা উঁচু করে হাঁটা (স্টেপেজ গেইট)
+situs inversus			साइटस इन्वर्सस (भीतरी अंगों का उल्टी ओर होना)		সাইটাস ইনভার্সাস (অভ্যন্তরীণ অঙ্গ উল্টো পাশে থাকা)
+Skin ulcer			त्वचा का घाव (अल्सर)		ত্বকের ঘা (আলসার)
+Skin vesicle			त्वचा पर छोटा पानी भरा छाला		ত্বকে পানিভরা ছোট ফোসকা
+Skin-picking			त्वचा नोचना		ত্বক খোঁটা
+Sleep attack			अचानक नींद का दौरा		হঠাৎ ঘুমের আক্রমণ
+Sleep terror			नींद में डरकर चीखना (स्लीप टेरर)		ঘুমের মধ্যে আতঙ্ক
+Slurred speech			अस्पष्ट, लड़खड़ाती बोली		জড়ানো কথা
+Smooth tongue			चिकनी जीभ		মসৃণ জিহ্বা
+spontaneous abortion			अपने आप होने वाला गर्भपात		আপনা-আপনি গর্ভপাত
+Spontaneous hematomas			बिना चोट के खून जमना		আঘাত ছাড়াই রক্ত জমাট বাঁধা
+spotted fever			चित्तीदार बुखार (स्पॉटेड फीवर)		দাগযুক্ত জ্বর (স্পটেড ফিভার)
+Staring gaze			टकटकी लगाकर देखना		একদৃষ্টে তাকিয়ে থাকা
+Stiff knee			सख्त घुटना		শক্ত হাঁটু
+Subcutaneous abscess			त्वचा के नीचे फोड़ा		ত্বকের নিচে ফোড়া
+Subpulmonary stenosis			फुफ्फुसीय वाल्व के नीचे संकुचन		পালমোনারি ভালভের নিচে সংকীর্ণতা
+Sunken cheeks			धँसे हुए गाल		বসে যাওয়া গাল
+swine disease			सूअरों का रोग		শূকরের রোগ
+Swollen lip			सूजा हुआ होंठ		ফোলা ঠোঁট
+teeth, fused			आपस में जुड़े दांत		জোড়া লাগা দাঁত
+testicular agenesis			वृषण का न बनना		অণ্ডকোষ তৈরি না হওয়া
+Testicular atrophy			वृषण का सिकुड़ना		অণ্ডকোষ শুকিয়ে ছোট হওয়া
+Thickened skin			मोटी त्वचा		পুরু ত্বক
+tinea manuum			हाथों का दाद		হাতের দাদ
+Total ophthalmoplegia			आँखों की सभी मांसपेशियों का लकवा		চোখের সব পেশির পক্ষাঘাত
+Transverse smile			आड़ी मुस्कान		আড়াআড়ি হাসি
+trauma complication			चोट की जटिलता		আঘাতজনিত জটিলতা
+Triangular tongue			त्रिकोणीय जीभ		ত্রিকোণাকার জিহ্বা
+triatrial heart			तीन आलिंद वाला हृदय		তিন অলিন্দযুক্ত হৃৎপিণ্ড
+Tube feeding			नली से भोजन देना		নলের সাহায্যে খাওয়ানো
+Uncombable hair			कंघी न हो पाने वाले बाल		আঁচড়ানো যায় না এমন চুল
+Undulate clavicle			लहरदार हँसली की हड्डी		ঢেউখেলানো কণ্ঠার হাড়
+Undulate ribs			लहरदार पसलियाँ		ঢেউখেলানো পাঁজর
+Unexplained fevers			बिना कारण का बुखार		কারণ অজানা জ্বর
+Unicornuate uterus			एक सींग वाला गर्भाशय (यूनिकॉर्नुएट)		এক শৃঙ্গযুক্ত জরায়ু (ইউনিকর্নুয়েট)
+Urethral stricture			मूत्रमार्ग का सिकुड़ना		মূত্রনালি সরু হওয়া
+Urinary hesitancy			पेशाब शुरू करने में कठिनाई		প্রস্রাব শুরু করতে অসুবিধা
+uterine inversion			गर्भाशय का उलट जाना		জরায়ু উল্টে যাওয়া
+uterine prolapse			गर्भाशय का नीचे खिसकना		জরায়ু নিচে নেমে আসা
+Vanishing testis			गर्भ में वृषण का लुप्त होना		গর্ভে অণ্ডকোষ বিলুপ্ত হওয়া
+Variable expressivity			लक्षणों का अलग-अलग लोगों में भिन्न होना		ব্যক্তিভেদে উপসর্গের ভিন্নতা
+Vascular dilatation			रक्त वाहिका का फैलना		রক্তনালি প্রসারিত হওয়া
+Vascular tortuosity			रक्त वाहिकाओं का टेढ़ा-मेढ़ा होना		রক্তনালি আঁকাবাঁকা হওয়া
+Vegetative state			वेजिटेटिव अवस्था (जागृत पर अचेत)		ভেজিটেটিভ অবস্থা (জাগ্রত কিন্তু অচেতন)
+Vertebra plana			चपटी कशेरुका		চ্যাপ্টা কশেরুকা
+Vertebral clefting			कशेरुका में दरार		কশেরুকায় চেরা
+vertebral disorder			कशेरुकाओं (रीढ़) का विकार		কশেরুকার (মেরুদণ্ড) রোগ
+Vertebral fusion			कशेरुकाओं का जुड़ना		কশেরুকা জোড়া লাগা
+Vertebral wedging			कशेरुका का पच्चर जैसा होना		কশেরুকা গোঁজের মতো হওয়া
+vitreous detachment			आँख के विट्रियस जेल का अलग होना		চোখের ভিট্রিয়াস জেল আলাদা হওয়া
+Vitreous haze			आँख के विट्रियस जेल में धुंधलापन		চোখের ভিট্রিয়াস জেল ঘোলা হওয়া
+Weak cry			रोने की कमज़ोर आवाज़		কান্নার দুর্বল আওয়াজ
+Weak pulse			कमज़ोर नाड़ी		দুর্বল নাড়ি
+White forelock			माथे के ऊपर सफ़ेद बालों की लट		কপালের উপরে সাদা চুলের গোছা
+Whooping cough			काली खांसी		হুপিং কাশি
+Wrist arthritis			कलाई का गठिया		কবজির বাত
+Wrist drop			कलाई का लटक जाना		কবজি ঝুলে পড়া
+Writer's cramp			लिखते समय हाथ की ऐंठन		লেখার সময় হাতে খিঁচ ধরা
+Aminoaciduria			पेशाब में अमीनो अम्ल की अधिकता		প্রস্রাবে অতিরিক্ত অ্যামিনো অ্যাসিড
+Anosmia			गंध महसूस न होना		গন্ধ না পাওয়া
+Arrhinencephaly			एरिनेंसेफली (मस्तिष्क के गंध वाले भाग का न बनना)		অ্যারিনেনসেফালি (মস্তিষ্কের ঘ্রাণ অংশ তৈরি না হওয়া)
+Autoamputation			अंग का अपने आप अलग हो जाना		অঙ্গ আপনা-আপনি খসে যাওয়া
+Azotemia			रक्त में नाइट्रोजन अपशिष्ट की अधिकता		রক্তে নাইট্রোজেন বর্জ্য বেড়ে যাওয়া
+Bradypnea			साँस की धीमी गति		শ্বাসের ধীর গতি
+Bruxism			दांत पीसना		দাঁত কিড়মিড় করা
+cholecystectomy			पित्ताशय निकालने का ऑपरेशन		পিত্তথলি অপসারণ অস্ত্রোপচার
+Cholecystitis			पित्ताशय की सूजन		পিত্তথলির প্রদাহ
+cholecystolithiasis			पित्ताशय की पथरी		পিত্তথলির পাথর
+cholelithiasis			पित्त की पथरी		পিত্তপাথর
+Chordee			कॉर्डी (लिंग का मुड़ा होना)		কর্ডি (লিঙ্গ বাঁকা থাকা)
+Confusion			भ्रम की स्थिति		বিভ্রান্তি
+Delusion			भ्रांति (झूठा दृढ़ विश्वास)		ভ্রান্ত বিশ্বাস (ডিলিউশন)
+disorientation			समय और स्थान का भान न रहना		সময় ও স্থানের বোধ হারানো
+encephalomalacia			मस्तिष्क ऊतक का नरम पड़ना		মস্তিষ্কের কলা নরম হয়ে যাওয়া
+encephalomyelitis			मस्तिष्क और मेरुरज्जु की सूजन		মস্তিষ্ক ও সুষুম্নাকাণ্ডের প্রদাহ
+eunuchism			पुरुष हार्मोन की कमी से यौन विकास न होना		পুরুষ হরমোনের অভাবে যৌন বিকাশ না হওয়া
+Euphoria			अत्यधिक खुशी की अवस्था		অতিরিক্ত উল্লাস
+Falls			गिर जाना		পড়ে যাওয়া
+Flushing			चेहरे या त्वचा का लाल हो जाना		মুখ বা ত্বক লাল হয়ে ওঠা
+Freckling			झाइयाँ		ছিট ছিট দাগ
+Hematemesis			खून की उल्टी		রক্তবমি
+Hematochezia			मल में ताज़ा खून		মলে তাজা রক্ত
+Hypercoagulability			खून का अधिक थक्का जमना		রক্ত বেশি জমাট বাঁধার প্রবণতা
+Hyperesthesia			स्पर्श के प्रति अतिसंवेदनशीलता		স্পর্শে অতিসংবেদনশীলতা
+Hypermagnesemia			रक्त में मैग्नीशियम की अधिकता		রক্তে অতিরিক্ত ম্যাগনেসিয়াম
+Hypermagnesiuria			पेशाब में मैग्नीशियम की अधिकता		প্রস্রাবে অতিরিক্ত ম্যাগনেসিয়াম
+Hyperpyrexia			बहुत तेज़ बुखार		অতি উচ্চ জ্বর
+hypersplenism			तिल्ली की अतिसक्रियता		প্লীহার অতিসক্রিয়তা
+hypertrichosis			शरीर पर अत्यधिक बाल		শরীরে অতিরিক্ত লোম
+Inertia			निष्क्रियता		নিষ্ক্রিয়তা
+Infertility			बांझपन		বন্ধ্যত্ব
+Macule			त्वचा पर सपाट धब्बा		ত্বকে সমতল দাগ
+Menorrhagia			मासिक धर्म में अत्यधिक रक्तस्राव		মাসিকে অতিরিক্ত রক্তপাত
+Metrorrhagia			मासिक धर्म के बीच रक्तस्राव		দুই মাসিকের মাঝে রক্তপাত
+nightmare			बुरे सपने		দুঃস্বপ্ন
+Nonprogressive			समय के साथ न बढ़ने वाला		সময়ের সঙ্গে বাড়ে না
+oophoritis			अंडाशय की सूजन		ডিম্বাশয়ের প্রদাহ
+Progressive			समय के साथ बढ़ने वाला		সময়ের সঙ্গে বাড়ে
+Slowly progressive			धीरे-धीरे बढ़ने वाला		ধীরে ধীরে বাড়ে
+Rapidly progressive			तेज़ी से बढ़ने वाला		দ্রুত বাড়ে
+Rhinorrhea			नाक बहना		নাক দিয়ে পানি পড়া
+Scarring			दाग पड़ना		ক্ষতচিহ্ন পড়া
+Stomatitis			मुँह के अंदर सूजन		মুখের ভেতরে প্রদাহ
+Stuttering			हकलाना		তোতলানো
+Tenesmus			मल त्याग की बार-बार अधूरी इच्छा		বারবার মলত্যাগের অপূর্ণ বেগ
+toothache			दांत दर्द		দাঁতব্যথা
+urolithiasis			मूत्र मार्ग की पथरी		মূত্রনালির পাথর
+Impulsivity			बिना सोचे तुरंत काम करना (आवेगशीलता)		হঠাৎ ঝোঁকের বশে কাজ করা
+Hip flexor weakness			कूल्हा मोड़ने वाली मांसपेशियों की कमजोरी		
+Hip osteoarthritis			कूल्हे का ऑस्टियोआर्थराइटिस		
+Decreased hip abduction			कूल्हे को बाहर फैलाने की क्षमता में कमी		
+Congenital bilateral hip dislocation			जन्म से दोनों कूल्हों का उतरा होना		
+Hip subluxation			कूल्हे का जोड़ थोड़ा खिसकना		
+Hip flexion contracture			कूल्हे का मुड़ी स्थिति में जकड़ना		
+Hip contracture			कूल्हे का संकुचन		নিতম্বের জোড়ের সংকোচন
+Knee dislocation			घुटने का जोड़ उतरना		
+knee fracture			घुटने की हड्डी टूटना		
+Hyperextensibility of the knee			घुटने का सामान्य से अधिक पीछे मुड़ना		
+Knee osteoarthritis			घुटने का ऑस्टियोआर्थराइटिस		
+Knee clonus			घुटने का क्लोनस (लयबद्ध झटके)		হাঁটুর ক্লোনাস (ছন্দময় ঝাঁকুনি)
+Ankle clonus			टखने का क्लोनस (लयबद्ध झटके)		গোড়ালির ক্লোনাস (ছন্দময় ঝাঁকুনি)
+Ankle weakness			टखने की कमजोरी		
+ankle injury			टखने की चोट		
+ankle fracture			टखने की हड्डी टूटना		
+Ankle hypermobility			टखने का अत्यधिक लचीलापन		গোড়ালির অতিরিক্ত নমনীয়তা
+Ankle dislocation			टखने का जोड़ उतरना		গোড়ালির হাড় সরে যাওয়া
+Ankle flexion contracture			टखने का मुड़ी स्थिति में जकड़ना		গোড়ালি বাঁকা অবস্থায় শক্ত হয়ে যাওয়া
+Amyotrophy of ankle musculature			टखने की मांसपेशियों का क्षय		গোড়ালির পেশি শুকিয়ে যাওয়া
+Decreased/absent ankle reflexes			टखने के प्रतिवर्त कम या अनुपस्थित		গোড়ালির প্রতিবর্ত ক্রিয়া কম বা অনুপস্থিত
+Abnormal toenail morphology			पैर के नाखूनों की असामान्य बनावट		
+Abnormal fingernail morphology			उंगलियों के नाखूनों की असामान्य बनावट		
+Hypoplastic fifth fingernail			पाँचवीं उंगली का अल्पविकसित नाखून		
+Hypoplastic fingernail			उंगली का अल्पविकसित नाखून		
+Hypoplastic fifth toenail			पैर की पाँचवीं उंगली का अल्पविकसित नाखून		
+Absent fifth toenail			पैर की पाँचवीं उंगली का नाखून न होना		
+Hyperconvex toenail			पैर का अत्यधिक उभरा नाखून		পায়ের অতিরিক্ত উত্তল নখ
+Dystrophic toenail			पैर का खराब बनावट वाला नाखून		
+Upslanting toenail			पैर का ऊपर की ओर तिरछा नाखून		পায়ের উপরের দিকে তেরছা নখ
+petaloid toenail			पैर का पंखुड़ी जैसा नाखून		পায়ের পাপড়ির মতো নখ
+Volar fingernail			हथेली की ओर उगा नाखून		
+Tooth abscess			दांत का फोड़ा		
+Cutaneous abscess			त्वचा का फोड़ा		
+lung abscess			फेफड़े का फोड़ा		ফুসফুসে ফোড়া
+splenic abscess			तिल्ली का फोड़ा		প্লীহায় ফোড়া
+Recurrent abscess formation			बार-बार फोड़े बनना		
+Recurrent cutaneous abscess formation			त्वचा पर बार-बार फोड़े बनना		
+Sterile abscess			बिना संक्रमण का फोड़ा		জীবাণুমুক্ত ফোড়া
+Edema of the dorsum of feet			पैरों की ऊपरी सतह पर सूजन		
+Edema of the dorsum of hands			हाथों की ऊपरी सतह पर सूजन		
+Mitochondrial swelling			माइटोकॉन्ड्रिया का फूलना		মাইটোকন্ড্রিয়া ফুলে যাওয়া
+Recurrent pancreatitis			बार-बार अग्न्याशय की सूजन		
+Ovarian cyst			अंडाशय की पुटी (सिस्ट)		ডিম্বাশয়ের সিস্ট
+Simple Cyst of Kidney			गुर्दे की साधारण पुटी (सिस्ट)		
+Anteriorly placed anus			आगे की ओर स्थित गुदा		সামনের দিকে অবস্থিত মলদ্বার
+Abnormality of the anus			गुदा की असामान्यता		
+Anal fistula			गुदा का भगंदर (फिस्टुला)		
+Anal fissure			गुदा की दरार (फिशर)		
+imperforate anus			जन्म से बंद गुदा		জন্ম থেকে বন্ধ মলদ্বার
+anal melanoma			गुदा का मेलेनोमा		মলদ্বারের মেলানোমা
+chronic laryngitis			स्वरयंत्र की पुरानी सूजन		
+larynx cancer			स्वरयंत्र का कैंसर		স্বরযন্ত্রের ক্যান্সার
+Abnormality of the larynx			स्वरयंत्र की असामान्यता		
+Laryngeal edema			स्वरयंत्र में सूजन		স্বরযন্ত্র ফুলে যাওয়া
+Anteroposteriorly shortened larynx			आगे से पीछे की ओर छोटा स्वरयंत्र		
+splenic disorder			तिल्ली का विकार		
+splenic hemangioma			तिल्ली का हेमांजियोमा		
+splenic infarction			तिल्ली का इन्फार्क्शन (रक्त रुकने से ऊतक की मृत्यु)		প্লীহার ইনফার্কশন (রক্ত বন্ধ হয়ে কলার মৃত্যু)
+splenic manifestation of prolymphocytic leukemia			प्रोलिम्फोसाइटिक ल्यूकेमिया का तिल्ली पर असर		প্রোলিম্ফোসাইটিক লিউকেমিয়ার প্লীহায় প্রভাব
+splenic manifestation of hairy cell leukemia			हेयरी सेल ल्यूकेमिया का तिल्ली पर असर		হেয়ারি সেল লিউকেমিয়ার প্লীহায় প্রভাব
+splenic manifestation of leukemia			ल्यूकेमिया का तिल्ली पर असर		লিউকেমিয়ার প্লীহায় প্রভাব
+splenic diffuse large B-cell lymphoma			तिल्ली का डिफ्यूज़ लार्ज बी-सेल लिंफोमा		
+splenic diffuse red pulp small B-cell lymphoma			तिल्ली का डिफ्यूज़ रेड पल्प स्मॉल बी-सेल लिंफोमा		প্লীহার ডিফিউজ রেড পাল্প স্মল বি-সেল লিম্ফোমা
+splenic marginal zone lymphoma			तिल्ली का मार्जिनल ज़ोन लिंफोमा		
+splenic mantle cell lymphoma			तिल्ली का मेंटल सेल लिंफोमा		
+splenic hodgkin lymphoma			तिल्ली का हॉजकिन लिंफोमा		
+Cervix cancer			गर्भाशय ग्रीवा का कैंसर		
+cervical carcinoma			गर्भाशय ग्रीवा का कार्सिनोमा		
+cervix endometriosis			गर्भाशय ग्रीवा का एंडोमेट्रियोसिस		
+malignant germ cell tumor of cervix uteri			गर्भाशय ग्रीवा का घातक जर्म सेल ट्यूमर		
+Duplicate uterine cervix			दोहरी गर्भाशय ग्रीवा		
+Cervical ectropion			गर्भाशय ग्रीवा का एक्ट्रोपियन		
+Cervical instability			गर्दन की रीढ़ की अस्थिरता		ঘাড়ের মেরুদণ্ডের অস্থিরতা
+Cervical spine instability			गर्दन की रीढ़ की अस्थिरता		ঘাড়ের মেরুদণ্ডের অস্থিরতা
+cervical rib syndrome			गर्दन की अतिरिक्त पसली का सिंड्रोम		
+lipid pneumonia			लिपिड निमोनिया		
+Bronchiolitis obliterans organizing pneumonia			ब्रोंकियोलाइटिस ऑब्लिटेरन्स ऑर्गनाइज़िंग निमोनिया		
+mixed somatotroph-lactotroph pituitary gland adenoma			पीयूष ग्रंथि का मिश्रित सोमैटोट्रॉफ-लैक्टोट्रॉफ एडेनोमा		
+pituitary tumor			पीयूष ग्रंथि का ट्यूमर		পিটুইটারি গ্রন্থির টিউমার
+pituitary cancer			पीयूष ग्रंथि का कैंसर		পিটুইটারি গ্রন্থির ক্যান্সার
+Posterior pituitary hypoplasia			पीयूष ग्रंथि के पिछले भाग का अल्पविकास		
+absence deformity of leg-cataract syndrome			पैर के न बनने और मोतियाबिंद का सिंड्रोम		
+Juvenile cataract			किशोरावस्था का मोतियाबिंद		কৈশোরের ছানি
+rapid-onset childhood obesity-hypothalamic dysfunction-hypoventilation-autonomic dysregulation syndrome			ROHHAD सिंड्रोम (बचपन में तेज़ी से मोटापा, हाइपोथैलेमस की गड़बड़ी और धीमी साँस)		
+oligoarticular juvenile idiopathic arthritis			कुछ जोड़ों वाला किशोर इडियोपैथिक गठिया		
+Facial-lingual fasciculations			चेहरे और जीभ की मांसपेशियों का फड़कना		মুখ ও জিহ্বার পেশি কাঁপা
+Lingual dystonia			जीभ का डिस्टोनिया		জিহ্বার ডিস্টোনিয়া
+Periodic hyperkalemic paralysis			हाइपरकेलेमिक आवर्ती पक्षाघात		হাইপারক্যালেমিক পর্যায়ক্রমিক পক্ষাঘাত
+Relatively short spine			अपेक्षाकृत छोटी रीढ़		
+Aortopulmonary collateral arteries			महाधमनी और फेफड़ों को जोड़ने वाली अतिरिक्त धमनियाँ		
+Intermittent jaundice			रुक-रुक कर पीलिया		থেকে থেকে জন্ডিস
+Intermittent diarrhea			रुक-रुक कर दस्त		
+Periumbilical depression			नाभि के आसपास धँसाव		
+Absent facial hair			चेहरे पर बाल न होना		
+Myoclonic status epilepticus			मायोक्लोनिक स्टेटस एपिलेप्टिकस (लगातार दौरे)		
+Focal motor status epilepticus			फोकल मोटर स्टेटस एपिलेप्टिकस (लगातार दौरे)		
+Atypical absence status epilepticus			एटिपिकल एब्सेंस स्टेटस एपिलेप्टिकस (लगातार दौरे)		
+Tonic status epilepticus			टॉनिक स्टेटस एपिलेप्टिकस (लगातार दौरे)		
+severe intellectual disability-epilepsy-anal anomalies-distal phalangeal hypoplasia			गंभीर बौद्धिक अक्षमता-मिर्गी-गुदा की विकृति-उंगलियों के सिरों का अल्पविकास		
+primary hyperparathyroidism			प्राथमिक हाइपरपैराथायरॉइडिज़्म		
+hypoparathyroidism, familial isolated 1			पारिवारिक पृथक हाइपोपैराथायरॉइडिज़्म 1		
+lichen planus, familial			पारिवारिक लाइकेन प्लेनस		
+familial pityriasis rubra pilaris			पारिवारिक पिटिरियासिस रूब्रा पिलारिस		
+familial sick sinus syndrome			पारिवारिक सिक साइनस सिंड्रोम		
+familial adenomatous polyposis 3			पारिवारिक एडेनोमैटस पॉलीपोसिस 3		
+hypersensitivity pneumonitis, familial			पारिवारिक हाइपरसेंसिटिविटी न्यूमोनाइटिस		
+Absent epiphyses			हड्डियों के सिरे (एपिफाइसिस) न बनना		
+Bulging epiphyses			हड्डियों के उभरे सिरे (एपिफाइसिस)		হাড়ের প্রান্ত (এপিফাইসিস) ফোলা
+Absent nipple			निप्पल का न होना		স্তনবৃন্ত না থাকা
+Absent radius			रेडियस हड्डी (अग्रबाहु) का न होना		রেডিয়াস হাড় (অগ্রবাহু) না থাকা
+Absent tibia			टिबिया हड्डी (पिंडली) का न होना		টিবিয়া হাড় (পায়ের) না থাকা
+Absent uvula			गले के कौवे (यूवुला) का न होना		আলজিহ্বা না থাকা
+Acholic stools			मिट्टी जैसे फीके रंग का मल		ফ্যাকাশে মাটির মতো মল
+Acne inversa			एक्ने इन्वर्सा (हिड्राडेनाइटिस)		
+Acral overgrowth			हाथ-पैर के सिरों की अतिवृद्धि		
+alcoholic psychosis			शराब से हुई मनोविकृति (साइकोसिस)		
+Alopecia universalis			पूरे शरीर के बाल झड़ना		
+Alternating esotropia			बारी-बारी से आँखों का अंदर की ओर मुड़ना		পালাক্রমে চোখ ভেতরের দিকে বেঁকে যাওয়া
+Anemic pallor			खून की कमी से पीलापन		রক্তাল্পতাজনিত ফ্যাকাশে ভাব
+Ankle pain			टखने का दर्द		
+Ankle contracture			टखने का संकुचन		
+anterior uveitis			आँख के अगले भाग की सूजन (एंटीरियर यूवाइटिस)		
+autoinflammatory syndrome			ऑटोइन्फ्लेमेटरी सिंड्रोम		
+Bilateral ptosis			दोनों पलकों का झुकना		দুই চোখের পাতা ঝুলে পড়া
+Unilateral ptosis			एक पलक का झुकना		এক চোখের পাতা ঝুলে পড়া
+Progressive ptosis			पलकों का बढ़ता हुआ झुकाव		
+Blind vagina			बंद सिरे वाली योनि		বন্ধ প্রান্তের যোনি
+Block vertebrae			आपस में जुड़ी कशेरुकाएँ		জোড়া লাগা কশেরুকা
+Broad jaw			चौड़ा जबड़ा		চওড়া চোয়াল
+Narrow jaw			संकरा जबड़ा		সরু চোয়াল
+bulimia nervosa			बुलिमिया नर्वोसा		
+Caroli disease			कैरोली रोग		
+Blount disease			ब्लाउंट रोग		
+Central apnea			सेंट्रल एप्निया (साँस रुकना)		
+Cerebral hypoplasia			मस्तिष्क का अल्पविकास		
+Chronic acidosis			रक्त में लंबे समय से अम्लता (एसिडोसिस)		
+chronic asthma			पुराना दमा		
+chronic conjunctivitis			आँख आने की पुरानी समस्या (कंजंक्टिवाइटिस)		
+chronic gingivitis			मसूड़ों की पुरानी सूजन		
+Circumungual hyperkeratosis			नाखूनों के आसपास मोटी त्वचा		নখের চারপাশে পুরু ত্বক
+Corneal astigmatism			कॉर्निया का दृष्टिवैषम्य (एस्टिग्मैटिज़्म)		
+Corneal scarring			कॉर्निया पर दाग		
+Cutaneous horn			त्वचा पर सींग जैसा उभार		ত্বকে শিংয়ের মতো বৃদ্ধি
+Early satiety			थोड़ा खाते ही पेट भर जाना		অল্প খেলেই পেট ভরে যাওয়া
+Ectopia pupillae			पुतली का गलत जगह होना		চোখের মণি ভুল জায়গায় থাকা
+Ectopia lentis			आँख के लेंस का खिसकना (एक्टोपिया लेंटिस)		চোখের লেন্স সরে যাওয়া (এক্টোপিয়া লেন্টিস)
+endemic goiter			स्थानिक गॉइटर (थायरॉइड का बढ़ना)		
+Enlarged metaphyses			हड्डियों के बढ़े हुए मेटाफिसिस		হাড়ের মেটাফাইসিস বড় হওয়া
+Enlarged naris			बड़े नथुने		বড় নাসারন্ধ্র
+Enlarged tonsils			बढ़े हुए टॉन्सिल		টনসিল বড় হওয়া
+Enlarged cerebellum			बढ़ा हुआ सेरिबेलम		
+Enlarged tectum			बढ़ा हुआ टेक्टम		টেকটাম বড় হওয়া
+Enlarged thorax			बढ़ी हुई छाती		বড় বুক
+Epsilon wave			एप्सिलॉन तरंग		এপসিলন তরঙ্গ
+Erythematous papule			लाल दाना (पैप्यूल)		
+Erythematous plaque			लाल चकत्ता (प्लाक)		
+Esophageal stricture			ग्रासनली का सिकुड़ना		
+Eunuchoid habitus			यूनुकॉइड शरीर बनावट (लंबे हाथ-पैर)		ইউনুকয়েড দেহগঠন (লম্বা হাত-পা)
+Eyebrow/eyelashes distichiasis			भौंहों या पलकों के बालों की दोहरी पंक्ति		
+Fatigable weakness			काम करने पर बढ़ने वाली कमजोरी		কাজ করলে বাড়ে এমন দুর্বলতা
+Finger aplasia			उंगली का न बनना		আঙুল তৈরি না হওয়া
+Flexural lichenification			जोड़ों की सिलवटों में मोटी त्वचा		
+Floppy infant			ढीले शरीर वाला शिशु		নেতিয়ে থাকা শিশু
+Fluctuating splenomegaly			घटती-बढ़ती तिल्ली की सूजन		
+gastric bypass			गैस्ट्रिक बाईपास		
+hemifacial hypertrophy			आधे चेहरे की अतिवृद्धि		
+Hemifacial hypoplasia			आधे चेहरे का अल्पविकास		
+hemifacial myohyperplasia			आधे चेहरे की मांसपेशियों की अतिवृद्धि		
+Hemifacial spasm			आधे चेहरे की ऐंठन		
+hidradenitis suppurativa			हिड्राडेनाइटिस सपुराटिवा		
+Hyperextensible skin			अत्यधिक खिंचने वाली त्वचा		অতিরিক্ত প্রসারণশীল ত্বক
+Impaired proprioception			शरीर की स्थिति का एहसास कम होना		
+Incisor macrodontia			सामने के दांतों का बड़ा होना		
+Increased overbite			ऊपरी दांतों का निचले दांतों को ज़्यादा ढकना		উপরের দাঁত নিচের দাঁতকে বেশি ঢেকে রাখা
+Joint dislocation			जोड़ उतरना		
+Joint hemorrhage			जोड़ के अंदर रक्तस्राव		
+Jaw swelling			जबड़े में सूजन		চোয়াল ফোলা
+Large fontanelles			शिशु के सिर के बड़े तालू (फॉन्टेनेल)		
+Late chronotype			देर से सोने-जागने की प्रवृत्ति		
+Left Isomerism			लेफ्ट आइसोमेरिज़्म (दोनों ओर बाईं ओर जैसे अंग)		
+Right Isomerism			राइट आइसोमेरिज़्म (दोनों ओर दाईं ओर जैसे अंग)		
+Lipemia retinalis			लाइपीमिया रेटिनेलिस (रेटिना की नसों में चर्बी)		
+Long thorax			लंबी छाती		লম্বা বুক
+Short thorax			छोटी छाती		
+Lop ear			लटका हुआ कान		ঝুলে থাকা কান
+Macular scar			मैक्युला पर दाग		
+Mandibular aplasia			निचले जबड़े का न बनना		নিচের চোয়াল তৈরি না হওয়া
+morbid obesity			गंभीर मोटापा		মারাত্মক স্থূলতা
+Motor deterioration			चलने-फिरने की क्षमता का घटना		নড়াচড়ার ক্ষমতার অবনতি
+Mottled pigmentation			चितकबरा रंग		ছোপ ছোপ রং
+Muscle hyperirritability			मांसपेशियों की अत्यधिक उत्तेजना		
+musculoskeletal toxicity			मांसपेशी और हड्डी संबंधी विषाक्तता		
+Myocardial necrosis			हृदय की मांसपेशी के ऊतक की मृत्यु		
+myocardium cancer			हृदय की मांसपेशी का कैंसर		
+Noncompaction cardiomyopathy			नॉनकॉम्पैक्शन कार्डियोमायोपैथी		
+olfactory neuroblastoma			ओल्फैक्टरी न्यूरोब्लास्टोमा (नाक का ट्यूमर)		
+opportunistic mycosis			कमज़ोर प्रतिरक्षा में होने वाला फंगल संक्रमण		
+Pancreatic pseudocyst			अग्न्याशय की स्यूडोसिस्ट		অগ্ন্যাশয়ের সিউডোসিস্ট
+Pancreatic steatosis			अग्न्याशय में चर्बी जमना		অগ্ন্যাশয়ে চর্বি জমা
+Pancreatic aplasia			अग्न्याशय का न बनना		অগ্ন্যাশয় তৈরি না হওয়া
+parotid disorder			पैरोटिड ग्रंथि का विकार		
+Patchy alopecia			चकत्तों में बाल झड़ना		
+Peau d'orange			संतरे के छिलके जैसी त्वचा		কমলার খোসার মতো ত্বক
+pediatric meningioma			बच्चों का मेनिंजियोमा		
+plantar wart			तलवे का मस्सा		পায়ের তলার আঁচিল
+Pleural thickening			फुफ्फुस आवरण (प्लूरा) का मोटा होना		
+Premature adrenarche			समय से पहले एड्रेनार्की (शुरुआती यौवन के संकेत)		
+Premature osteoarthritis			कम उम्र में ऑस्टियोआर्थराइटिस		
+Progressive ophthalmoplegia			आँख की मांसपेशियों का बढ़ता लकवा		
+Recurrent encephalopathy			बार-बार होने वाली एन्सेफैलोपैथी		
+Recurrent fractures			बार-बार हड्डी टूटना		বারবার হাড় ভাঙা
+Recurrent tonsillitis			बार-बार टॉन्सिल की सूजन		
+Reduced consciousness			चेतना में कमी		চেতনা কমে যাওয়া
+refractive error			चश्मे की ज़रूरत वाला दृष्टि दोष (अपवर्तक दोष)		
+renovascular hypertension			गुर्दे की धमनी के कारण उच्च रक्तचाप		কিডনির ধমনির কারণে উচ্চ রক্তচাপ
+Repeated pneumothoraces			बार-बार फेफड़े के बाहर हवा भरना (न्यूमोथोरैक्स)		
+Retinal nonattachment			रेटिना का न जुड़ना		রেটিনা সংযুক্ত না থাকা
+Retractile testis			ऊपर खिंच जाने वाला वृषण		উপরে উঠে যাওয়া অণ্ডকোষ
+Rudimentary fibula			अधूरी विकसित फिबुला हड्डी		অপূর্ণ বিকশিত ফিবুলা হাড়
+Sacral dimple			कमर के निचले हिस्से पर गड्ढा		
+Self hugging			खुद को बाँहों में भरना		
+Self-biting			खुद को काटना		
+Skin erosion			त्वचा की ऊपरी परत का उतरना		ত্বকের উপরের স্তর উঠে যাওয়া
+Skin tags			त्वचा पर लटके छोटे मस्से (स्किन टैग)		ত্বকে ঝুলন্ত ছোট আঁচিল (স্কিন ট্যাগ)
+Small toe			पैर की छोटी उंगली		পায়ের ছোট আঙুল
+Stiff neck			गर्दन में अकड़न		শক্ত ঘাড়
+Streak ovary			अविकसित अंडाशय (स्ट्रीक ओवरी)		
+struma ovarii			स्ट्रूमा ओवेरी (अंडाशय का ट्यूमर)		স্ট্রুমা ওভারি (ডিম্বাশয়ের টিউমার)
+Subcortical dementia			सबकॉर्टिकल डिमेंशिया		
+Sudden death			अचानक मृत्यु		
+Sutural cataract			लेंस के जोड़ों का मोतियाबिंद		
+Tapered toe			पैर की पतली होती उंगली		পায়ের ক্রমশ সরু আঙুল
+tinea infection			दाद		দাদ
+Tongue nodules			जीभ पर गाँठें		জিহ্বায় গুটি
+tooth agenesis			दांत का न बनना		দাঁত তৈরি না হওয়া
+TRAF3 haploinsufficiency			TRAF3 हैप्लोइनसफिशिएंसी		TRAF3 হ্যাপ্লোইনসাফিসিয়েন্সি
+Trident hand			त्रिशूल जैसा हाथ		
+ulcer disease			अल्सर रोग		
+Underdeveloped antitragus			कान के एंटीट्रैगस का कम विकास		কানের অ্যান্টিট্র্যাগাস কম বিকশিত
+Underdeveloped tragus			कान के ट्रैगस का कम विकास		কানের ট্র্যাগাস কম বিকশিত
+ureter tuberculosis			मूत्रवाहिनी का क्षय रोग (टीबी)		
+urethral calculus			मूत्रमार्ग की पथरी		
+Urinary retention			पेशाब का रुक जाना		প্রস্রাব আটকে যাওয়া
+Velopharyngeal insufficiency			कोमल तालु और गले का ठीक से बंद न होना		
+viral esophagitis			विषाणु से ग्रासनली की सूजन		
+Vocal tremor			आवाज़ का काँपना		কণ্ঠস্বর কাঁপা
+perineum disease			मूलाधार (पेरिनियम) का रोग		
+Agitation			बेचैनी और उत्तेजना		অস্থিরতা ও উত্তেজনা
+Acrocyanosis			एक्रोसायनोसिस (हाथ-पैर नीले पड़ना)		
+Chilblains			ठंड से हाथ-पैर की सूजन (चिलब्लेन)		
+Cyclopia			साइक्लोपिया (एक ही आँख होना)		
+germinoma			जर्मिनोमा		
+Hemothorax			छाती में खून भरना (हीमोथोरैक्स)		
+Hypogeusia			स्वाद कम महसूस होना		
+hypoparathyroidism			हाइपोपैराथायरॉइडिज़्म		
+Lichenification			त्वचा का मोटा और खुरदुरा होना		
+Maceration			नमी से त्वचा का गलना		ভিজে ত্বক নরম ও গলে যাওয়া
+Mutism			न बोलना (मूकता)		
+nanophthalmia			असामान्य रूप से छोटी आँख (नैनोफ्थैल्मिया)		
+Odynophagia			निगलने में दर्द		গিলতে ব্যথা
+ototoxicity			दवा से कान को नुकसान		
+Pinealoma			पिनियलोमा		
+Polyphagia			अत्यधिक भूख		অতিরিক্ত ক্ষুধা
+Visceromegaly			भीतरी अंगों का बढ़ना		
+Abdominal colic					পেটে মোচড়ানো ব্যথা
+Abdominal cramps					পেটে খিঁচ ধরা
+Abnormal cry					অস্বাভাবিক কান্না
+Abnormal EKG					অস্বাভাবিক ইসিজি
+Accessory eyelid					অতিরিক্ত চোখের পাতা
+accessory pancreas					অতিরিক্ত অগ্ন্যাশয়
+Accessory spleen					অতিরিক্ত প্লীহা
+acquired ataxia					অর্জিত অ্যাটাক্সিয়া
+acquired hemophilia					অর্জিত হিমোফিলিয়া
+acquired immunodeficiency					অর্জিত রোগ প্রতিরোধ ক্ষমতার ঘাটতি
+acquired schizencephaly					অর্জিত স্কিজেনসেফালি
+acquired thrombocytopenia					অর্জিত থ্রম্বোসাইটোপেনিয়া (অণুচক্রিকার ঘাটতি)
+acquired xanthinuria					অর্জিত জ্যানথিনুরিয়া
+Acute bronchitis					তীব্র ব্রঙ্কাইটিস
+Chronic bronchitis					দীর্ঘস্থায়ী ব্রঙ্কাইটিস
+Airway obstruction					শ্বাসনালিতে বাধা
+alcohol withdrawal					মদ ছাড়ার পরের উপসর্গ
+Amyloid deposition					অ্যামিলয়েড জমা হওয়া
+Anal pain					মলদ্বারে ব্যথা
+anal polyp					মলদ্বারের পলিপ
+anencephaly 1					অ্যানেনসেফালি 1
+anencephaly 2					অ্যানেনসেফালি 2
+anencephaly					অ্যানেনসেফালি (মস্তিষ্কের বড় অংশ তৈরি না হওয়া)
+Angular cheilitis					ঠোঁটের কোণের প্রদাহ
+Annular pancreas					বলয়াকার অগ্ন্যাশয়
+Anorectal abscess					মলদ্বার ও মলাশয়ের ফোড়া
+aortic aneurysm					মহাধমনির অ্যানিউরিজম
+Aortic tortuosity					মহাধমনি আঁকাবাঁকা হওয়া
+Arterial tortuosity					ধমনি আঁকাবাঁকা হওয়া
+arteriovenous hemangioma/malformation					ধমনি-শিরার হেমাঙ্গিওমা/গঠনগত ত্রুটি
+arthus reaction					আর্থাস প্রতিক্রিয়া
+Atypical behavior					অস্বাভাবিক আচরণ
+Bicornuate uterus					দুই শৃঙ্গযুক্ত জরায়ু
+Bifid tongue					দুই ভাগে চেরা জিহ্বা
+bilateral oophorectomy					দুই ডিম্বাশয় অপসারণ
+Biliary cirrhosis					পিত্তজনিত সিরোসিস
+Bimanual synkinesia					দুই হাতের একসঙ্গে অনিচ্ছাকৃত নড়াচড়া
+white piedra					হোয়াইট পিড্রা (চুলের ছত্রাক)
+blackwater fever					ব্ল্যাকওয়াটার জ্বর (ম্যালেরিয়ার জটিলতা)
+bladder leiomyoma					মূত্রথলির লিওমায়োমা
+bladder sarcoma					মূত্রথলির সারকোমা
+Blurred vision					ঝাপসা দৃষ্টি
+Bowed humerus					বাঁকা হিউমেরাস (ঊর্ধ্ববাহুর হাড়)
+brain aneurysm					মস্তিষ্কের অ্যানিউরিজম
+brain infarction					মস্তিষ্কের ইনফার্কশন (রক্ত বন্ধ হয়ে কলার মৃত্যু)
+Cerebral infarct					মস্তিষ্কের ইনফার্কশন (রক্ত বন্ধ হয়ে কলার মৃত্যু)
+brain injury					মস্তিষ্কে আঘাত
+Breech presentation					গর্ভে শিশুর নিতম্ব নিচের দিকে থাকা
+Broad eyebrow					চওড়া ভ্রু
+Broad face					চওড়া মুখ
+Broad fingertip					চওড়া আঙুলের ডগা
+Broad foot					চওড়া পায়ের পাতা
+Broad neck					চওড়া ঘাড়
+Butterfly vertebrae					প্রজাপতি আকৃতির কশেরুকা
+cadmium poisoning					ক্যাডমিয়াম বিষক্রিয়া
+fluoride poisoning					ফ্লোরাইড বিষক্রিয়া
+iron poisoning					আয়রন বিষক্রিয়া
+Caesarean section					সিজারিয়ান অপারেশন
+cesarean section					সিজারিয়ান অপারেশন
+cardiac arrhythmia					অনিয়মিত হৃৎস্পন্দন
+cardiac edema					হৃদরোগজনিত পানি জমা
+cardiac sarcoidosis					হৃৎপিণ্ডের সারকয়ডোসিস
+cerebral sarcoidosis					মস্তিষ্কের সারকয়ডোসিস
+Cardiac shunt					হৃৎপিণ্ডে রক্তের অস্বাভাবিক পথ (শান্ট)
+cardiac tamponade					কার্ডিয়াক ট্যাম্পোনেড (হৃৎপিণ্ডের চারপাশে তরলের চাপ)
+cardiac tuberculosis					হৃৎপিণ্ডের যক্ষ্মা
+cardiovascular disorder					হৃৎপিণ্ড ও রক্তনালির রোগ
+cardiovascular neoplasm					হৃৎপিণ্ড ও রক্তনালির টিউমার
+caudal duplication					দেহের নিচের অংশের দ্বিত্ব
+Cellular immunodeficiency					কোষভিত্তিক রোগ প্রতিরোধ ক্ষমতার ঘাটতি
+cerebral meningioma					মস্তিষ্কের মেনিনজিওমা
+Cerebral palsy					সেরিব্রাল পালসি
+cervical carcinosarcoma					জরায়ুমুখের কার্সিনোসারকোমা
+Choking episodes					দম বন্ধ হয়ে আসার ঘটনা
+Choroid thickening					কোরয়েড পুরু হওয়া
+Macular thickening					ম্যাকুলা পুরু হওয়া
+closed iniencephaly					বন্ধ ইনিয়েনসেফালি
+cochlear implant					ককলিয়ার ইমপ্লান্ট
+Cogwheel rigidity					কগহুইল পেশি-কাঠিন্য
+cold urticaria					ঠান্ডাজনিত আমবাত
+physical urticaria					বাহ্যিক কারণে আমবাত
+Common atrium					একক অলিন্দ (কমন অ্যাট্রিয়াম)
+common wart					সাধারণ আঁচিল
+Congenital onset					জন্ম থেকে শুরু
+Corneal degeneration					কর্নিয়ার ক্ষয়
+Corneal perforation					কর্নিয়া ছিদ্র হওয়া
+corneal ulcer					কর্নিয়ার ঘা (আলসার)
+corneal edema					কর্নিয়ায় পানি জমে ফোলা
+Crohn's disease					ক্রোনস রোগ
+Cross bite					দাঁতের পাটি আড়াআড়ি বসা (ক্রসবাইট)
+Curly eyelashes					কোঁকড়ানো চোখের পাপড়ি
+Curly hair					কোঁকড়ানো চুল
+cutaneous tuberculosis					ত্বকের যক্ষ্মা
+urogenital tuberculosis					মূত্র ও জননতন্ত্রের যক্ষ্মা
+Darier disease					ডারিয়ার রোগ
+decreased attention					মনোযোগ কমে যাওয়া
+Decreased DLCO					DLCO কমে যাওয়া
+Decreased fertility					প্রজনন ক্ষমতা কমে যাওয়া
+dedifferentiated chondrosarcoma					ডিডিফারেনশিয়েটেড কন্ড্রোসারকোমা
+demyelinating polyneuropathy					ডিমাইলিনেটিং পলিনিউরোপ্যাথি
+Developmental stagnation					বিকাশ থেমে যাওয়া
+Difficulty standing					দাঁড়াতে অসুবিধা
+Diaphragmatic weakness					ডায়াফ্রামের দুর্বলতা
+disseminated chorioretinitis					বিস্তৃত কোরিওরেটিনাইটিস
+duodenal obstruction					ডুওডেনামে বাধা
+duplication/inversion 15q11					15q11 ডুপ্লিকেশন/ইনভার্সন
+Elbow hypertrichosis					কনুইয়ে অতিরিক্ত লোম
+Elongated radius					লম্বা রেডিয়াস হাড়
+embryonic lethality					ভ্রূণ অবস্থায় মৃত্যু
+Emotional lability					আবেগের অস্থিরতা
+Single naris					একটি মাত্র নাসারন্ধ্র
+epidural abscess					এপিডুরাল ফোড়া
+erythema infectiosum					এরিথেমা ইনফেকশিওসাম (ফিফথ ডিজিজ)
+esophageal diverticulosis					খাদ্যনালির ডাইভার্টিকুলোসিস
+esophageal lipoma					খাদ্যনালির লিপোমা
+Esophageal varix					খাদ্যনালির ফোলা শিরা (ভ্যারিক্স)
+essential tremor					এসেনশিয়াল ট্রেমর (হাত কাঁপা)
+facial morphology					মুখের গঠন
+Facial wrinkling					মুখে বলিরেখা
+familial hypofibrinogenemia					পারিবারিক হাইপোফাইব্রিনোজেনেমিয়া
+familial polycythemia					পারিবারিক পলিসাইথেমিয়া
+female fertility					নারীর প্রজনন ক্ষমতা
+male fertility					পুরুষের প্রজনন ক্ষমতা
+infertility disorder					বন্ধ্যত্বজনিত ব্যাধি
+Fibrous crescent					তন্তুময় অর্ধচন্দ্র (কিডনিতে)
+Flared nostrils			फैले हुए नथुने		ছড়ানো নাসারন্ধ্র
+Nasal flaring					শ্বাসের সময় নাসারন্ধ্র ফোলা
+Nasal congestion					নাক বন্ধ থাকা
+foot fracture					পায়ের হাড় ভাঙা
+Foot pain					পায়ে ব্যথা
+foreign body					শরীরে বাইরের বস্তু ঢোকা
+FOXG1 disorder					FOXG1-সংক্রান্ত ব্যাধি
+Fragile nails					ভঙ্গুর নখ
+Fragile skin					ভঙ্গুর ত্বক
+Fragile teeth					ভঙ্গুর দাঁত
+Fragmented epiphyses					হাড়ের প্রান্ত (এপিফাইসিস) খণ্ডিত
+Frontal balding					মাথার সামনে টাক
+frozen shoulder					ফ্রোজেন শোল্ডার (কাঁধ জমে যাওয়া)
+Fructose intolerance					ফ্রুক্টোজ সহ্য না হওয়া
+fungal discitis					ছত্রাকজনিত ডিস্কের প্রদাহ
+G-292					G-292
+G6PD deficiency					G6PD-এর ঘাটতি
+Generalized edema					সারা শরীরে পানি জমে ফোলা
+Generalized hypertrichosis					সারা শরীরে অতিরিক্ত লোম
+Generalized ichthyosis					সারা শরীরে ইকথিওসিস (মাছের আঁশের মতো ত্বক)
+glandular papilloma					গ্রন্থির প্যাপিলোমা
+glandular tularemia					গ্রন্থির টুলারেমিয়া
+gonadal disorder					জননগ্রন্থির রোগ
+granuloma inguinale					গ্র্যানুলোমা ইনগুইনালে
+Hand clenching					হাত মুঠো করে রাখা
+Heart block					হার্ট ব্লক
+hematologic disorder					রক্তের রোগ
+hereditary amyloidosis					বংশগত অ্যামিলয়ডোসিস
+Hoarse cry					কর্কশ কান্না
+Hoarse voice					কর্কশ কণ্ঠ
+Honeycomb lung					মৌচাকের মতো ফুসফুস
+Hyaline membranes					হায়ালিন ঝিল্লি
+Immune dysregulation					রোগ প্রতিরোধ ব্যবস্থার নিয়ন্ত্রণে গোলমাল
+immunodeficiency 117					রোগ প্রতিরোধ ক্ষমতার ঘাটতি 117
+anus disorder					মলদ্বারের রোগ
+Posteriorly placed anus					পেছনের দিকে অবস্থিত মলদ্বার
+Ectopic anus					ভুল জায়গায় অবস্থিত মলদ্বার
+infantile diarrhea					শিশুদের ডায়রিয়া
+Infantile onset					শিশু অবস্থায় শুরু
+Juvenile onset					কৈশোরে শুরু
+Pediatric onset					শিশু বয়সে শুরু
+Insulin insensitivity					ইনসুলিনে সাড়া না দেওয়া
+Prolonged neonatal jaundice			नवजात का लंबे समय तक रहने वाला पीलिया		নবজাতকের দীর্ঘস্থায়ী জন্ডিস
+Intrahepatic cholestasis with episodic jaundice					থেকে থেকে জন্ডিসসহ যকৃতের ভেতরে পিত্ত আটকে যাওয়া
+internuclear ophthalmoplegia					ইন্টারনিউক্লিয়ার অফথ্যালমোপ্লেজিয়া
+Intestinal obstruction					অন্ত্রে বাধা
+intestinal impaction					অন্ত্রে মল আটকে যাওয়া
+Intractable diarrhea					সহজে না সারা ডায়রিয়া
+J wave					জে তরঙ্গ
+Membranous cataract					ঝিল্লিযুক্ত ছানি
+nuclear cataract					নিউক্লিয়ার ছানি
+Nuclear pulverulent cataract					নিউক্লিয়ার গুঁড়োর মতো ছানি
+Kawasaki disease					কাওয়াসাকি রোগ
+Lacrimation abnormality					চোখের পানি তৈরির অস্বাভাবিকতা
+larynx atresia					স্বরযন্ত্র বন্ধ থাকা (অ্যাট্রেসিয়া)
+Short lingual frenulum			जीभ के नीचे की छोटी झिल्ली		জিহ্বার নিচের পর্দা ছোট হওয়া
+liver failure					যকৃত অকার্যকর হওয়া
+Long ear					লম্বা কান
+Long eyebrows					লম্বা ভ্রু
+Long fingers					লম্বা আঙুল
+Long foot					লম্বা পায়ের পাতা
+Long neck					লম্বা ঘাড়
+Long nose					লম্বা নাক
+Long penis					লম্বা লিঙ্গ
+Long ulna					লম্বা আলনা হাড়
+Long uvula					লম্বা আলজিহ্বা
+Short uvula					ছোট আলজিহ্বা
+Longitudinal erythronychia					নখে লম্বালম্বি লাল দাগ
+Macular flecks					ম্যাকুলায় ছোট ছোট দাগ
+maculopapular eruption					ত্বকে সমতল ও উঁচু লাল ফুসকুড়ি
+Maternal hypertension					মায়ের উচ্চ রক্তচাপ
+mechanical strabismus					যান্ত্রিক কারণে ট্যারা চোখ
+mediastinal schwannoma					মিডিয়াস্টিনামের (বুকের মাঝের অংশ) শোয়ানোমা
+trigeminal schwannoma					ট্রাইজেমিনাল স্নায়ুর শোয়ানোমা
+meningococcal infection					মেনিনগোকক্কাস সংক্রমণ
+Menstrual disorder					মাসিকের সমস্যা
+milker's nodule					দুধ দোহনকারীর গুটি (মিল্কার্স নোডিউল)
+Monteggia's fracture					মন্টেজিয়া ফ্র্যাকচার (অগ্রবাহুর হাড় ভাঙা)
+mood disorder					মেজাজের ব্যাধি
+morphologic finding					গঠনগত পর্যবেক্ষণ
+movement disorder					নড়াচড়ার ব্যাধি
+Muscle flaccidity					পেশির শিথিলতা
+Muscle spasm					পেশিতে খিঁচ ধরা
+muscular atrophy					পেশি শুকিয়ে যাওয়া
+Narrow face					সরু মুখ
+Narrow foot					সরু পায়ের পাতা
+Narrow nail					সরু নখ
+Narrow nose					সরু নাক
+Narrow palate					সরু তালু
+Neurodevelopmental abnormality					স্নায়ুবিকাশের অস্বাভাবিকতা
+neurobehavioral manifestations					স্নায়ু ও আচরণগত লক্ষণ
+Night sweats					রাতে ঘাম হওয়া
+Nonproductive cough					শুকনো কাশি
+Nuchal rigidity					ঘাড় শক্ত হয়ে যাওয়া
+occular toxicity					চোখের বিষক্রিয়া
+ocular onchocerciasis					চোখের অনকোসারকায়াসিস (রিভার ব্লাইন্ডনেস)
+Oral aversion					মুখে খাবার নিতে অনীহা
+orofacial cleft					ঠোঁট বা তালু কাটা (ওরোফেশিয়াল ক্লেফট)
+osteitis fibrosa					অস্টাইটিস ফাইব্রোসা (হাড়ের রোগ)
+Osteopathia striata					অস্টিওপ্যাথিয়া স্ট্রায়াটা
+Otitis media					মধ্যকর্ণের প্রদাহ
+ovarian dysfunction					ডিম্বাশয়ের কার্যক্ষমতা ব্যাহত
+PAICS deficiency					PAICS-এর ঘাটতি
+Pancreatic atrophy					অগ্ন্যাশয় শুকিয়ে ছোট হওয়া
+Paradoxical respiration					উল্টো ধরনের শ্বাস (প্যারাডক্সিক্যাল)
+pemphigoid gestationis					পেমফিগয়েড জেস্টেশনিস (গর্ভাবস্থার ফোসকা রোগ)
+Periarticular calcification					জোড়ের চারপাশে ক্যালসিয়াম জমা
+pernicious anemia					পারনিসিয়াস অ্যানিমিয়া (ভিটামিন B12-এর ঘাটতিজনিত রক্তাল্পতা)
+Persistent cloaca					পারসিস্টেন্ট ক্লোয়াকা (মলদ্বার ও মূত্রপথ একত্র থাকা)
+Pilonidal abscess					পাইলোনাইডাল ফোড়া
+pituitary dwarfism					পিটুইটারিজনিত খর্বতা
+pleural empyema					প্লুরাল এম্পাইমা (ফুসফুসের আবরণে পুঁজ)
+pleural tuberculosis					ফুসফুসের আবরণের (প্লুরা) যক্ষ্মা
+polyarticular arthritis					বহু অস্থিসন্ধির প্রদাহ
+polysyndactyly 4					পলিসিনড্যাকটিলি 4 (জোড়া ও অতিরিক্ত আঙুল)
+precocious puberty					সময়ের আগে বয়ঃসন্ধি
+Prominent eyelashes					ঘন ও স্পষ্ট চোখের পাপড়ি
+Prominent nipples					উঁচু স্তনবৃন্ত
+Protuberant abdomen					উঁচু হয়ে থাকা পেট
+pseudomyxoma peritonei					সিউডোমিক্সোমা পেরিটোনাই
+pseudotumor cerebri					সিউডোটিউমার সেরিব্রি (মাথার ভেতরে চাপ বৃদ্ধি)
+Pugilistic facies					মুষ্টিযোদ্ধার মতো মুখাবয়ব
+Pulmonary infiltrates					ফুসফুসে ছায়া (ইনফিলট্রেট)
+radiation pneumonitis					বিকিরণজনিত ফুসফুসের প্রদাহ
+rectosigmoid carcinoma					রেক্টোসিগময়েড কার্সিনোমা (মলাশয়ের ক্যান্সার)
+Recurrent long bone fractures			लंबी हड्डियों का बार-बार टूटना		বারবার লম্বা হাড় ভাঙা
+Increased susceptibility to fractures					সহজে হাড় ভাঙার প্রবণতা
+Painless fractures due to injury					আঘাতে ব্যথাহীন হাড় ভাঙা
+Recurrent myoglobinuria					বারবার মায়োগ্লোবিনুরিয়া (প্রস্রাবে পেশির প্রোটিন)
+Myoglobinuria					মায়োগ্লোবিনুরিয়া (প্রস্রাবে পেশির প্রোটিন)
+reflex epilepsy					রিফ্লেক্স মৃগী
+relapsing polychondritis					রিল্যাপ্সিং পলিকন্ড্রাইটিস (তরুণাস্থির বারবার প্রদাহ)
+respiratory toxicity					শ্বাসতন্ত্রের বিষক্রিয়া
+Restrictive behavior					সীমাবদ্ধ ও পুনরাবৃত্ত আচরণ
+retinal degeneration					রেটিনার ক্ষয়
+Retinal perforation					রেটিনায় ছিদ্র
+Scanning speech					থেমে থেমে ভাঙা ভাঙা কথা
+Scissor gait					কাঁচির মতো পা আড়াআড়ি করে হাঁটা
+scrotum melanoma					অণ্ডথলির মেলানোমা
+Secondary amenorrhea					সেকেন্ডারি অ্যামেনোরিয়া (মাসিক বন্ধ হয়ে যাওয়া)
+secondary carcinoma					সেকেন্ডারি কার্সিনোমা (ছড়িয়ে পড়া ক্যান্সার)
+Septate vagina					পর্দা দিয়ে বিভক্ত যোনি
+Shallow orbits					অগভীর অক্ষিকোটর
+Short chin					ছোট চিবুক
+Short ear					ছোট কান
+Short finger					ছোট আঙুল
+Short nail					ছোট নখ
+Short ribs					ছোট পাঁজর
+Short tibia					ছোট টিবিয়া হাড়
+skeletal age					হাড়ের বয়স
+skeletal tuberculosis					হাড়ের যক্ষ্মা
+Skin nodule					ত্বকে গুটি
+Slender build					পাতলা গড়ন
+spinal chordoma					মেরুদণ্ডের কর্ডোমা
+spinal stenosis					মেরুদণ্ডের নালি সরু হওয়া
+Splayed epiphyses					হাড়ের প্রান্ত (এপিফাইসিস) ছড়ানো
+Square face					চৌকো মুখ
+Stiff elbow					শক্ত কনুই
+Stiff skin					শক্ত ত্বক
+stomach rupture					পাকস্থলী ফেটে যাওয়া
+Subcutaneous hemorrhage					ত্বকের নিচে রক্তপাত
+subphrenic abscess					ডায়াফ্রামের নিচে ফোড়া
+superficial mycosis					ত্বকের উপরিভাগের ছত্রাক সংক্রমণ
+Supernumerary vertebrae					অতিরিক্ত কশেরুকা
+suppurative thyroiditis			मवाद वाली थायरॉइड की सूजन		পুঁজযুক্ত থাইরয়েডের প্রদাহ
+suppurative uveitis					পুঁজযুক্ত ইউভিয়াইটিস
+surgical shock					অস্ত্রোপচারজনিত শক
+tabes dorsalis					টেবিস ডরসালিস (সিফিলিসে সুষুম্নাকাণ্ডের ক্ষয়)
+Tall stature					লম্বা গড়ন
+Target cells					টার্গেট কোষ
+teeth, supernumerary					অতিরিক্ত দাঁত
+Temporal bossing					কপালের দুই পাশ উঁচু হওয়া
+Tendon rupture					টেন্ডন ছিঁড়ে যাওয়া
+Testicular torsion					অণ্ডকোষ পেঁচিয়ে যাওয়া
+Thickened ears					মোটা কান
+Thickened helices					কানের মোটা কিনারা
+Thickened ribs					মোটা পাঁজর
+trachea carcinoma					শ্বাসনালির কার্সিনোমা
+trachea sarcoma					শ্বাসনালির সারকোমা
+Tuberculosis, Bovine					গবাদি পশুর যক্ষ্মা
+tuberculous oophoritis					যক্ষ্মাজনিত ডিম্বাশয়ের প্রদাহ
+Fingernail dysplasia					আঙুলের নখের অস্বাভাবিক গঠন
+uterine hyperstimulation					জরায়ুর অতিরিক্ত সংকোচন
+variegate porphyria					ভ্যারিগেট পোরফাইরিয়া
+Visual loss					দৃষ্টিশক্তি হারানো
+visuospatial impairment					দৃষ্টি ও স্থানিক বোধের সমস্যা
+Whistling appearance					শিস দেওয়ার মতো মুখ
+Widow's peak					কপালে V আকৃতির চুলের রেখা (উইডোজ পিক)
+Cat cry					বিড়ালের মতো কান্না
+Acne					ব্রণ
+Bronchoconstriction					শ্বাসনালি সংকুচিত হওয়া
+choriocarcinoma					কোরিওকার্সিনোমা
+cystitis					মূত্রথলির প্রদাহ
+deafness					বধিরতা
+gingivitis					মাড়ির প্রদাহ
+hematoma					রক্ত জমাট বাঁধা (হেমাটোমা)
+Hemorrhoids					অর্শ (পাইলস)
+Hypoesthesia					স্পর্শ অনুভূতি কমে যাওয়া
+Hypouricemia					রক্তে ইউরিক অ্যাসিড কম
+Meningioma					মেনিনজিওমা
+Myocarditis					হৃৎপেশির প্রদাহ (মায়োকার্ডাইটিস)
+Neurodegeneration					স্নায়ুকোষের ক্ষয়
+Oliguria					প্রস্রাব কম হওয়া
+Overgrowth					অতিবৃদ্ধি
+Pallor					ফ্যাকাশে ভাব
+Paronychia					নখের চারপাশে সংক্রমণ
+Plethora					মুখ বা ত্বক লালচে হওয়া
+polycythemia					পলিসাইথেমিয়া (লোহিত রক্তকণিকা বেশি)
+Polydipsia					অতিরিক্ত পিপাসা
+Polyuria					বেশি পরিমাণে প্রস্রাব
+Recurrent					বারবার হয়
+contraception					গর্ভনিরোধ
+Truncal obesity					দেহের মাঝখানে স্থূলতা
+Childhood-onset truncal obesity					শৈশবে শুরু হওয়া দেহের মাঝখানের স্থূলতা
+Neonatal hypoglycemia					নবজাতকের রক্তে শর্করা কমে যাওয়া
+Neonatal sepsis					নবজাতকের সেপসিস
+neonatal severe primary hyperparathyroidism					নবজাতকের গুরুতর প্রাইমারি হাইপারপ্যারাথাইরয়েডিজম
+neonatal-onset developmental and epileptic encephalopathy					নবজাতক অবস্থায় শুরু বিকাশগত ও মৃগীজনিত এনসেফালোপ্যাথি
+Neonatal omphalitis					নবজাতকের নাভির সংক্রমণ
+Neonatal short-trunk short stature			नवजात में छोटे धड़ के साथ छोटा कद		নবজাতকের ছোট ধড়সহ খর্বাকৃতি
+Neonatal intestinal obstruction					নবজাতকের অন্ত্রে বাধা
+periodic paralysis					পর্যায়ক্রমিক পক্ষাঘাত
+infantile-onset ascending hereditary spastic paralysis					শিশুকালে শুরু ঊর্ধ্বগামী বংশগত স্পাস্টিক পক্ষাঘাত
+central nervous system cyst					কেন্দ্রীয় স্নায়ুতন্ত্রের সিস্ট
+Cyst of the ductus choledochus					সাধারণ পিত্তনালির সিস্ট
+Genital ulcers					জননাঙ্গে ঘা
+Ileal ulcer					ইলিয়ামের (ক্ষুদ্রান্ত্রের শেষ অংশ) আলসার
+gastric ulcer					পাকস্থলীর আলসার
+duodenal ulcer					ডুওডেনামের আলসার
+Limited ankle dorsiflexion					গোড়ালি উপরের দিকে বাঁকানো সীমিত
+high altitude pulmonary edema					উচ্চতাজনিত ফুসফুসে পানি জমা
+localized superficial swelling, mass, or lump					ত্বকের কাছে সীমিত ফোলা বা পিণ্ড
+Diffuse axonal swelling					অ্যাক্সনের ব্যাপক ফোলা
+colorectal cancer, susceptibility to, 10					কোলোরেক্টাল ক্যান্সারের ঝুঁকি, 10
+colorectal cancer, susceptibility to, 12					কোলোরেক্টাল ক্যান্সারের ঝুঁকি, 12
+diabetes mellitus type 2 associated cataract					টাইপ 2 ডায়াবেটিসজনিত ছানি
+Multiple eyelid beaded papules					চোখের পাতার কিনারায় পুঁতির মতো দানা
+Hypoplasia of eyelid					চোখের পাতার অপূর্ণ বিকাশ
+Hooded upper eyelid					ভাঁজে ঢাকা উপরের চোখের পাতা
+congenital eyelid retraction					জন্ম থেকে চোখের পাতা টানা থাকা
+Interrupted pituitary stalk					পিটুইটারি বৃন্তে বিচ্ছেদ
+linear and whorled nevoid hypermelanosis			रेखीय और भँवरदार नेवॉइड हाइपरमेलानोसिस		
+Amyloid deposition in the vitreous humor			आँख के विट्रियस जेल में एमाइलॉयड जमाव		চোখের ভিট্রিয়াস জেলে অ্যামিলয়েড জমা
+Anterior scalloping of vertebral bodies			कशेरुकाओं के अगले किनारे का घुमावदार कटाव		কশেরুকার সামনের কিনারায় ঢেউয়ের মতো ক্ষয়
+Aplasia of the eccrine sweat glands			एक्राइन पसीना ग्रंथियों का न बनना		
+Aplasia of the phalanges of the hand			हाथ की उंगलियों की हड्डियों का न बनना		হাতের আঙুলের হাড় তৈরি না হওয়া
+Agenesis of molar			दाढ़ का न बनना		
+Barber-Say syndrome			बार्बर-से सिंड्रोम		
+Bilateral wrist flexion contracture			दोनों कलाइयों का मुड़ी स्थिति में जकड़ना		
+Bilobed right lung			दो खंडों वाला दाहिना फेफड़ा		
+Breath-holding spell			साँस रोक लेने का दौरा		শ্বাস আটকে রাখার আক্রমণ
+Butterfly vertebral arch			तितली के आकार का कशेरुका चाप		প্রজাপতি আকৃতির কশেরুকা খিলান
+Bullet-shaped phalanges of the hand			हाथ की उंगलियों की गोली के आकार की हड्डियाँ		
+CHD7-related CHARGE syndrome			CHD7-संबंधित CHARGE सिंड्रोम		
+Calf muscle pseudohypertrophy			पिंडली की मांसपेशी का झूठा बढ़ाव		পায়ের গুলের পেশি মিথ্যা বড় দেখানো
+Central vertebral hypoplasia			कशेरुका के मध्य भाग का अल्पविकास		
+Cervical intraepithelial neoplasia			गर्भाशय ग्रीवा का इंट्राएपिथेलियल नियोप्लासिया (कैंसर-पूर्व बदलाव)		
+Decerebrate rigidity			डेसेरेब्रेट अकड़न		
+Deep cerebral white matter hyperintensities			MRI में मस्तिष्क के गहरे सफेद पदार्थ में चमकीले धब्बे		
+Decreased unswitched memory B cell proportion			अनस्विच्ड मेमोरी बी कोशिकाओं का अनुपात कम		
+Decreased natural killer cell-induced killing of target cells			नैचुरल किलर कोशिकाओं की लक्ष्य कोशिकाओं को मारने की क्षमता कम		ন্যাচারাল কিলার কোষের লক্ষ্য কোষ মারার ক্ষমতা কম
+Delayed ability to crawl			घुटनों के बल चलना देर से सीखना		
+Delayed distal femoral epiphyseal ossification			जांघ की हड्डी के निचले सिरे में हड्डी देर से बनना		
+Delayed umbilical cord separation			गर्भनाल का देर से गिरना		
+Diffuse nuclear cataract			फैला हुआ न्यूक्लियर मोतियाबिंद		
+Disc-like vertebral bodies			डिस्क जैसी चपटी कशेरुकाएँ		
+Down-sloping shoulders			नीचे की ओर झुके कंधे		
+Downbeat nystagmus			डाउनबीट निस्टैग्मस (आँखों का नीचे की ओर झटकना)		ডাউনবিট নিস্টাগমাস (চোখ নিচের দিকে ঝাঁকি দেওয়া)
+Upbeat nystagmus			अपबीट निस्टैग्मस (आँखों का ऊपर की ओर झटकना)		আপবিট নিস্টাগমাস (চোখ উপরের দিকে ঝাঁকি দেওয়া)
+Vertical nystagmus			वर्टिकल निस्टैग्मस (आँखों का ऊपर-नीचे झटकना)		
+Epilepsia partialis continua			एपिलेप्सिया पार्शियलिस कॉन्टिन्यूआ (लगातार आंशिक दौरे)		এপিলেপসিয়া পার্শিয়ালিস কন্টিনুয়া (একটানা আংশিক খিঁচুনি)
+Episodic ammonia intoxication			रुक-रुक कर अमोनिया की विषाक्तता		
+Eruptive xanthomas			अचानक निकलने वाले पीले दाने (ज़ैंथोमा)		হঠাৎ ওঠা হলদে দানা (জ্যান্থোমা)
+Erythematous oral mucosa			मुँह के अंदर की लाल झिल्ली		
+Exaggerated cupid's bow			ऊपरी होंठ का बहुत उभरा धनुषाकार किनारा		
+Exaggerated median tongue furrow			जीभ के बीच की गहरी धारी		জিহ্বার মাঝখানে গভীর খাঁজ
+Extension of hair growth on temples to lateral eyebrow			कनपटी के बालों का भौंह तक फैलना		
+Focal retinal arteriolar constriction			रेटिना की छोटी धमनियों का जगह-जगह सिकुड़ना		
+Focal substantia nigra T2 hyperintensity			MRI (T2) में सब्स्टैंशिया नाइग्रा में चमकीला धब्बा		
+Frog-leg posture			मेंढक जैसी पैरों की मुद्रा		ব্যাঙের মতো পায়ের ভঙ্গি
+Fusion of the cerebellar hemispheres			सेरिबेलम के दोनों गोलार्धों का जुड़ना		
+Hair shafts flattened at irregular intervals and twisted through 180 degrees about their axes			बीच-बीच में चपटे और 180 डिग्री मुड़े हुए बाल		
+Hypoplasia of the olfactory bulb			मस्तिष्क के गंध वाले भाग (ओल्फैक्टरी बल्ब) का अल्पविकास		
+Hypoplastic cervical vertebrae			गर्दन की अल्पविकसित कशेरुकाएँ		
+Iliac horns			कूल्हे की हड्डी पर सींग जैसे उभार		
+Impaired clot retraction			खून के थक्के का ठीक से न सिकुड़ना		
+Impaired oropharyngeal swallow response			गले की निगलने की प्रतिक्रिया कमजोर होना		গলায় গেলার প্রতিক্রিয়া দুর্বল
+Impaired pursuit initiation and maintenance			आँखों से चलती वस्तु का पीछा करने में कठिनाई		চলমান জিনিস চোখ দিয়ে অনুসরণে অসুবিধা
+Impaired vibratory sensation			कंपन का एहसास कम होना		
+Impaired tandem gait			एक सीध में कदम रखकर चलने में कठिनाई		
+Increased facial adipose tissue			चेहरे पर अधिक चर्बी		
+Increased neuronal autofluorescent lipopigment			न्यूरॉन में स्वतः चमकने वाले लिपोपिगमेंट की अधिकता		
+Increased skull ossification			खोपड़ी में अधिक हड्डी बनना		
+Increased susceptibility to spontaneous sister chromatid exchange			सिस्टर क्रोमैटिड के अपने आप अदल-बदल की अधिक प्रवृत्ति		সিস্টার ক্রোমাটিড আপনা-আপনি অদলবদলের বেশি প্রবণতা
+Infra-orbital fold			आँख के नीचे की सिलवट		
+Isosexual precocious puberty			समय से पहले यौवन (समान लिंग के अनुरूप)		
+Juvenile epithelial corneal dystrophy			किशोर एपिथेलियल कॉर्निया डिस्ट्रॉफी		কিশোর বয়সের এপিথেলিয়াল কর্নিয়াল ডিস্ট্রোফি
+Low-grade fever			हल्का बुखार		হালকা জ্বর
+Lumbar hemivertebrae			कमर की आधी बनी कशेरुकाएँ		
+Marked delay in bone age			हड्डियों की आयु में बहुत देरी		হাড়ের বয়স অনেক পিছিয়ে থাকা
+Moderate postnatal growth retardation			जन्म के बाद विकास में मध्यम कमी		
+Muscle fiber tubular inclusions			मांसपेशी तंतुओं में नलिकाकार समावेश		
+Myocardial late gadolinium enhancement			हृदय MRI में गैडोलीनियम का देर तक चमकना		
+Nager acrofacial dysostosis			नेगर एक्रोफेशियल डाइसोस्टोसिस		
+Narrow vertebral interpedicular distance			कशेरुका के पेडिकल के बीच कम दूरी		
+Neutrophil nuclear clefts			न्यूट्रोफिल के केंद्रक में दरारें		
+Nummular pigmentation of the retina			रेटिना में सिक्के जैसे गोल धब्बे		রেটিনায় মুদ্রার মতো গোল দাগ
+Osteoporosis of vertebrae			कशेरुकाओं का ऑस्टियोपोरोसिस (कमजोर हड्डी)		কশেরুকার অস্টিওপোরোসিস (দুর্বল হাড়)
+Ovoid vertebral bodies			अंडाकार कशेरुकाएँ		ডিম্বাকৃতি কশেরুকা
+Partial fusion of carpals			कलाई की हड्डियों का आंशिक जुड़ाव		
+Patchy distortion of vertebrae			कशेरुकाओं की जगह-जगह विकृति		কশেরুকার জায়গায় জায়গায় বিকৃতি
+Pectus excavatum of inferior sternum			छाती की हड्डी के निचले भाग का धँसना		
+Percussion-induced rapid rolling muscle contractions			थपथपाने पर मांसपेशी में तेज़ लहरदार सिकुड़न		
+Poirier-Bienvenu neurodevelopmental syndrome			पोइरियर-बिएनवेनू न्यूरोडेवलपमेंटल सिंड्रोम		
+Preauricular hair displacement			कान के आगे के बालों का खिसका होना		
+Preauricular skin furrow			कान के आगे त्वचा की धारी		
+Prominent nasal septum			नाक का उभरा हुआ पर्दा		
+Short nasal septum			नाक का छोटा पर्दा		
+Thick nasal septum			नाक का मोटा पर्दा		
+Proximal upper limb amyotrophy			कंधे और ऊपरी बाँह की मांसपेशियों का क्षय		
+Quadricuspid aortic valve			चार पत्तियों वाला महाधमनी वाल्व		
+Reduced hematocrit			हेमाटोक्रिट कम होना		
+Reduced maximal inspiratory pressure			साँस खींचने की अधिकतम ताकत कम होना		
+Reduced subcutaneous adipose tissue			त्वचा के नीचे चर्बी कम होना		
+Renal phosphate wasting			गुर्दे से फॉस्फेट का निकल जाना		
+Renal salt wasting			गुर्दे से नमक का निकल जाना		
+Repeated implantation failure			गर्भाशय में भ्रूण का बार-बार न टिकना		
+Repetitive compulsive behavior			दोहराव वाला बाध्यकारी व्यवहार		বারবার বাধ্যতামূলক আচরণ
+Rhegmatogenous retinal detachment			छेद के कारण रेटिना का अलग होना		
+STAT3 gain of function			STAT3 की अधिक सक्रियता		STAT3-এর অতিরিক্ত সক্রিয়তা
+Saccadic smooth pursuit interruptions			चलती वस्तु देखते समय आँखों का झटके से रुकना		
+Second metatarsal posteriorly placed			पैर की दूसरी मेटाटार्सल हड्डी का पीछे होना		
+Serrated intestinal polyps			आंत के दाँतेदार पॉलिप		
+Severe receptive language delay			भाषा समझने में गंभीर देरी		ভাষা বোঝায় গুরুতর দেরি
+Receptive language delay			भाषा समझने में देरी		
+Severe recurrent varicella			बार-बार गंभीर चेचक (चिकनपॉक्स)		
+Severe temper tantrums			गुस्से के गंभीर दौरे		তীব্র রাগের আক্রমণ
+Slit-like lateral ventricle			मस्तिष्क का दरार जैसा संकरा पार्श्व वेंट्रिकल		
+Small cervical vertebral bodies			गर्दन की छोटी कशेरुकाएँ		
+Soft, doughy skin			नरम, गुँथे आटे जैसी त्वचा		
+Sparse lower eyelashes			निचली पलक के कम बाल		
+Spontaneous neonatal pneumothorax			नवजात में अपने आप न्यूमोथोरैक्स (फेफड़े के बाहर हवा)		
+Stratum basale cleavage			त्वचा की सबसे निचली परत का अलग होना		
+Subepithelial corneal opacities			कॉर्निया की ऊपरी परत के नीचे धुंधलापन		
+Sudden episodic apnea			अचानक साँस रुकने के दौरे		হঠাৎ শ্বাস বন্ধ হওয়ার আক্রমণ
+Sunken fontanelle			शिशु के सिर का धँसा हुआ तालू (फॉन्टेनेल)		শিশুর মাথার চাঁদি (ফন্টানেল) বসে যাওয়া
+Supernumerary vertebral ossification centers			कशेरुकाओं में हड्डी बनने के अतिरिक्त केंद्र		কশেরুকায় হাড় তৈরির অতিরিক্ত কেন্দ্র
+Thickened aortic valve cusp			महाधमनी वाल्व की मोटी पत्ती		
+Thin bony cortex			हड्डी की पतली बाहरी परत		
+Trapezoidal vertebral body			समलंब आकार की कशेरुका		
+Type II pneumocyte hyperplasia			टाइप II न्यूमोसाइट हाइपरप्लासिया		
+Undetectable light-adapted electroretinogram			प्रकाश-अनुकूल इलेक्ट्रोरेटिनोग्राम में कोई संकेत न मिलना		
+Undetectable electroretinogram			इलेक्ट्रोरेटिनोग्राम में कोई संकेत न मिलना		ইলেকট্রোরেটিনোগ্রামে কোনো সংকেত না পাওয়া
+Undetectable pattern electroretinogram			पैटर्न इलेक्ट्रोरेटिनोग्राम में कोई संकेत न मिलना		
+Undetectable visual evoked potentials			दृश्य उत्प्रेरित विभव में कोई संकेत न मिलना		
+Unossified vertebral bodies			कशेरुकाओं में हड्डी न बनना		
+Upper motor neuron dysfunction			ऊपरी मोटर न्यूरॉन की गड़बड़ी		
+Vertebral compression fracture			कशेरुका का दबकर टूटना		
+Multiple small vertebral fractures			कशेरुकाओं के कई छोटे फ्रैक्चर		কশেরুকায় একাধিক ছোট ভাঙন
+Vertical supranuclear gaze palsy			ऊपर-नीचे देखने की क्षमता का लकवा (सुप्रान्यूक्लियर)		
+Widely patent fontanelles and sutures			खोपड़ी के जोड़ों और तालू का चौड़ा खुला रहना		মাথার চাঁদি ও খুলির জোড় চওড়া খোলা থাকা
+Widely patent sagittal suture			खोपड़ी के सैजिटल जोड़ का चौड़ा खुला रहना		খুলির স্যাজিটাল জোড় চওড়া খোলা থাকা
+Metopic suture patent to nasal root			माथे का जोड़ (मेटोपिक) नाक की जड़ तक खुला रहना		
+Widened metacarpal shaft			हथेली की हड्डी का चौड़ा मध्य भाग		
+X-linked intellectual disability, Vitale type			एक्स-लिंक्ड बौद्धिक अक्षमता, विटाले प्रकार		
+appendix lymphoma			अपेंडिक्स का लिम्फोमा		
+associative visual agnosia			एसोसिएटिव दृश्य एग्नोसिया (देखकर न पहचान पाना)		
+autosomal dominant compelling helio-ophthalmic outburst syndrome			ACHOO सिंड्रोम (तेज़ रोशनी में छींक आना)		ACHOO সিন্ড্রোম (উজ্জ্বল আলোয় হাঁচি আসা)
+binge eating disorder			बिंज ईटिंग विकार (बेकाबू होकर ज़्यादा खाना)		
+bird headed-dwarfism, Montreal type			बर्ड-हेडेड बौनापन, मॉन्ट्रियल प्रकार		
+bovine respiratory disease complex			मवेशियों का श्वसन रोग समूह		
+cardioverter defibrillator			कार्डियोवर्टर डिफिब्रिलेटर		
+central cloudy dystrophy of François			फ्रांस्वा की सेंट्रल क्लाउडी कॉर्निया डिस्ट्रॉफी		
+cocaine intoxication			कोकीन का नशा/विषाक्तता		
+congenital vertebral-cardiac-renal anomalies syndrome			जन्मजात कशेरुका-हृदय-गुर्दा विकृति सिंड्रोम		
+epidemic louse-borne typhus			जूँ से फैलने वाला महामारी टाइफस		উকুনবাহিত মহামারি টাইফাস
+louse-borne relapsing fever			जूँ से फैलने वाला बार-बार का बुखार		
+relapsing fever			बार-बार लौटने वाला बुखार		
+eye accommodation disease			आँख की फोकस करने की क्षमता का रोग		
+gelatinous drop-like corneal dystrophy			जिलेटिनस ड्रॉप-लाइक कॉर्निया डिस्ट्रॉफी		জেলাটিনাস ড্রপ-লাইক কর্নিয়াল ডিস্ট্রোফি
+hemoglobinopathy Toms River			हीमोग्लोबिनोपैथी टॉम्स रिवर		হিমোগ্লোবিনোপ্যাথি টমস রিভার
+hypertrichosis of eyelid			पलक पर अत्यधिक बाल		
+jejunal neuroendocrine tumor G1			जेजुनम (छोटी आंत) का न्यूरोएंडोक्राइन ट्यूमर G1		
+imperforate oropharynx-costo vetebral anomalies syndrome			बंद ओरोफैरिंक्स-पसली-कशेरुका विकृति सिंड्रोम		
+intestinal obstruction in the newborn due to guanylate cyclase 2C deficiency			गुआनिलेट साइक्लेज़ 2C की कमी से नवजात में आंत की रुकावट		
+inverse Marcus-Gunn phenomenon			उल्टी मार्कस-गन घटना (जबड़ा हिलाने पर पलक झुकना)		
+labor and delivery complications			प्रसव की जटिलताएँ		
+lethal chondrodysplasia, Seller type			घातक कॉन्ड्रोडिसप्लासिया, सेलर प्रकार		
+lower extremity fracture			पैर की हड्डी टूटना		
+malignant renovascular hypertension			गुर्दे की धमनी के कारण घातक उच्च रक्तचाप		
+masculinization of female, CTCAE			महिला में पुरुष जैसे लक्षण आना (CTCAE)		
+non-acquired pituitary hormone deficiency			जन्मजात पीयूष ग्रंथि हार्मोन की कमी		
+ocular posterior capsular rupture			आँख के लेंस की पिछली झिल्ली का फटना		চোখের লেন্সের পেছনের আবরণ ছিঁড়ে যাওয়া
+orotic aciduria			ऑरोटिक एसिड्यूरिया (पेशाब में ऑरोटिक अम्ल)		
+otitis media with effusion			मध्य कान में द्रव भरना (ओटाइटिस मीडिया)		মধ্যকর্ণে তরল জমা (ওটাইটিস মিডিয়া)
+perichondritis of auricle			बाहरी कान की उपास्थि की झिल्ली की सूजन		
+primary effusion lymphoma			प्राइमरी इफ्यूज़न लिम्फोमा		
+prenatal benign hypophosphatasia			जन्म-पूर्व सौम्य हाइपोफॉस्फेटेसिया		
+pulmonary vascular congestion			फेफड़ों की रक्त वाहिकाओं में खून जमा होना		
+radical prostatectomy			रैडिकल प्रोस्टेटेक्टॉमी (प्रोस्टेट निकालने का ऑपरेशन)		
+scrotal hemangioma			अंडकोश की थैली का हेमांजियोमा		
+senior-loken syndrome 3			सीनियर-लोकेन सिंड्रोम 3		
+spermatogenic failure, X-linked, 3			शुक्राणु बनने की विफलता, एक्स-लिंक्ड, 3		
+sweet syndrome			स्वीट सिंड्रोम		
+chilblain lupus 1			चिलब्लेन ल्यूपस 1		
+chilblain lupus 2			चिलब्लेन ल्यूपस 2		
+Avascular necrosis of the capital femoral epiphysis			जांघ की हड्डी के ऊपरी सिरे में रक्त रुकने से ऊतक की मृत्यु		রক্তের অভাবে ঊরুর হাড়ের উপরের প্রান্তের মৃত্যু
+Hypoplasia of the capital femoral epiphysis			जांघ की हड्डी के ऊपरी सिरे का अल्पविकास		ঊরুর হাড়ের উপরের প্রান্তের অপূর্ণ বিকাশ
+Baraitser-Winter cerebrofrontofacial syndrome			बैराइटसर-विंटर सेरेब्रोफ्रंटोफेशियल सिंड्रोम		বারাইটসার-উইন্টার সেরিব্রোফ্রন্টোফেশিয়াল সিন্ড্রোম
+Compton-North congenital myopathy			कॉम्पटन-नॉर्थ जन्मजात मायोपैथी		
+Cerebellar hemisphere hypoplasia			सेरिबेलम के गोलार्ध का अल्पविकास		
+Complex febrile seizure			बुखार में जटिल दौरा		
+Cranio-cervical dystonia with laryngeal and upper-limb involvement			स्वरयंत्र और बाँहों को भी प्रभावित करने वाला सिर-गर्दन का डिस्टोनिया		স্বরযন্ত্র ও বাহুসহ মাথা-ঘাড়ের ডিস্টোনিয়া
+Crumpled long bones			मुड़ी-तुड़ी लंबी हड्डियाँ		কোঁচকানো লম্বা হাড়
+Delayed early-childhood social milestone development			बचपन के सामाजिक विकास के पड़ाव देर से आना		
+Depressed glabella			भौंहों के बीच का धँसा भाग		
+Depressed nasal ridge			धँसी हुई नाक		বসে যাওয়া নাক
+Convex nasal ridge			उभरी हुई नाक		
+Disproportionate short-trunk short stature			असंतुलित छोटे धड़ के साथ छोटा कद		অসম ছোট ধড়সহ খর্বাকৃতি
+Double outlet right ventricle with doubly committed ventricular septal defect without pulmonary stenosis			डबल आउटलेट राइट वेंट्रिकल, दोनों धमनियों से जुड़े हृदय के छेद के साथ, फुफ्फुसीय संकुचन के बिना		
+Episodic flaccid weakness			रुक-रुक कर ढीली कमजोरी		
+Focal T2 hyperintense thalamic lesion			MRI (T2) में थैलेमस में चमकीला धब्बा		
+Focal white matter lesions			मस्तिष्क के सफेद पदार्थ में जगह-जगह घाव		
+Fasting hyperinsulinemia			खाली पेट इंसुलिन की अधिकता		
+Fasting hypoglycemia			खाली पेट रक्त शर्करा कम होना		
+Impaired thromboxane A2 agonist-induced platelet aggregation			थ्रोम्बोक्सेन A2 से प्लेटलेट का कम जुड़ना		
+Ivory epiphyses of the phalanges of the hand			हाथ की उंगलियों की हड्डियों के अत्यधिक घने सिरे		
+Small epiphyses of the phalanges of the hand			हाथ की उंगलियों की हड्डियों के छोटे सिरे		হাতের আঙুলের হাড়ের ছোট প্রান্ত
+Large knee			बड़ा घुटना		
+Lower limb undergrowth			पैरों का कम विकास		পায়ের কম বৃদ্ধি
+Macular geographic atrophy			मैक्युला का नक्शे जैसा क्षय		ম্যাকুলার মানচিত্রের মতো ক্ষয়
+Mildly reduced left ventricular ejection fraction			हृदय की पंप करने की क्षमता हल्की कम		
+Multiple unerupted teeth			कई दांत न निकलना		
+Narrow greater sciatic notch			संकरा ग्रेटर साइटिक नॉच (कूल्हे की हड्डी)		
+Neurofibrillary tangles			न्यूरोफाइब्रिलरी टैंगल (मस्तिष्क कोशिकाओं में प्रोटीन के गुच्छे)		
+Notched T wave			ECG में खाँचेदार टी-तरंग		
+Obtuse angle of mandible			निचले जबड़े का चौड़ा कोण		
+Oral mucosal blisters			मुँह के छाले		
+Oral-pharyngeal dysphagia			मुँह-गले के स्तर पर निगलने में कठिनाई		
+Ovarian Sertoli-Leydig Cell Tumor			अंडाशय का सर्टोली-लेडिग कोशिका ट्यूमर		
+Sertoli-Leydig cell tumor			सर्टोली-लेडिग कोशिका ट्यूमर		
+malignant Sertoli-Leydig cell tumor			घातक सर्टोली-लेडिग कोशिका ट्यूमर		
+Premature atrial contractions			हृदय के आलिंद की समय से पहले धड़कन		
+Premature ventricular contraction			हृदय के निलय की समय से पहले धड़कन		
+Persistent falcine venous sinus			बना रह गया फैल्साइन शिरा साइनस		
+Recurrent coughing spasms			बार-बार खांसी के दौरे		
+Recurrent subcortical infarcts			मस्तिष्क की गहराई में बार-बार छोटे स्ट्रोक		
+Retinal vascular tortuosity			रेटिना की रक्त वाहिकाओं का टेढ़ा-मेढ़ा होना		
+Severely increased total eosinophil count			इओसिनोफिल की संख्या बहुत अधिक		
+Shoulder flexion contracture			कंधे का मुड़ी स्थिति में जकड़ना		
+Sleepy facial expression			उनींदा चेहरा		ঘুমঘুম মুখের ভাব
+Stereotypical hand wringing			बार-बार हाथ मलना		
+Superior Vena Cava Syndrome			सुपीरियर वेना कावा सिंड्रोम		
+Superior cerebellar dysplasia			सेरिबेलम के ऊपरी भाग का असामान्य विकास		
+Superior rectus atrophy			आँख की ऊपरी मांसपेशी (सुपीरियर रेक्टस) का क्षय		
+Underfolded superior helices			कान के ऊपरी किनारे का कम मुड़ा होना		
+Systolic heart murmur			सिस्टोलिक हृदय मर्मर		
+Tip-toe gait			पंजों के बल चलना		
+Transverse facial cleft			चेहरे की आड़ी दरार		
+Unilateral vertebral artery hypoplasia			एक ओर की कशेरुका धमनी का अल्पविकास		
+Vertebral hypoplasia			कशेरुका का अल्पविकास		কশেরুকার অপূর্ণ বিকাশ
+Vertebral segmentation defect			कशेरुकाओं के अलग-अलग न बनने का दोष		
+Vertebral artery hypoplasia			कशेरुका धमनी का अल्पविकास		কশেরুকা ধমনির অপূর্ণ বিকাশ
+Wide intermamillary distance			निप्पलों के बीच अधिक दूरी		
+Wind-swept deformity of the knees			हवा से झुके जैसी घुटनों की विकृति		বাতাসে হেলে পড়ার মতো হাঁটুর বিকৃতি
+achondrogenesis type IB			एकॉन्ड्रोजेनेसिस टाइप IB		
+acute quadriplegic myopathy			चारों अंगों के लकवे वाली तीव्र मायोपैथी		চার হাত-পায়ের পক্ষাঘাতযুক্ত তীব্র মায়োপ্যাথি
+ascending colon cancer			बड़ी आंत के ऊपर जाने वाले भाग का कैंसर		
+bent bone dysplasia			मुड़ी हड्डी का डिसप्लासिया		
+bent bone dysplasia syndrome 1			मुड़ी हड्डी का डिसप्लासिया सिंड्रोम 1		
+carotid artery occlusion			कैरोटिड धमनी का बंद होना		ক্যারোটিড ধমনি বন্ধ হয়ে যাওয়া
+benign concentric annular macular dystrophy			सौम्य छल्लेदार मैक्युलर डिस्ट्रॉफी		
+combined immunodeficiency due to GINS1 deficiency			GINS1 की कमी से संयुक्त प्रतिरक्षा की कमी		
+combined immunodeficiency due to partial RAG1 deficiency			RAG1 की आंशिक कमी से संयुक्त प्रतिरक्षा की कमी		
+congenital genu recurvatum			जन्म से पीछे की ओर मुड़ा घुटना		
+congenital myopathy with cores			कोर वाली जन्मजात मायोपैथी		
+congenital secretory chloride diarrhea 1			जन्मजात स्रावी क्लोराइड दस्त 1		জন্মগত নিঃসরণজনিত ক্লোরাইড ডায়রিয়া 1
+congenital secretory diarrhea			जन्मजात स्रावी दस्त		জন্মগত নিঃসরণজনিত ডায়রিয়া
+familial adenomatous polyposis 1			पारिवारिक एडेनोमैटस पॉलीपोसिस 1		
+familial adenomatous polyposis 4			पारिवारिक एडेनोमैटस पॉलीपोसिस 4		
+fragile X syndrome			फ्रैजाइल एक्स सिंड्रोम		
+leukodystrophy, childhood-onset, remitting			बचपन में शुरू, ठीक होने वाली ल्यूकोडिस्ट्रॉफी		
+ureter urothelial carcinoma			मूत्रवाहिनी का यूरोथेलियल कार्सिनोमा		
+ureter urothelial papilloma			मूत्रवाहिनी का यूरोथेलियल पैपिलोमा		
+urethral urothelial papilloma			मूत्रमार्ग का यूरोथेलियल पैपिलोमा		
+bladder urothelial papilloma			मूत्राशय का यूरोथेलियल पैपिलोमा		
+urinary bladder villous adenoma			मूत्राशय का विलस एडेनोमा		মূত্রথলির ভিলাস অ্যাডেনোমা
+cauda equina neoplasm			कॉडा इक्वाइना (रीढ़ के निचले भाग की नसें) का ट्यूमर		
+urinary bladder, atony of			मूत्राशय की शिथिलता		
+endometrial endometrioid carcinoma			एंडोमेट्रियम का एंडोमेट्रॉइड कार्सिनोमा		
+endometrial endometrioid adenocarcinoma			एंडोमेट्रियम का एंडोमेट्रॉइड एडेनोकार्सिनोमा		
+Mycoplasma pneumoniae pneumonia			माइकोप्लाज्मा निमोनिया		মাইকোপ্লাজমা নিউমোনিয়া
+early-onset partial cataract			जल्दी शुरू होने वाला आंशिक मोतियाबिंद		
+Recurrent loss of toenails and fingernails			हाथ-पैर के नाखूनों का बार-बार गिरना		
+Nasogastric tube feeding			नाक की नली से भोजन देना		
+Sparse hair - short stature - skin anomalies			कम बाल - छोटा कद - त्वचा की विकृति		
+chronic gonorrhea of cervix			गर्भाशय ग्रीवा का पुराना गोनोरिया		
+sign or symptom			संकेत या लक्षण		লক্ষণ বা উপসর্গ
+Basal lamina onion bulb formation			नसों में प्याज जैसी परतें (बेसल लैमिना) बनना		স্নায়ুতে পেঁয়াজের মতো স্তর (বেসাল ল্যামিনা) তৈরি হওয়া
+aneurysm or dilatation of ascending aorta			आरोही महाधमनी का एन्यूरिज़्म या फैलाव		ঊর্ধ্বগামী মহাধমনির অ্যানিউরিজম বা প্রসারণ
+familial primary hypomagnesemia with normocalciuria and normocalcemia			सामान्य कैल्शियम स्तर के साथ पारिवारिक प्राथमिक हाइपोमैग्नीसीमिया		
+46,XY disorder of sex development due to impaired androgen production					অ্যান্ড্রোজেন তৈরি কম হওয়ায় 46,XY যৌন বিকাশের ব্যাধি
+APP-related brain and vascular amyloidosis					APP-সম্পর্কিত মস্তিষ্ক ও রক্তনালির অ্যামিলয়ডোসিস
+Abnormal T cell proliferation					টি কোষের অস্বাভাবিক বৃদ্ধি
+Abnormal naive T cell proportion					নাইভ টি কোষের অস্বাভাবিক অনুপাত
+Abnormal sperm mid-piece morphology					শুক্রাণুর মাঝের অংশের অস্বাভাবিক গঠন
+Abnormal umbilical stump bleeding					নাভির গোড়া থেকে অস্বাভাবিক রক্তপাত
+Abnormally folded helix					কানের কিনারার অস্বাভাবিক ভাঁজ
+Absent brainstem auditory responses					ব্রেইনস্টেমের শ্রবণ সাড়া না থাকা
+Absent or minimally ossified vertebral bodies					কশেরুকায় হাড় না হওয়া বা খুব কম হওয়া
+Absent pubertal growth spurt					বয়ঃসন্ধিতে দ্রুত বৃদ্ধি না হওয়া
+Acetabular erosions					নিতম্বের কোটরের (অ্যাসিটাবুলাম) ক্ষয়
+Anterior cervical hypertrichosis					গলার সামনে অতিরিক্ত লোম
+Anterior segment of eye aplasia					চোখের সামনের অংশ তৈরি না হওয়া
+Aplasia of the 2nd finger					দ্বিতীয় আঙুল তৈরি না হওয়া
+Aplasia of the inner ear					অন্তঃকর্ণ তৈরি না হওয়া
+Aplasia/Hypoplasia of the nipples					স্তনবৃন্ত না থাকা বা কম বিকশিত হওয়া
+Aplasia/hypoplasia of the extremities					হাত-পা না থাকা বা কম বিকশিত হওয়া
+Areflexia of upper limbs					বাহুতে প্রতিবর্ত ক্রিয়া না থাকা
+Atretic vas deferens					শুক্রনালি বন্ধ থাকা
+Atypical nevus					অস্বাভাবিক তিল
+Autoamputation of foot					পায়ের পাতা আপনা-আপনি খসে যাওয়া
+Autonomic bladder dysfunction					স্নায়ুজনিত মূত্রথলির সমস্যা
+Autosomal dominant childhood-onset cortical cataract					শৈশবে শুরু অটোসোমাল ডমিন্যান্ট কর্টিক্যাল ছানি
+Onion bulb formation					স্নায়ুতে পেঁয়াজের মতো স্তর তৈরি হওয়া
+Beaten bronze macular sheen					ম্যাকুলায় পেটানো ব্রোঞ্জের মতো চকচকে ভাব
+Beck-Fahrner syndrome					বেক-ফারনার সিন্ড্রোম
+Biconvex vertebral bodies					দুই দিকে উত্তল কশেরুকা
+Bleeding with minor or no trauma					সামান্য আঘাতে বা আঘাত ছাড়াই রক্তপাত
+Bone marrow maturation arrest					অস্থিমজ্জায় কোষের পরিপক্বতা থেমে যাওয়া
+Bowdler spurs					বাউডলার স্পার (হাড়ের কাঁটা)
+Calcification of the auricular cartilage					কানের তরুণাস্থিতে ক্যালসিয়াম জমা
+Cardiac conduction abnormality					হৃৎপিণ্ডের বিদ্যুৎ পরিবহনে অস্বাভাবিকতা
+Chronic otitis media					মধ্যকর্ণের দীর্ঘস্থায়ী প্রদাহ
+Clubbing of toes					পায়ের আঙুলের ডগা ফুলে গোল হওয়া (ক্লাবিং)
+Compensatory face turn to the right					দেখার সুবিধায় মুখ ডান দিকে ঘোরানো
+Copper beaten skull					পেটানো তামার মতো দেখতে মাথার খুলি
+Crowded maxillary incisors					উপরের সামনের দাঁত ঠাসাঠাসি
+Defective B cell differentiation					বি কোষের ত্রুটিপূর্ণ বিকাশ
+Dilated vestibule of the inner ear					অন্তঃকর্ণের ভেস্টিবিউল প্রসারিত হওয়া
+Distal peripheral sensory neuropathy					হাত-পায়ের প্রান্তের সংবেদী স্নায়ুর রোগ
+Distal sensory impairment of all modalities					হাত-পায়ের প্রান্তে সব ধরনের অনুভূতি কমে যাওয়া
+EEG with occipital slowing					EEG-তে মাথার পেছনের তরঙ্গ ধীর
+Early young adult onset					তরুণ বয়সের শুরুতে শুরু
+Intermediate young adult onset					তরুণ বয়সের মাঝামাঝি শুরু
+Late young adult onset					তরুণ বয়সের শেষে শুরু
+Ectopic tooth eruption					ভুল জায়গায় দাঁত ওঠা
+Elevated sweat chloride					ঘামে ক্লোরাইড বেশি
+Enlarged fetal cisterna magna					ভ্রূণের সিস্টার্না ম্যাগনা বড় হওয়া
+Enlargement of the ankles					গোড়ালি মোটা হওয়া
+Everted lower lip vermilion					নিচের ঠোঁট বাইরের দিকে উল্টানো
+Excessive daytime somnolence					দিনে অতিরিক্ত ঘুম পাওয়া
+Facial telangiectasia in butterfly midface distribution					মুখের মাঝে প্রজাপতির মতো ছড়ানো সূক্ষ্ম রক্তনালি
+Generalized morning stiffness					সকালে সারা শরীর শক্ত লাগা
+Glomerular deposits					গ্লোমেরুলাসে জমা পদার্থ
+Grayish enamel					ধূসর দাঁতের এনামেল
+High-pitched cry					তীক্ষ্ণ স্বরে কান্না
+Horizontal supranuclear gaze palsy					পাশে তাকানোর ক্ষমতার পক্ষাঘাত (সুপ্রানিউক্লিয়ার)
+Hyperpigmentation in sun-exposed areas					রোদ লাগা জায়গায় ত্বক কালো হওয়া
+Hypnopompic hallucination					ঘুম ভাঙার সময় হ্যালুসিনেশন
+Hypoplasia of right ventricle					হৃৎপিণ্ডের ডান নিলয়ের অপূর্ণ বিকাশ
+Right ventricular regional dyskinesia					হৃৎপিণ্ডের ডান নিলয়ের আংশিক অস্বাভাবিক চলন
+Hypoplastic coccygeal vertebrae					লেজের হাড়ের (কক্সিক্স) কশেরুকার অপূর্ণ বিকাশ
+Impaired toileting ability					নিজে টয়লেট ব্যবহারে অসুবিধা
+Impaired vibration sensation at ankles					গোড়ালিতে কম্পনের অনুভূতি কমে যাওয়া
+Incomplete partition of the cochlea					ককলিয়ার অসম্পূর্ণ বিভাজন
+Increased axial length of the globe					চোখের গোলকের দৈর্ঘ্য বেশি হওয়া
+Increased megakaryocyte colony forming unit count					মেগাক্যারিওসাইট কলোনি তৈরির কোষ বেশি
+Increased oocyte death					ডিম্বাণু বেশি মারা যাওয়া
+Interstitial emphysema					ইন্টারস্টিশিয়াল এমফাইসিমা
+Intrinsic hand muscle atrophy					হাতের ছোট পেশি শুকিয়ে যাওয়া
+Ipsilateral lack of facial sweating					একই পাশের মুখে ঘাম না হওয়া
+Lafora bodies					লাফোরা বডি (কোষের ভেতরে জমা পদার্থ)
+Melanocytoma of the Eyeball					চোখের গোলকের মেলানোসাইটোমা
+Membranous vitreous appearance					ভিট্রিয়াস জেল পর্দার মতো দেখানো
+Multinucleated giant chondrocytes in epiphyseal cartilage					এপিফাইসিসের তরুণাস্থিতে বহু নিউক্লিয়াসের বড় কোষ
+Multiple cutaneous malignancies					ত্বকে একাধিক ক্যান্সার
+Paroxysmal bursts of laughter					হঠাৎ হাসির দমক
+Paroxysmal lethargy					হঠাৎ অবসন্ন হয়ে পড়া
+Patchy demyelination of subcortical white matter					মস্তিষ্কের সাবকর্টিক্যাল সাদা অংশে ছোপ ছোপ মাইলিন ক্ষয়
+Peripheral retinal degeneration					রেটিনার প্রান্তের ক্ষয়
+Premature sagging cheeks					সময়ের আগে গাল ঝুলে পড়া
+Progressive conductive hearing impairment					ক্রমবর্ধমান পরিবহনজনিত শ্রবণ সমস্যা
+Prolonged bleeding following circumcision					খতনার পর দীর্ঘ সময় রক্তপাত
+Prominent floating ribs					উঁচু হয়ে থাকা নিচের মুক্ত পাঁজর
+Punctate vertebral calcifications					কশেরুকায় বিন্দু বিন্দু ক্যালসিয়াম জমা
+Rare genetic odontologic disease					বিরল জিনগত দাঁতের রোগ
+Reduced forced vital capacity					ফুসফুসের জোরে শ্বাস ছাড়ার ক্ষমতা কম
+Redundant umbilical skin					নাভিতে অতিরিক্ত ত্বক
+Retinal thinning on OCT					OCT-তে রেটিনা পাতলা দেখানো
+Salty tasting skin					নোনতা স্বাদের ত্বক
+Self-healing squamous epithelioma					আপনা-আপনি সেরে যাওয়া স্কোয়ামাস এপিথেলিওমা
+Serous retinal detachment					তরল জমে রেটিনা আলাদা হওয়া
+Short 2nd toe					পায়ের দ্বিতীয় আঙুল ছোট
+Short stepped shuffling gait					ছোট পদক্ষেপে পা ঘষে হাঁটা
+Short umbilical cord					ছোট নাভিরজ্জু
+Six lumbar vertebrae					কোমরে ছয়টি কশেরুকা
+Spinal cord dorsal column hypomyelination					সুষুম্নাকাণ্ডের পেছনের অংশে মাইলিন কম
+Stress/infection-induced lactic acidosis					চাপ বা সংক্রমণজনিত ল্যাকটিক অ্যাসিডোসিস
+Subcortical cerebral atrophy					মস্তিষ্কের সাবকর্টিক্যাল অংশের ক্ষয়
+Tapered distal phalanges of finger					আঙুলের ডগার হাড় ক্রমশ সরু
+Telangiectases of the cheeks					গালে সূক্ষ্ম রক্তনালি ফুটে ওঠা
+Thymic hormone decreased					থাইমাস হরমোন কমে যাওয়া
+Tongue-like lumbar vertebral deformities					কোমরের কশেরুকার জিহ্বার মতো বিকৃতি
+Tortuosity of conjunctival vessels					চোখের কনজাংটিভার রক্তনালি আঁকাবাঁকা হওয়া
+Transposition of the great arteries					হৃৎপিণ্ডের বড় ধমনি দুটির স্থান অদলবদল (TGA)
+Upper eyelid edema					উপরের চোখের পাতা ফোলা
+Upper limb postural tremor					হাত তুলে রাখলে কাঁপা
+Visual fixation instability					দৃষ্টি স্থির রাখতে অসুবিধা
+White oral mucosal macule					মুখের ভেতরে সাদা দাগ
+acquired secondary polycythemia					অর্জিত সেকেন্ডারি পলিসাইথেমিয়া
+acral lentiginous melanoma					অ্যাক্রাল লেন্টিজিনাস মেলানোমা
+alcohol and nicotine codependence					অ্যালকোহল ও নিকোটিনের যৌথ আসক্তি
+ampulla of vater neoplasm					অ্যাম্পুলা অব ভ্যাটারের টিউমার
+antenatal Bartter syndrome					জন্মপূর্ব বার্টার সিন্ড্রোম
+aplasia cutis-myopia syndrome					অ্যাপ্লাসিয়া কিউটিস-ক্ষীণদৃষ্টি সিন্ড্রোম
+bathing suit ichthyosis					বেদিং স্যুট ইকথিওসিস
+cauda equina cancer					কডা ইকুইনার (মেরুদণ্ডের নিচের স্নায়ু) ক্যান্সার
+caudal regression-sirenomelia spectrum					কডাল রিগ্রেশন-সাইরেনোমেলিয়া স্পেকট্রাম
+villous adenoma					ভিলাস অ্যাডেনোমা
+rectal traditional serrated adenoma					মলাশয়ের ট্র্যাডিশনাল সেরেটেড অ্যাডেনোমা
+cervical incompetence					জরায়ুমুখের দুর্বলতা
+coloboma of superior eyelid					উপরের চোখের পাতার কোলোবোমা
+complete hydatidiform mole					সম্পূর্ণ হাইডাটিডিফর্ম মোল
+cone dystrophy with supernormal rod response					রড কোষের অতিরিক্ত সাড়াসহ কোন ডিস্ট্রোফি
+congenital malabsorptive diarrhea 4					জন্মগত শোষণজনিত ডায়রিয়া 4
+congenital trigeminal anesthesia					জন্মগত ট্রাইজেমিনাল অসাড়তা
+constrictive pericarditis					কনস্ট্রিক্টিভ পেরিকার্ডাইটিস
+deafness, cataract, impaired intellectual development, and polyneuropathy					বধিরতা, ছানি, বুদ্ধিবিকাশের সমস্যা ও পলিনিউরোপ্যাথি
+delayed membranous cranial ossification					মাথার খুলির হাড় দেরিতে তৈরি হওয়া
+desmin-related myopathy with Mallory body-like inclusions					ম্যালোরি বডির মতো অন্তর্ভুক্তিসহ ডেসমিন-সম্পর্কিত মায়োপ্যাথি
+digestive system neuroendocrine neoplasm					পরিপাকতন্ত্রের নিউরোএন্ডোক্রাইন টিউমার
+disorder of copper metabolism					তামার বিপাকের ব্যাধি
+disorder of sexual differentiation					যৌন বিকাশের পার্থক্যজনিত ব্যাধি
+disseminated candidiasis					সারা শরীরে ছড়ানো ক্যান্ডিডিয়াসিস
+double outlet right ventricle with non-committed subpulmonary ventricular septal defect					ডাবল আউটলেট রাইট ভেন্ট্রিকল, নন-কমিটেড সাবপালমোনারি ভেন্ট্রিকুলার সেপটাল ত্রুটিসহ
+ductal breast carcinoma in situ and lobular carcinoma in situ					স্তনের ডাক্টাল ও লোবুলার কার্সিনোমা ইন সিটু
+epithelial neoplasm of rectum					মলাশয়ের এপিথেলিয়াল টিউমার
+extramammary Paget disease					স্তনের বাইরের পেজেট রোগ
+familial isolated congenital asplenia					পারিবারিক জন্মগত প্লীহাহীনতা
+famililal cerebral cavernous malformations					পারিবারিক সেরিব্রাল ক্যাভারনাস ম্যালফরমেশন
+formal thought disorder					চিন্তার প্রবাহে বিশৃঙ্খলা (ফরমাল থট ডিসঅর্ডার)
+growth hormone-secreting pituitary adenoma					বৃদ্ধি হরমোন নিঃসরণকারী পিটুইটারি অ্যাডেনোমা
+hemangioma of gingiva					মাড়ির হেমাঙ্গিওমা
+hemorrhagic fever with renal syndrome					কিডনির সমস্যাসহ রক্তক্ষরণজনিত জ্বর
+hereditary neuropathy with liability to pressure palsies					চাপে পক্ষাঘাতের প্রবণতাসহ বংশগত নিউরোপ্যাথি
+hydrocephaly-tall stature-joint laxity syndrome					হাইড্রোসেফালি-লম্বা গড়ন-শিথিল অস্থিসন্ধি সিন্ড্রোম
+idiopathic hypercalciuria					অজানা কারণে প্রস্রাবে অতিরিক্ত ক্যালসিয়াম
+intractable diarrhea of infancy					শিশুদের সহজে না সারা ডায়রিয়া
+irritant dermatitis					উত্তেজক পদার্থজনিত ত্বকের প্রদাহ
+leukocyte adhesion deficiency 3					লিউকোসাইট অ্যাডহেশন ঘাটতি 3
+maculopapular cutaneous mastocytosis					ম্যাকুলোপ্যাপুলার ত্বকীয় মাস্টোসাইটোসিস
+maturity-onset diabetes of the young, type 12					তরুণদের ম্যাচুরিটি-অনসেট ডায়াবেটিস (MODY), টাইপ 12
+myoclonus, intractable, neonatal					নবজাতকের দুশ্চিকিৎস্য মায়োক্লোনাস
+neonatal abstinence syndrome					নবজাতকের মাদক প্রত্যাহারজনিত সিন্ড্রোম
+opportunistic bacterial infectious disease					সুযোগসন্ধানী ব্যাকটেরিয়া সংক্রমণ
+perennial allergic rhinitis					সারা বছরের অ্যালার্জিক রাইনাইটিস
+pontocerebellar hypoplasia type 2					পন্টোসেরিবেলার হাইপোপ্লাসিয়া টাইপ 2
+primary non-essential cutis verticis gyrata					প্রাইমারি নন-এসেনশিয়াল কিউটিস ভার্টিসিস জাইরাটা
+rotator cuff syndrome					রোটেটর কাফ সিন্ড্রোম (কাঁধের টেন্ডনের রোগ)
+sacral agenesis-abnormal ossification of the vertebral bodies-persistent notochordal canal syndrome					স্যাক্রাম না থাকা-কশেরুকার অস্বাভাবিক হাড় গঠন-স্থায়ী নোটোকর্ড নালি সিন্ড্রোম
+sino-auricular heart block					সাইনো-অরিকুলার হার্ট ব্লক
+spondyloepimetaphyseal dysplasia, aggrecan type					স্পন্ডিলোএপিমেটাফাইসিয়াল ডিসপ্লাসিয়া, অ্যাগ্রিকান টাইপ
+sporadic idiopathic steroid-resistant nephrotic syndrome with collapsing glomerulopathy					কোলাপসিং গ্লোমেরুলোপ্যাথিসহ বিক্ষিপ্ত স্টেরয়েড-প্রতিরোধী নেফ্রোটিক সিন্ড্রোম
+stiff-person syndrome					স্টিফ-পারসন সিন্ড্রোম (শরীর শক্ত হয়ে যাওয়া)
+systemic-onset juvenile idiopathic arthritis					সিস্টেমিক জুভেনাইল ইডিওপ্যাথিক আর্থ্রাইটিস
+tonsillitis					টনসিলের প্রদাহ
+torsade-de-pointes syndrome with short coupling interval					সংক্ষিপ্ত কাপলিং ব্যবধানসহ টরসাড-ডি-পয়েন্টস সিন্ড্রোম
+tremor, hereditary essential, 4					বংশগত এসেনশিয়াল ট্রেমর, 4
+debrisoquine, poor metabolism of					ডেব্রিসোকুইনের দুর্বল বিপাক
+undifferentiated embryonal sarcoma of the liver					যকৃতের আনডিফারেনশিয়েটেড এমব্রায়োনাল সারকোমা
+wrinkly skin syndrome					কোঁচকানো ত্বক সিন্ড্রোম
+orofacial cleft 8					ওরোফেশিয়াল ক্লেফট 8 (ঠোঁট/তালু কাটা)
+orofacial cleft 10					ওরোফেশিয়াল ক্লেফট 10 (ঠোঁট/তালু কাটা)
+orofacial cleft 15					ওরোফেশিয়াল ক্লেফট 15 (ঠোঁট/তালু কাটা)
+vaginal yolk sac tumor					যোনির ইয়োক স্যাক টিউমার
+ovarian neuroendocrine neoplasm					ডিম্বাশয়ের নিউরোএন্ডোক্রাইন টিউমার
+urinary bladder inverted papilloma					মূত্রথলির ইনভার্টেড প্যাপিলোমা
+brachydactyly of fingers, bilateral					দুই হাতের আঙুল ছোট হওয়া
+macrodactyly of fingers, unilateral					এক হাতের আঙুল বড় হওয়া
+mosaic monosomy X					মোজাইক মনোসোমি X
+uterine cervix neoplasm					জরায়ুমুখের টিউমার
+cholestasis, intrahepatic, of pregnancy 3					গর্ভাবস্থায় যকৃতের ভেতরে পিত্ত আটকে যাওয়া 3
+Ductal or Ductular Proliferation					পিত্তনালি বা ক্ষুদ্র নালির বৃদ্ধি
+Crazy paving pattern			फेफड़ों के CT में "क्रेज़ी पेविंग" पैटर्न		ফুসফুসের CT-তে "ক্রেজি পেভিং" ধরন
+46,XX sex reversal 1					46,XX লিঙ্গ বিপর্যয় 1
+46,xx sex reversal 5					46,XX লিঙ্গ বিপর্যয় 5
+Abnormal cerebrospinal fluid morphology					মস্তিষ্ক-মেরুরসের অস্বাভাবিক গঠন
+Abnormal eye contact					চোখে চোখ রাখার অস্বাভাবিকতা
+Reduced eye contact					চোখে চোখ কম রাখা
+Abnormal nonverbal communicative behavior					ইশারা ও ভঙ্গিতে যোগাযোগের অস্বাভাবিকতা
+Abnormality of the tonsils					টনসিলের অস্বাভাবিকতা
+Abnormally high-pitched voice					অস্বাভাবিক উঁচু স্বরের কণ্ঠ
+Abnormally low-pitched voice					অস্বাভাবিক নিচু স্বরের কণ্ঠ
+Abnormally large globe					অস্বাভাবিক বড় চোখের গোলক
+Anterior open-bite malocclusion					সামনের দাঁত বন্ধ না হওয়া (ওপেন বাইট)
+Anterior rib cupping					পাঁজরের সামনের প্রান্ত কাপের মতো হওয়া
+Posterior rib cupping					পাঁজরের পেছনের প্রান্ত কাপের মতো হওয়া
+Ascending aorta hypoplasia					ঊর্ধ্বগামী মহাধমনির অপূর্ণ বিকাশ
+Ascending tubular aorta aneurysm					ঊর্ধ্বগামী মহাধমনির অ্যানিউরিজম
+Baraitser-Winter syndrome 1					বারাইটসার-উইন্টার সিন্ড্রোম 1
+Benign Skin Appendage Neoplasm					ত্বকের উপাঙ্গের নিরীহ টিউমার
+Biconcave flattened vertebrae					দুই দিকে অবতল চ্যাপ্টা কশেরুকা
+Brittle scalp hair					মাথার ভঙ্গুর চুল
+CK syndrome					CK সিন্ড্রোম
+East Texas bleeding disorder					ইস্ট টেক্সাস রক্তক্ষরণ ব্যাধি
+Calf muscle hypertrophy					পায়ের গুলের পেশি বড় হওয়া
+Calf muscle hypoplasia					পায়ের গুলের পেশির অপূর্ণ বিকাশ
+Chromosome Y structural anomaly					Y ক্রোমোজোমের গঠনগত অস্বাভাবিকতা
+X chromosome number anomaly with female phenotype					নারীদেহে X ক্রোমোজোমের সংখ্যাগত অস্বাভাবিকতা
+X chromosome number anomaly with male phenotype					পুরুষদেহে X ক্রোমোজোমের সংখ্যাগত অস্বাভাবিকতা
+Eyebrow/eyelashes pigmentation anomaly					ভ্রু বা চোখের পাপড়ির রঙের অস্বাভাবিকতা
+Cold paresis					ঠান্ডায় পেশি দুর্বল হওয়া
+Cold-induced hand cramps					ঠান্ডায় হাতে খিঁচ ধরা
+Cold-induced sweating					ঠান্ডায় ঘাম হওয়া
+Compound muscle action potential amplitude facilitation					পেশির বৈদ্যুতিক সাড়ার মাত্রা বেড়ে যাওয়া
+Concave nasal ridge					ভেতরের দিকে বাঁকা নাক
+Conspicuously happy disposition					লক্ষণীয় হাসিখুশি স্বভাব
+Cow milk allergy					গরুর দুধে অ্যালার্জি
+Decreased compound muscle action potential amplitude					পেশির বৈদ্যুতিক সাড়ার মাত্রা কম
+Decreased forced expiratory flow 25-75%					জোরে শ্বাস ছাড়ার প্রবাহ 25-75% কম
+Reduced forced expiratory volume in one second					এক সেকেন্ডে জোরে ছাড়া শ্বাসের পরিমাণ কম (FEV1)
+Deep-set nails					গভীরে বসা নখ
+Deformed rib cage					বুকের খাঁচার বিকৃতি
+Desquamation of skin soon after birth					জন্মের পরপরই ত্বকের খোসা ওঠা
+Difficulty climbing stairs					সিঁড়ি বেয়ে উঠতে অসুবিধা
+Difficulty descending stairs					সিঁড়ি বেয়ে নামতে অসুবিধা
+Diffuse cerebellar atrophy					সেরিবেলামের ব্যাপক ক্ষয়
+Diffuse skin atrophy					ত্বকের ব্যাপক ক্ষয়
+Diminishment of social interactions					সামাজিক মেলামেশা কমে যাওয়া
+Elbow flexion contracture					কনুই বাঁকা অবস্থায় শক্ত হয়ে যাওয়া
+Elevated pulmonary artery pressure					ফুসফুসের ধমনিতে উচ্চ চাপ
+Exaggerated startle response					অতিরিক্ত চমকে ওঠা
+Failure of eruption of permanent teeth					স্থায়ী দাঁত না ওঠা
+Fatigable weakness of swallowing muscles					গেলার পেশি সহজে ক্লান্ত ও দুর্বল হওয়া
+Flattening of the talar dome					গোড়ালির ট্যালাস হাড়ের উপরিভাগ চ্যাপ্টা হওয়া
+Fractured hand bones					হাতের হাড় ভাঙা
+Frequent temper tantrums					ঘন ঘন রাগের আক্রমণ
+Gaucher disease type III					গশার রোগ টাইপ III
+Genetic vitreous-retinal disease					জিনগত ভিট্রিয়াস-রেটিনার রোগ
+Glomerular capillary wire loop deposits					গ্লোমেরুলাসের কৈশিকনালিতে ওয়্যার-লুপ জমা
+glomerulopathy with fibronectin deposits 1					ফাইব্রোনেক্টিন জমাসহ গ্লোমেরুলোপ্যাথি 1
+glomerulopathy with fibronectin deposits 2					ফাইব্রোনেক্টিন জমাসহ গ্লোমেরুলোপ্যাথি 2
+Hypometric upward saccades					চোখ উপরে দ্রুত সরাতে কম পড়া
+IgA glomerulonephritis					IgA গ্লোমেরুলোনেফ্রাইটিস
+Impaired ristocetin-induced platelet aggregation					রিস্টোসেটিনে প্লেটলেট কম জোড়া লাগা
+Inability to protrude lips					ঠোঁট সামনে বাড়াতে না পারা
+Inflexible adherence to routines					রুটিনে অনড় থাকা
+Lateral displacement of patellae					হাঁটুর মালাইচাকি বাইরের দিকে সরে যাওয়া
+Laterally extended eyebrow					পাশে লম্বা ভ্রু
+Left atrial enlargement					হৃৎপিণ্ডের বাম অলিন্দ বড় হওয়া
+Left-to-right shunt					হৃৎপিণ্ডে বাম থেকে ডানে রক্ত যাওয়া (শান্ট)
+Loss of acquired spoken language					শেখা কথা বলার ক্ষমতা হারানো
+Loss of voice					কণ্ঠস্বর হারানো
+Low insertion of columella					নাকের মাঝের অংশ (কলুমেলা) নিচে থাকা
+Lower eyelid retraction					নিচের চোখের পাতা টেনে যাওয়া
+Upper eyelid coloboma					উপরের চোখের পাতার কোলোবোমা
+Midline defect of mandible					নিচের চোয়ালের মাঝখানে ত্রুটি
+Mild global developmental delay					হালকা সার্বিক বিকাশ বিলম্ব
+Mirror image foot polydactyly					পায়ে আয়নার প্রতিবিম্বের মতো অতিরিক্ত আঙুল
+Mirror image polydactyly					আয়নার প্রতিবিম্বের মতো অতিরিক্ত আঙুল
+Muscle fiber atrophy					পেশিতন্তু শুকিয়ে যাওয়া
+Pallister-W syndrome					প্যালিস্টার-W সিন্ড্রোম
+Pharyngeal edema					গলা ফুলে যাওয়া
+Plantar flexion contracture					পায়ের পাতা নিচের দিকে বেঁকে শক্ত হওয়া
+Poorly ossified cervical vertebrae					ঘাড়ের কশেরুকার হাড় ঠিকমতো না হওয়া
+Precocious atherosclerosis					অল্প বয়সে ধমনিতে চর্বি জমা
+Premature posterior fontanelle closure					মাথার পেছনের চাঁদি সময়ের আগে বন্ধ হওয়া
+Preterm intraventricular hemorrhage					অকালজাত শিশুর মস্তিষ্কের ভেন্ট্রিকলে রক্তপাত
+Progressive extrapyramidal movement disorder					ক্রমবর্ধমান এক্সট্রাপিরামিডাল নড়াচড়ার ব্যাধি
+Progressive flexion contractures					ক্রমবর্ধমান অস্থিসন্ধি বেঁকে শক্ত হওয়া
+Progressive loss of facial adipose tissue					মুখের চর্বি ক্রমশ কমে যাওয়া
+Progressive neurologic deterioration					স্নায়ুতন্ত্রের ক্রমশ অবনতি
+Prolonged central motor conduction time					মস্তিষ্ক থেকে পেশিতে সংকেত যেতে বেশি সময় লাগা
+Reduced social smiling					সামাজিক হাসি কম
+Respiratory failure requiring assisted ventilation					কৃত্রিম শ্বাস লাগে এমন শ্বাসযন্ত্রের অকার্যকারিতা
+Right ventricular dilatation					হৃৎপিণ্ডের ডান নিলয় প্রসারিত হওয়া
+Right ventricular hypertrophy					হৃৎপিণ্ডের ডান নিলয়ের পেশি মোটা হওয়া
+Short hard palate					ছোট শক্ত তালু
+Slow pupillary light response					আলোতে চোখের মণির ধীর সাড়া
+Spina bifida occulta at S1					S1-এ সুপ্ত স্পাইনা বিফিডা
+Steep acetabular roof					নিতম্বের কোটরের (অ্যাসিটাবুলাম) ছাদ খাড়া
+TOR1AIP1-related nuclear envelopathy					TOR1AIP1-সম্পর্কিত নিউক্লিয়ার এনভেলপ্যাথি
+Temporal cortical atrophy					মস্তিষ্কের টেম্পোরাল অংশের ক্ষয়
+Temporal optic disc pallor					অপটিক ডিস্কের টেম্পোরাল পাশ ফ্যাকাশে
+Tented upper lip vermilion					তাঁবুর মতো উপরের ঠোঁট
+Thick oral frenulum					মুখের ভেতরের মোটা পর্দা (ফ্রেনুলাম)
+Underdeveloped nasal alae					নাকের দুই পাশের অপূর্ণ বিকাশ
+Unclassified Renal Cell Carcinoma					শ্রেণিবিন্যাস না হওয়া রেনাল সেল কার্সিনোমা
+Uniparental disomy of chromosome X					X ক্রোমোজোমের ইউনিপ্যারেন্টাল ডাইসোমি
+Uniparental disomy of paternal origin					পিতার দিক থেকে ইউনিপ্যারেন্টাল ডাইসোমি
+Vascular calcification					রক্তনালিতে ক্যালসিয়াম জমা
+Vascular skin abnormality					ত্বকের রক্তনালির অস্বাভাবিকতা
+Vertebral artery aneurysm					কশেরুকা ধমনির অ্যানিউরিজম
+Vertebral artery tortuosity					কশেরুকা ধমনি আঁকাবাঁকা হওয়া
+Visual acuity no light perception					আলো পর্যন্ত দেখতে না পাওয়া
+Vocal cord dysfunction					স্বরতন্ত্রীর কাজে গোলমাল
+Widely spaced toes					ফাঁকা ফাঁকা পায়ের আঙুল
+Widely-spaced incisors					ফাঁকা ফাঁকা সামনের দাঁত
+Widely patent coronal suture					খুলির করোনাল জোড় চওড়া খোলা থাকা
+acquired coagulation factor deficiency					অর্জিত রক্ত জমাট বাঁধার ফ্যাক্টরের ঘাটতি
+acquired lactic acidosis					অর্জিত ল্যাকটিক অ্যাসিডোসিস
+acquired rippling muscle disease					অর্জিত রিপলিং পেশির রোগ
+alternating hemiplegia of childhood					শৈশবের পালাক্রমে শরীরের এক পাশের পক্ষাঘাত
+alternating hemiplegia of childhood 2					শৈশবের পালাক্রমে শরীরের এক পাশের পক্ষাঘাত 2
+anal carcinoma					মলদ্বারের কার্সিনোমা
+anal verrucous carcinoma					মলদ্বারের ভেরুকাস কার্সিনোমা
+aplasia cutis-enamel dysplasia syndrome					অ্যাপ্লাসিয়া কিউটিস-দাঁতের এনামেল ডিসপ্লাসিয়া সিন্ড্রোম
+benign familial mesial temporal lobe epilepsy					নিরীহ পারিবারিক মেসিয়াল টেম্পোরাল লোব মৃগী
+familial mesial temporal lobe epilepsy					পারিবারিক মেসিয়াল টেম্পোরাল লোব মৃগী
+cardiovascular cancer					হৃৎপিণ্ড ও রক্তনালির ক্যান্সার
+cataract 46 juvenile-onset					কৈশোরে শুরু ছানি 46
+cervical spina bifida aperta					ঘাড়ের খোলা স্পাইনা বিফিডা
+cervicothoracic spina bifida aperta					ঘাড়-বুকের খোলা স্পাইনা বিফিডা
+childhood immature teratoma of ovary					শৈশবের ডিম্বাশয়ের অপরিপক্ব টেরাটোমা
+chronic diarrhea with villous atrophy					ভিলাস ক্ষয়সহ দীর্ঘস্থায়ী ডায়রিয়া
+death by undetermined cause					অজানা কারণে মৃত্যু
+equine infectious anemia					ঘোড়ার সংক্রামক রক্তাল্পতা
+floor of mouth mucoepidermoid carcinoma					মুখের তলদেশের মিউকোএপিডারময়েড কার্সিনোমা
+genochondromatosis type 1					জেনোকন্ড্রোমাটোসিস টাইপ 1
+genochondromatosis type 2					জেনোকন্ড্রোমাটোসিস টাইপ 2
+growth hormone-producing pituitary gland adenoma					বৃদ্ধি হরমোন তৈরিকারী পিটুইটারি অ্যাডেনোমা
+growth hormone-producing pituitary gland carcinoma					বৃদ্ধি হরমোন তৈরিকারী পিটুইটারি কার্সিনোমা
+hematuria, benign familial					নিরীহ পারিবারিক হেমাটুরিয়া (প্রস্রাবে রক্ত)
+hematuria, benign familial, 1					নিরীহ পারিবারিক হেমাটুরিয়া (প্রস্রাবে রক্ত), 1
+hereditary epidermal appendage anomaly					বংশগত ত্বকের উপাঙ্গের অস্বাভাবিকতা
+humero-radio-ulnar synostosis					হিউমেরো-রেডিও-আলনার সিনোস্টোসিস (বাহুর হাড় জোড়া লাগা)
+humero-radio-ulnar synostosis, unilateral					এক পাশের হিউমেরো-রেডিও-আলনার সিনোস্টোসিস
+humerofemoral hypoplasia with radiotibial ray deficiency					রেডিয়াস-টিবিয়ার ঘাটতিসহ হিউমেরোফেমোরাল হাইপোপ্লাসিয়া
+hypercalcemia, infantile, 2					শিশুদের হাইপারক্যালসেমিয়া, 2
+immature gastric teratoma					পাকস্থলীর অপরিপক্ব টেরাটোমা
+immature ovarian teratoma					ডিম্বাশয়ের অপরিপক্ব টেরাটোমা
+impaired psychomotor skills					সাইকোমোটর দক্ষতার ঘাটতি
+infiltrating ureter transitional cell carcinoma					মূত্রনালির (ইউরেটার) ছড়িয়ে পড়া ট্রানজিশনাল সেল কার্সিনোমা
+infiltrating urothelial carcinoma					ছড়িয়ে পড়া ইউরোথেলিয়াল কার্সিনোমা
+rippling muscle disease 2					রিপলিং পেশির রোগ 2
+intractable diarrhea-choanal atresia-eye anomalies syndrome					সহজে না সারা ডায়রিয়া-কোয়ানাল অ্যাট্রেসিয়া-চোখের অস্বাভাবিকতা সিন্ড্রোম
+isolated unilateral hemispheric cerebellar hypoplasia					সেরিবেলামের এক পাশের বিচ্ছিন্ন হাইপোপ্লাসিয়া
+juvenile polyposis of infancy					শিশুদের জুভেনাইল পলিপোসিস
+juvenile primary lateral sclerosis					কিশোর বয়সের প্রাইমারি ল্যাটারাল স্ক্লেরোসিস
+keratosis follicularis-dwarfism-cerebral atrophy syndrome					কেরাটোসিস ফলিকুলারিস-বামনত্ব-মস্তিষ্কের ক্ষয় সিন্ড্রোম
+lacrimal gland carcinoma ex pleomorphic adenoma					প্লিওমরফিক অ্যাডেনোমা থেকে হওয়া অশ্রুগ্রন্থির কার্সিনোমা
+major salivary gland carcinoma ex pleomorphic adenoma					প্লিওমরফিক অ্যাডেনোমা থেকে হওয়া প্রধান লালাগ্রন্থির কার্সিনোমা
+salivary gland carcinoma ex pleomorphic adenoma					প্লিওমরফিক অ্যাডেনোমা থেকে হওয়া লালাগ্রন্থির কার্সিনোমা
+leukocyte adhesion deficiency					লিউকোসাইট অ্যাডহেশন ঘাটতি
+leukocyte adhesion deficiency 1					লিউকোসাইট অ্যাডহেশন ঘাটতি 1
+leukodystrophy, demyelinating, adult-onset					প্রাপ্তবয়স্কদের ডিমাইলিনেটিং লিউকোডিস্ট্রোফি
+leukemia, myeloid, accelerated-phase					মাইলয়েড লিউকেমিয়া, অ্যাক্সিলারেটেড পর্যায়
+ligament rupture					লিগামেন্ট ছিঁড়ে যাওয়া
+limb-girdle muscular dystrophy due to POMK deficiency					POMK ঘাটতিজনিত লিম্ব-গার্ডল মাসকুলার ডিস্ট্রোফি
+linear IgA Dermatosis					লিনিয়ার IgA ডার্মাটোসিস
+liver cavernous hemangioma					যকৃতের ক্যাভারনাস হেমাঙ্গিওমা
+lumbar disk degenerative disorder					কোমরের ডিস্ক ক্ষয়ের রোগ
+intervertebral disk degenerative disorder					মেরুদণ্ডের ডিস্ক ক্ষয়ের রোগ
+lymphedema-cerebral arteriovenous anomaly syndrome					লিম্ফেডিমা-মস্তিষ্কের ধমনি-শিরার অস্বাভাবিকতা সিন্ড্রোম
+lysosomal storage disease with skeletal involvement					হাড়ে প্রভাবসহ লাইসোসোমাল স্টোরেজ রোগ
+marfanoid habitus-inguinal hernia-advanced bone age syndrome					মারফানসদৃশ গড়ন-কুঁচকির হার্নিয়া-হাড়ের বয়স বেশি সিন্ড্রোম
+maternally-inherited cardiomyopathy and hearing loss					মায়ের দিক থেকে পাওয়া কার্ডিওমায়োপ্যাথি ও শ্রবণশক্তি হ্রাস
+maternally-inherited diabetes and deafness					মায়ের দিক থেকে পাওয়া ডায়াবেটিস ও বধিরতা
+maternally-inherited progressive external ophthalmoplegia					মায়ের দিক থেকে পাওয়া ক্রমবর্ধমান এক্সটার্নাল অফথালমোপ্লেজিয়া
+maturity-onset diabetes of the young					তরুণদের ম্যাচুরিটি-অনসেট ডায়াবেটিস (MODY)
+medical procedure					চিকিৎসা পদ্ধতি
+methamphetamine-induced psychosis					মেথামফেটামিনজনিত সাইকোসিস
+mild heart failure					মৃদু হার্ট ফেইলিউর
+miliaria rubra					ঘামাচি (মিলিয়ারিয়া রুব্রা)
+neonatal aspiration syndrome					নবজাতকের অ্যাসপিরেশন সিন্ড্রোম (ফুসফুসে তরল ঢোকা)
+nodular sclerosis classical Hodgkin lymphoma					নোডুলার স্ক্লেরোসিস ক্লাসিক্যাল হজকিন লিম্ফোমা
+non-gestational choriocarcinoma					গর্ভধারণ-বহির্ভূত কোরিওকার্সিনোমা
+non-gestational ovarian choriocarcinoma					গর্ভধারণ-বহির্ভূত ডিম্বাশয়ের কোরিওকার্সিনোমা
+obesity due to prohormone convertase I deficiency					প্রোহরমোন কনভার্টেজ I ঘাটতিজনিত স্থূলতা
+obstetric disorder					গর্ভ ও প্রসব-সংক্রান্ত ব্যাধি
+pancreatic insulin-producing neuroendocrine tumor					অগ্ন্যাশয়ের ইনসুলিন তৈরিকারী নিউরোএন্ডোক্রাইন টিউমার
+paternal uniparental disomy of chromosome 14					পিতার দিক থেকে ক্রোমোজোম 14-এর ইউনিপ্যারেন্টাল ডাইসোমি
+paternal uniparental disomy of chromosome 21					পিতার দিক থেকে ক্রোমোজোম 21-এর ইউনিপ্যারেন্টাল ডাইসোমি
+paternal uniparental disomy of chromosome 6					পিতার দিক থেকে ক্রোমোজোম 6-এর ইউনিপ্যারেন্টাল ডাইসোমি
+maternal uniparental disomy of chromosome X					মায়ের দিক থেকে X ক্রোমোজোমের ইউনিপ্যারেন্টাল ডাইসোমি
+persistent hyperplastic primary vitreous					পারসিস্টেন্ট হাইপারপ্লাস্টিক প্রাইমারি ভিট্রিয়াস
+pityriasis rosea					পিটিরিয়াসিস রোজিয়া
+pure mitochondrial myopathy					কেবল পেশির মাইটোকন্ড্রিয়াল মায়োপ্যাথি
+purulent acute otitis media					মধ্যকর্ণের পুঁজযুক্ত তীব্র প্রদাহ
+regressive spondylometaphyseal dysplasia					রিগ্রেসিভ স্পন্ডিলোমেটাফাইসিয়াল ডিসপ্লাসিয়া
+renal hypomagnesemia 5 with ocular involvement					চোখে প্রভাবসহ রেনাল হাইপোম্যাগনেসেমিয়া 5
+retinal edema					রেটিনা ফুলে যাওয়া
+self-limited epilepsy with autonomic seizures					অটোনমিক খিঁচুনিসহ আপনা-আপনি সেরে যাওয়া মৃগী
+short-rib thoracic dysplasia 19 with or without polydactyly					ছোট পাঁজর থোরাসিক ডিসপ্লাসিয়া 19, পলিড্যাক্টিলি সহ বা ছাড়া
+short-rib thoracic dysplasia 9 with or without polydactyly					ছোট পাঁজর থোরাসিক ডিসপ্লাসিয়া 9, পলিড্যাক্টিলি সহ বা ছাড়া
+sinoatrial nodal reentry tachycardia					সাইনোঅ্যাট্রিয়াল নোডাল রি-এন্ট্রি ট্যাকিকার্ডিয়া
+skin sensitivity to sun					রোদে ত্বকের সংবেদনশীলতা
+striate palmoplantar keratoderma					হাতের তালু ও পায়ের তলার রেখাযুক্ত কেরাটোডার্মা
+superficial Fibromatosis					সুপারফিশিয়াল ফাইব্রোমাটোসিস
+symbrachydactyly of hand and foot, bilateral					দুই হাত ও পায়ের সিমব্র্যাকিড্যাক্টিলি (ছোট জোড়া আঙুল)
+taurodontia-absent teeth-sparse hair syndrome					টরোডন্টিয়া-দাঁত না থাকা-পাতলা চুল সিন্ড্রোম
+thermal burn					তাপে পোড়া
+thoracic aortic fatty streak					বুকের মহাধমনিতে চর্বির দাগ
+thrombocytopenia-absent radius syndrome					থ্রম্বোসাইটোপেনিয়া-রেডিয়াস হাড় না থাকা (TAR) সিন্ড্রোম
+toxic multinodular goitre					টক্সিক মাল্টিনোডুলার গলগণ্ড
+trichothiodystrophy 2, photosensitive					আলোকসংবেদী ট্রাইকোথিওডিস্ট্রোফি 2
+trichothiodystrophy 3, photosensitive					আলোকসংবেদী ট্রাইকোথিওডিস্ট্রোফি 3
+upper digestive tract disorder					পরিপাকতন্ত্রের উপরের অংশের ব্যাধি
+villous adenocarcinoma					ভিলাস অ্যাডেনোকার্সিনোমা
+visceral neuropathy, familial					পারিবারিক ভিসেরাল নিউরোপ্যাথি
+well differentiated papillary mesothelioma					ওয়েল-ডিফারেনশিয়েটেড প্যাপিলারি মেসোথেলিওমা
+well-differentiated fetal adenocarcinoma of the lung					ফুসফুসের ওয়েল-ডিফারেনশিয়েটেড ফিটাল অ্যাডেনোকার্সিনোমা
+well-differentiated liposarcoma					ওয়েল-ডিফারেনশিয়েটেড লাইপোসারকোমা

@@ -198,3 +198,62 @@ zh	proximal spinal muscular atrophy		脊部肌萎缩症	近端脊髓性肌萎缩
 zh	bone fractures		脊肌萎缩症	脊髓性肌萎缩症
 zh	pelvic dysplasia.*		下肢肢体发育不良-关节挛缩综合征	骨盆发育不良-下肢关节挛缩综合征
 zh	charcot-marie-tooth		Charcot-Marie-Tooth ?病?|夏科-马里-图斯病?	夏科-马里-图思病
+hi	familial	families|family	परिवार के	पारिवारिक
+hi	familial	families|family	परिवार	पारिवारिक
+hi	splenic	spleno	सीरियाई	तिल्ली के
+hi	splenic		सीरियस|सीरेबल|सीरेब्रल|टिण	तिल्ली के
+hi	splenic		शानदार|स्प्लिनिक|स्प्लेनिक	तिल्ली संबंधी
+hi	cervix	uterine cervix	जननांग	गर्भाशय ग्रीवा
+hi	cervical (?:cancer|carcinoma|metaplasia|ectropion|squamous|intraepithelial)		जननांग|जननांगीय	गर्भाशय ग्रीवा
+hi	cervical (?:spine|ribs?|instability|vertebra\w*|dystonia|lymph\w*)	uter	गर्भाशयी	गर्दन की
+hi	cataracts?	matter	कैटाराक्ट|कैटारेक्ट|कैटारेक्ट्स|कैटरैक्ट्स|कैटरेक्ट|कटरा	मोतियाबिंद
+hi	palate	lip-palate	पैलेट	तालु
+hi	ankle	knee	एंकल	टखने का
+hi	anal	anus	एनाल|एनाली|अनाल|अंडकीय	गुदा का
+hi	anus		एनस|अनस	गुदा
+hi	obesity		ओबेसिटी	मोटापा
+hi	abscess	swell|swollen	अब्सेस|एब्सस|एब्सस्स	फोड़ा
+hi	muscular dystrophy		स्नायु	मांसपेशीय
+hi	adenocarcinoma		एंडोकार्सिनोमा	एडेनोकार्सिनोमा
+hi	pituitary	hypothalam	हाइपोथैलेमस	पीयूष ग्रंथि
+hi	knee	hip|hips	हिप	घुटने का
+hi	jaundice	cold|laxative	जुकाम|जुलाब	पीलिया
+hi	infarct(?:ion|s)?		इन्फार्क्ट्री|इन्फार्क्ट्रिक	इन्फार्क्शन (रक्त रुकने से ऊतक की मृत्यु)
+hi	immunodeficiency	immune|immunity	इम्युनोडेफिशिएंसी	प्रतिरक्षा की कमी
+hi	juvenile		यौवनावस्था|यौवान	किशोर
+hi	impaired		क्षतिग्र	कमजोर
+hi	mesothelioma		मेसोएज़ा	मेसोथेलियोमा
+hi	vertebrae?	ventric	वेंट्रिकल	कशेरुका
+hi	cholecystitis	hepatitis	यकृतशोथ	पित्ताशय की सूजन
+hi	angioedema		एंजाइनोएडेमा|अंगियोनेफाइड	एंजियोएडिमा
+hi	unicornuate		एकलिंगुआत	एक सींग वाला
+bn	familial	families|family	পরিবার|ফ্যামিলি|ফ্যামিলিয়াল	পারিবারিক
+bn	cataracts?	matter	মোমবাতি|অপার্শ্বকাঠিনী|ক্যাট্রাক্ট|ম্যাটার	ছানি
+bn	cataracts?	matter	মোমবাতির	ছানির
+bn	colonic		ঔপনিবেশিক|উপনিবেশিক	বৃহদন্ত্রের
+bn	colorectal	breast	স্তন	কোলোরেক্টাল
+bn	immunodeficiency	immune|immunity	অনাক্রম্যতা	রোগ প্রতিরোধ ক্ষমতার ঘাটতি
+bn	laryn(?:x|geal)	chest|thorac	থোরাসিক	স্বরযন্ত্রের
+bn	larynx	airway|bronch|trachea	শ্বাসনালী	স্বরযন্ত্রের
+bn	pituitary	hypothalam	হাইপোথ্যালামাস	পিটুইটারি গ্রন্থির
+bn	pituitary	hypothalam	পাইটুইট|পিটুটিয়ার	পিটুইটারি
+bn	eyelids?	lash|petal	আইলিড|চোখপাত|চোখের পাপড়ি|পাপড়ি	চোখের পাতা
+bn	eyelids?	lash|petal	আইলিডের|আইলিড এর|চোখপাতের|চোখের পাপড়ির|চোখের পাপড়ি এর|পাপড়ির	চোখের পাতার
+bn	ankle	knee	মডুলা|মডিল|মড়ালের|টাইজের|মোটা-ভুঁড়ির|অ্যাঙ্কল|অ্যাঙ্কেল|টাইপা অ্যাঙ্কল	গোড়ালির
+bn	abscess	swell|swollen	ফোলাভাব|ফোলা|ফোঁড়া	ফোড়া
+bn	ulcers?		অলসার|অল্সার|উলিয়া|অলসি|অ্যুলার	আলসার
+bn	o?edema	neurolog|neuropath	এডমা|এডেমা|এডিমা|ইডেমা|স্নায়ুরোগ	ইডিমা (পানি জমে ফোলা)
+bn	cysts?		ক্যাস্ট|সাইস্ট|cyst	সিস্ট
+bn	neonatal		নিওনেটাল|নিউনেটাল|নিউনাটাল|নিউনাল|নিউমেরিয়াল	নবজাতকের
+bn	anus		অ্যানাস|অনাস|অনাক|Anus	মলদ্বার
+bn	oculomotor	rect	মলদ্বার	অকুলোমোটর
+bn	fractures?	cleft|crack|fissure	ভগ্নাংশ|ফাটল|ফ্র্যাক্চার	হাড় ভাঙা
+bn	headache		হেডএইচ	মাথাব্যথা
+bn	obesity		অ্যাবসোলিউশন|অ্যাবসিয়া	স্থূলতা
+bn	muscular dystrophy		মাসলার	মাসকুলার
+bn	trachea		ট্র্যাকিয়া	শ্বাসনালি
+bn	epilepticus		ইপিলেপ্টিউস|ইপিলেক্টিউস|ইপিলেকটিউস	এপিলেপটিকাস
+bn	asthma		আস্থমা	হাঁপানি
+hi	whorl\w*	prostitut	वेश्या	भँवरदार
+hi	paranoid		पागल	पैरानॉयड (अत्यधिक शक वाला)
+bn	naive		বোকা|বদমেজাজি	নাইভ
