@@ -184,3 +184,17 @@ zh	speech		(?<!言)(?<!国)语障碍	言语障碍
 zh	essential.*		遗传必需	遗传性特发性
 zh	epidermolysis bullosa		表皮松解 ?bullosa	大疱性表皮松解症
 zh	seizures.*familial|familial.*seizures		(?<=家族性)癫痫(?=，|$)	癫痫发作
+zh	beneath the diaphragm		腹膜下	膈下
+zh	myeloblasts?	medulloblast.*	髓母细胞	原始粒细胞
+zh	theca cells?		包衣细胞|卵泡细胞	卵泡膜细胞
+zh	developmental hypoplasia		发育性低增生|发育性低下|发育性低缺	发育不全
+zh	spinal cord		脊损伤	脊髓损伤
+zh	femoral necks?		股颈	股骨颈
+zh	femoral.*		股发育不良	股骨发育不良
+zh	missing radius		半径骨	桡骨
+zh	corynebacterium		柯林德氏杆菌	棒状杆菌
+zh	tendon reflexes		brisk tendon reflexes	腱反射活跃
+zh	proximal spinal muscular atrophy		脊部肌萎缩症	近端脊髓性肌萎缩症
+zh	bone fractures		脊肌萎缩症	脊髓性肌萎缩症
+zh	pelvic dysplasia.*		下肢肢体发育不良-关节挛缩综合征	骨盆发育不良-下肢关节挛缩综合征
+zh	charcot-marie-tooth		Charcot-Marie-Tooth ?病?|夏科-马里-图斯病?	夏科-马里-图思病
