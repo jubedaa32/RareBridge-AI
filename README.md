@@ -39,6 +39,7 @@ js/model/         Turns database records into a page model
 js/data/          Fabry example page, list of often searched conditions
 js/views/         Builds what is on screen
 data/i18n/        Translations of every condition, made by tools/build-library
+data/audio/       Recordings that the Listen buttons play
 tools/            Rebuilds data/i18n (not needed to run the site)
 tests/            Unit tests, including one that fails when a condition lacks a translation
 ```
@@ -81,6 +82,18 @@ After a change, run `pack.py`. It also lists anything still missing.
 
 To add a language, copy `js/i18n/en.js`, translate it, and add it to both lists in `js/i18n/index.js`.
 The tests fail if a string is missing.
+
+## Recordings
+
+The Listen buttons and "Say it in English" play `data/audio/<language>/<file>.mp3` when every text in
+that part has a recording. Otherwise the most natural voice on the reader's device reads it. **There are
+no recordings yet.**
+
+`tools/audio/script.csv` lists the texts to record, with the file name for each. They are the fixed
+texts: urgent signs, next steps, care tips, the Alzheimer's guide, the interpreter card and the doctor
+phrases. Descriptions, symptom and medicine names and Wikipedia introductions differ on every page and
+are not in it. After adding files, run `node tools/audio/script.mjs index`. A text that is edited later
+needs a new recording; until then the device reads it.
 
 ## Links
 

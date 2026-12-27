@@ -1,9 +1,9 @@
 import { h, icon } from '../lib/dom.js';
-import { lang, language, t } from '../i18n/index.js';
+import { lang, t } from '../i18n/index.js';
 import { state } from '../state.js';
 import { popularFor } from '../data/popular.js';
 import { condition } from '../services/library.js';
-import { canSpeak, speak, stopSpeaking } from '../services/speech.js';
+import { canSpeak, loadRecordings, speak, stopSpeaking } from '../services/speech.js';
 import { audienceRow, levelRow } from './shell.js';
 import { translatedInto } from './translated.js';
 import { buildSection, READ_ALOUD, SECTIONS_FOR } from './sections.js';
@@ -15,11 +15,11 @@ function listenButton(body) {
   function paint(on) { playing = on; button.replaceChildren(icon(on ? 'stop' : 'sound'), t(on ? 'stop' : 'listen')); }
   function toggle() {
     if (playing) { stopSpeaking(); return; }
-    const text = [...body.querySelectorAll('p:not(.source), li, h3')].filter((n) => !n.querySelector('p, li'))
+    const parts = [...body.querySelectorAll('p:not(.source), li, h3')].filter((n) => !n.querySelector('p, li'))
       .map((n) => n.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean)
-      .map((s) => (/[.!?؟।。：:]$/.test(s) ? s : `${s}${lang() === 'zh' ? '。' : '.'}`)).join(' ');
+      .map((s) => (/[.!?؟।。：:]$/.test(s) ? s : `${s}${lang() === 'zh' ? '。' : '.'}`));
     status.textContent = '';
-    if (speak(text, language().speech, () => paint(false))) paint(true);
+    if (speak(parts, lang(), () => paint(false))) paint(true);
     else status.textContent = t('noVoice');
   }
   paint(false);
@@ -53,6 +53,7 @@ async function shareLink(button) {
 
 export function diseaseView(d, { change }) {
   const ids = SECTIONS_FOR[state.audience];
+  loadRecordings(lang());
   const name = h('h1', { tabindex: '-1' });
   paintName(name, d);
 
