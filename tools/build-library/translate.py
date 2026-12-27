@@ -1,11 +1,11 @@
 """Translate condition names, descriptions and symptom names with local translation models.
 
-    python3 translate.py <work folder> <language> <names|symptoms|texts|words> <marian|nllb|hy> [seconds]
+    python3 translate.py <work folder> <language> <names|symptoms|texts|words> <marian|nbest|hy|parts> [seconds]
 
 marian  Helsinki-NLP opus-mt models, converted with ct2-transformers-converter: Spanish and
         Arabic (opus-mt-tc-big, CC-BY-4.0), Hindi and Bengali (opus-mt-tc-bible-big, Apache-2.0)
-nllb    NLLB-200 distilled 1.3B for ctranslate2 (CC-BY-NC-4.0, so not for commercial use): second
-        try at Hindi and Bengali names, which the first model sometimes leaves half in English
+nbest   The same models: the first of their ten best answers that passes the checks
+parts   Long names, one finding at a time, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
         at whatever the others got wrong, this time with the glossary in the request
             llama-server -m Hy-MT3-1.8B-Q4_K_M.gguf --port 8131 -t 4 -c 24576 -np 32
@@ -45,7 +45,11 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'glossary.tsv
 # Words that are only ever here because the English one has a second meaning: abduction, arrest,
 # vessel, contracture, girdle, salivary, aortic, pupil, orbital, gaze.
 WRONG = {'es': r'secuestro de|¿', 'zh': r'绑架|逮捕|船只|合同', 'hi': r'अपहरण|गिरफ्तार|पोत|अनुबंध|छात्र|लंगोट|बुकमार्क|मैनीक्योर|अदरक',
-         'ar': r'اختطاف|اعتقال|سفينة|العقود|المداري|مدارية|شهواني|المخدرات', 'bn': r'অপহরণ|গ্রেপ্তার|গ্রেফতার|জাহাজ|চুক্তি|ছাত্র|বুকমার্ক|গাড়ি|গাড়ি|লবণাক্ত|মহাজাগতিক|আর্কটিক'}
+         'ar': r'الكتائب|كتائب|كتيبة|الهلوس|اختطاف|اعتقال|سفينة|العقود|المداري|مدارية|المدارية|شهواني|المخدرات', 'bn': r'বেশ্যা|অপহরণ|গ্রেপ্তার|গ্রেফতার|জাহাজ|চুক্তি|ছাত্র|বুকমার্ক|গাড়ি|গাড়ি|লবণাক্ত|মহাজাগতিক|আর্কটিক'}
+# Diseases that must not turn up unless the English is about them.
+INTRUDERS = {'es': r's[ií]filis|viruela|rabia|lepra|diabetes|malaria', 'zh': r'梅毒|天花|狂犬|麻风|疟疾|麻疹|糖尿病', 'hi': r'सिफलिस|उपदंश|चेचक|रेबीज|कुष्ठ|मलेरिया|खसरा|मधुमेह',
+             'ar': r'زهري|جدري|داء الكلب|الجذام|السكري|الملاريا|الحصبة', 'bn': r'সিফিলিস|গুটিবসন্ত|জলাতঙ্ক|কুষ্ঠ|ম্যালেরিয়া|ম্যালেরিয়া|ডায়াবেটিস|ডায়াবেটিস'}
+MENTIONED = re.compile(r'syphil|lue[st]|trepon|pox|variola|vaccinia|rabi|hydrophob|lepr|hansen|malaria|plasmod|measl|rube|morbil|diabet|insulin|mody', re.I)
 SMALL = set('of the and or with without in to due by a an for from not type is on at as than'.split())
 SMALL |= set('de del la las el los y o e con sin por en a al debido का की के को में से और या पर এর ও এবং বা'.split())
 words = lambda text: [w for w in re.split(r'[\s\-/,()،.–;:]+', text) if w and not w.isdigit() and w.lower() not in SMALL]
@@ -56,6 +60,21 @@ def tidy(text):
     return re.sub(r'\b[A-Z]{7,}\b', lambda m: m[0].lower(), re.sub('[\u2010-\u2015]', '-', text)).replace('\ufffd', '"')
 
 
+# Known wrong senses with one right answer ("arrest": arrested by police -> stopped). Whole words only,
+# and not when the English also has a word ("unless") that the wrong one could rightly stand for.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'repairs.tsv'), encoding='utf8') as file:
+    REPAIRS = [(row['lang'], re.compile(rf"\b({row['en']})\b", re.I), re.compile(row['unless'] or '(?!)', re.I), re.compile(rf"(?<![\w\u0900-\u09ff])({composed(row['wrong'])})(?![\w\u0900-\u09ff])"), composed(row['right']))
+               for row in csv.DictReader(file, delimiter='\t')]
+
+
+def repair(english, text, lang):
+    text = composed(text)
+    for language, trigger, unless, wrong, right in REPAIRS:
+        if language == lang and trigger.search(english) and not unless.search(english):
+            text = wrong.sub(right, text)
+    return text
+
+
 LEFTOVER = re.compile(r'(?<![A-Za-z0-9])(?<![A-Za-z0-9]-)[A-Za-z]?[a-z]{3,}(?![A-Za-z0-9])')
 
 
@@ -64,17 +83,37 @@ def leftovers(text, long):
     return [w for w in LEFTOVER.findall(text) if len(w) > 4 and not (long and w[0].isupper())]
 
 
+SOUNDS = [(r'(.)\1', r'\1'), ('^x', 'ز'), ('^a', 'أ'), ('^(eu|ou|o|u)', 'أو'), ('^[ei]', 'إ'), ('e$', ''), ('tion$', 'شن'), ('ph', 'ف'), ('th', 'ث'), ('sh|sch', 'ش'),
+          ('ch|ck|kh', 'ك'), ('qu', 'كو'), ('ae|oe|ee|ei|ie', 'ي'), ('oo|ou|eu', 'و'), ('c(?=[eiyي])', 'س'), ('x', 'كس'), ('[ckq]', 'ك'), ('b|p', 'ب'), ('t', 'ت'), ('j', 'ج'), ('d', 'د'),
+          ('r', 'ر'), ('z', 'ز'), ('s', 'س'), ('g', 'غ'), ('f|v', 'ف'), ('l', 'ل'), ('m', 'م'), ('n', 'ن'), ('h', 'ه'), ('[ouw]', 'و'), ('[iy]', 'ي'), ('a', 'ا'), ('e', '')]
+
+
+def spell(word):
+    """A rare term or a surname in Arabic letters, by sound. The models invent meanings for these."""
+    word = word.lower()
+    for sound, letters in SOUNDS:
+        word = re.sub(sound, letters, word)
+    return word
+
+
 def load(folder, lang):
     """Every translation so far, with leftover English words filled in."""
     path = f'{folder}/{lang}.jsonl'
     rows = [json.loads(line) for line in open(path, encoding='utf8')] if os.path.exists(path) else []
     if lang in ('hi', 'bn', 'ar'):
         table = {}
+        if lang == 'ar':
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words-ar.tsv'), encoding='utf8') as file:
+                table = {row['en']: row['ar'] for row in csv.DictReader(file, delimiter='\t')}
         for row in rows:
             if row['e'].isalpha() and not problem(row['e'], row['t'], lang):
                 table.setdefault(row['e'].lower(), row['t'].strip(' .।'))
         for row in rows:
-            row['t'] = LEFTOVER.sub(lambda m: table.get(m[0].lower(), m[0]) if len(m[0]) > 4 else m[0], row['t'])
+            row['t'] = repair(row['e'], row['t'], lang)
+            for _ in range(2):  # Twice, for words joined by a hyphen.
+                row['t'] = LEFTOVER.sub(lambda m: table.get(m[0].lower(), m[0]) if len(m[0]) > 4 else m[0], row['t'])
+            if lang == 'ar' and len(leftovers(row['t'], False)) <= max(2, len(words(row['e'])) / 6):
+                row['t'] = LEFTOVER.sub(lambda m: spell(m[0]) if len(m[0]) > 4 else m[0], row['t'])
     return rows
 
 
@@ -128,6 +167,8 @@ def problem(english, text, lang):
         return 'unknown character'
     if re.search(composed(WRONG[lang]), composed(text)) and not re.search(r'\?|misuse|abuse|addict|illicit|opioid|narcotic|students?\b', english):
         return 'wrong sense'
+    if re.search(composed(INTRUDERS[lang]), composed(text)) and not MENTIONED.search(english):
+        return 'another disease'
     # A name with fewer words than the English has usually lost one ("dilated", "acquired").
     if lang != 'zh' and len(english) < 80 and not english.endswith('.') and len(words(text)) < len(words(english)):
         return 'lost word'
@@ -139,7 +180,7 @@ def problem(english, text, lang):
 
 
 def ask(english, lang, temperature=0.0, hints=True):
-    words = [(m[0], row[lang].split('|')[0]) for pattern, row in GLOSSARY if (m := pattern.search(english))] if hints else []
+    words = [(m[0], row[lang].split('|')[0]) for pattern, row in GLOSSARY if '\\w' not in row['en'] and row[lang] and (m := pattern.search(english))] if hints else []
     prompt = (ASK_TERM if english.isalpha() else ASK).format(LANGUAGES[lang], english)
     if words:
         prompt = 'Reference the following translations:\n' + '\n'.join(f'{a} translates to {b}' for a, b in words) + '\n\n' + prompt
@@ -171,30 +212,72 @@ def by_sentence(translate):
     return run
 
 
-def marian(lang):
+def marian(lang, choices=1):
     import ctranslate2, sentencepiece
     name, start = MARIAN[lang]
     source, target = (sentencepiece.SentencePieceProcessor(model_file=f'models/{name}/{x}.spm') for x in ('source', 'target'))
     model = ctranslate2.Translator(f'ct2/{name}', device='cpu', inter_threads=4, intra_threads=1, compute_type='int8')
 
+    def best(english, answers):
+        """The first answer that passes every check, else one that only has a word left in English."""
+        answers = [re.sub(r'\s+', ' ', target.decode(answer)).strip() for answer in answers]
+        why = [problem(english, repair(english, answer, lang), lang) for answer in answers]
+        for wanted in (None, 'partly English'):
+            if wanted in why:
+                return answers[why.index(wanted)]
+        return answers[0]
+
     def translate(batch):
-        out = model.translate_batch([start + source.encode(x, out_type=str) + ['</s>'] for x in batch], beam_size=3,
-                                    max_batch_size=1024, batch_type='tokens', max_decoding_length=400)
-        return [re.sub(r'\s+', ' ', target.decode(o.hypotheses[0])).strip() for o in out]
+        out = model.translate_batch([start + source.encode(x, out_type=str) + ['</s>'] for x in batch], beam_size=max(3, choices),
+                                    num_hypotheses=choices, max_batch_size=1024 // choices, batch_type='tokens', max_decoding_length=400)
+        return [best(x, o.hypotheses) for x, o in zip(batch, out)]
     return by_sentence(translate)
 
 
-def nllb(lang):
-    import ctranslate2
-    from tokenizers import Tokenizer
-    tokens, target = Tokenizer.from_file('ct2/nllb/tokenizer.json'), {'hi': 'hin_Deva', 'bn': 'ben_Beng'}[lang]
-    model = ctranslate2.Translator('ct2/nllb', device='cpu', inter_threads=4, intra_threads=1, compute_type='int8')
+def nbest(lang):
+    return marian(lang, 10)
 
-    def translate(batch):
-        out = model.translate_batch([['eng_Latn'] + tokens.encode(t, add_special_tokens=False).tokens + ['</s>'] for t in batch],
-                                    beam_size=2, target_prefix=[[target]] * len(batch), max_batch_size=1024, batch_type='tokens', max_decoding_length=300)
-        return [tokens.decode([i for w in o.hypotheses[0][1:] if (i := tokens.token_to_id(w)) is not None]).strip() for o in out]
-    return by_sentence(translate)
+
+SYNDROME = {'es': 'síndrome de {}', 'zh': '{}综合征', 'hi': '{} सिंड्रोम', 'ar': 'متلازمة {}', 'bn': '{} সিনড্রোম'}
+INHERITED = {
+    'autosomal dominant': {'es': 'autosómica dominante', 'zh': '常染色体显性', 'hi': 'ऑटोसोमल डोमिनेंट', 'ar': 'جسمي سائد', 'bn': 'অটোসোমাল ডমিন্যান্ট'},
+    'autosomal recessive': {'es': 'autosómica recesiva', 'zh': '常染色体隐性', 'hi': 'ऑटोसोमल रिसेसिव', 'ar': 'جسمي متنحي', 'bn': 'অটোসোমাল রিসেসিভ'},
+    'type': {'es': 'tipo', 'zh': '型', 'hi': 'टाइप', 'ar': 'النوع', 'bn': 'টাইপ'}}
+
+
+def parts(folder, lang):
+    """Long names such as "microcephaly-short stature-limb anomalies syndrome", one finding at a time."""
+    known = {}
+    for row in load(folder, lang):
+        if not problem(row['e'], row['t'], lang):
+            known.setdefault(row['e'].lower(), row['t'].strip(' .।。'))
+    for english, name in INHERITED.items():
+        known[english] = name[lang]
+    engine = nbest(lang) if lang in MARIAN else hy(lang)
+
+    def split(name):
+        syndrome = re.fullmatch(r'(.*\w) syndrome', name)
+        body = syndrome[1] if syndrome else name
+        pieces = re.split(r'(, (?:and )?| - |-(?=[a-z]{4,})(?!related|linked|like|onset|type|associated|induced|dependent|negative|positive|specific|cell))', body)
+        out = []
+        for piece in pieces:  # "autosomal recessive 12", "type 2A"
+            numbered = re.fullmatch(r'(.*[a-z]) (\d+[A-Za-z]{0,2}|[A-Z])', piece)
+            out += [numbered[1], ' ' + numbered[2]] if numbered else [piece]
+        return bool(syndrome), out
+
+    is_text = lambda piece: re.search('[A-Za-z]{3}', piece) and not piece.startswith(', ')
+
+    def run(batch):
+        names = [split(name) for name in batch]
+        new = sorted({x for _, pieces in names for x in pieces if is_text(x) and x.lower() not in known})
+        for english, text in zip(new, engine(new) if new else []):
+            known[english.lower()] = text.strip(' .।。')
+        out = []
+        for syndrome, pieces in names:
+            text = ''.join(known[x.lower()] if is_text(x) else re.sub('^, and $', ', ', x).replace(',', {'ar': '،', 'zh': '，'}.get(lang, ',')) for x in pieces)
+            out.append(SYNDROME[lang].format(text) if syndrome else text)
+        return out
+    return run
 
 
 def main(folder, lang, part, engine, seconds=6900):
@@ -212,7 +295,7 @@ def main(folder, lang, part, engine, seconds=6900):
     print(lang, part, engine, 'to do', len(todo), 'characters', sum(map(len, todo)), flush=True)
     if not todo:
         return
-    run, start, bad, chars, size = globals()[engine](lang), time.time(), 0, 0, 256
+    run, start, bad, chars, size = parts(folder, lang) if engine == 'parts' else globals()[engine](lang), time.time(), 0, 0, 256
     with open(path, 'a', encoding='utf8') as out:
         for i in range(0, len(todo), size):
             batch = todo[i:i + size]

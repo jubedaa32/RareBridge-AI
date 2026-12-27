@@ -1,0 +1,121 @@
+lang	en	unless	wrong	right
+hi	recessive	develop|hypoplas|immatur|recession	मंदी|रिसेप्टिव|अविकसित|अवकाश|रिसेप्शन|रिसेसन	रिसेसिव
+hi	contractures?	contracting	अनुबंधों|संविदाओं	संकुचनों
+hi	contractures?	contracting	अनुबंध|संविदा	संकुचन
+hi	vessels?		जहाजों|पोतों	वाहिकाओं
+hi	vessels?		जहाज|पोत	वाहिका
+hi	arrest		गिरफ्तारी|गिरफ्तार	रुकावट
+hi	ring|signet		बुकमार्क	सिग्नेट
+hi	pupil\w*		छात्रों|छात्र	पुतली
+hi	abduction		अपहरण	एबडक्शन
+hi	joints?	combin|common|shar|united|jointly	संयुक्त	जोड़
+hi	seizures?		जब्ती|जब्त	दौरे
+hi	benign	malignan	बेनिन	बिनाइन
+hi	benign	malignan	लाभकारी	सौम्य
+hi	malignan\w*	benign|harm	दुर्भावनापूर्ण	घातक
+hi	aort\w*		एरोटिक|एरोटा|एर्टिक	महाधमनी
+hi	nails?		नेल|कील	नाखून
+hi	sarcoma\w*		सरकोमा	सारकोमा
+hi	muscle|muscles	nerv|ligament|neur	स्नायु|मस्कल	मांसपेशी
+hi	girdle		कमरबंद|पट्टा|गिर्डल	गर्डल
+hi	palat\w*	lock|rhythm	पैलेस|महल	तालु
+hi	metaphys\w*	metasta|metaphor	रूपक	मेटाफिसियल
+hi	discharge	function	निर्वहन	स्राव
+hi	deafness		बहरेपन	बहरापन
+hi	jaw|mandib\w*		मंडीबुलर|मैनीबल|मैनडिबल	जबड़ा
+hi	liver		लीवर	लिवर
+hi	hepatic		हिपेक्टिक	हेपेटिक
+hi	rod	penis|penile|road	रोड	रॉड
+hi	orbit\w*		कक्षाओं|कक्षाएं|कक्षा	नेत्र कोटर
+hi	plantar	plant |transplant|implant	रोपण|संयंत्र|प्लाटर	प्लांटर
+hi	lungs?		लंग|लुंग	फेफड़े
+hi	gaze	blur|fog|haz	धुंध	दृष्टि
+hi	arter\w*		कलाकृतियों	धमनियों
+hi	cutis laxa		लेक्सस|लेक्सा|लंगोट	लैक्सा
+hi	epilep\w*		मिर्गिक	मिर्गी
+hi	gum|gums|gingiva\w*		अदरक	मसूड़े
+hi	mandib\w*		मैनीक्योर	मैंडिबुलर
+bn	benign	malignan	বিনয়ী|সৌখিন|ক্ষতিকারক	সৌম্য
+bn	malignan\w*	benign|harm	ক্ষতিকারক	ম্যালিগন্যান্ট
+bn	seizures?		জব্দ|জখম	খিঁচুনি
+bn	stature	postur|habitus	মর্যাদা|অঙ্গবিন্যাস|স্ট্যাচুর|স্ট্যাচার|স্ট্যাচু	উচ্চতা
+bn	joints?	combin|common|shar|united|jointly	যৌথের|যুগ্মের	জয়েন্টের
+bn	joints?	combin|common|shar|united|jointly	যৌথ|যুগ্ম	জয়েন্ট
+bn	recessive	develop|hypoplas|immatur|recession	রিসিভ|রেসিভ|রেসিসিভ	রিসেসিভ
+bn	gait		গাইট|গ্যাট	হাঁটার ধরন
+bn	pancrea\w*		প্যানক্রিয়েটিক|প্যানক্রিটিক|প্যানক্রিরিয়া	প্যানক্রিয়াটিক
+bn	nasal		অনুনাসিক	নাসিকা
+bn	aort\w*		অ্যারোটিক|অ্যারোটা|অ্যারটিক|আর্কটিক|মহাজাগতিক	মহাধমনী
+bn	nails?		পেরেক	নখ
+bn	skin		স্কিন	ত্বক
+bn	palat\w*	lock|rhythm	তালা|প্রাসাদ	তালু
+bn	palat\w*	lock|rhythm	প্যালাটাল	প্যালেট
+bn	rect\w*		রেকটাল	রেক্টাল
+bn	rect\w*		রেকটমের	মলাশয়ের
+bn	rect\w*		রেকটম	মলাশয়
+bn	salivary		লবণাক্ত|লবণ|স্যালিভারি	লালা
+bn	soles?|plantar		সোলসের|সোলস	পায়ের তলা
+bn	plantar	plant |transplant|implant	উদ্ভিদ|প্ল্যাটার|প্লান্টার	প্ল্যান্টার
+bn	girdle		গাড়ি|গার্ডেল|গার্ডাল|বেল্ট|পটল	গার্ডল
+bn	bile	bill	বিলের|বিলে|বিল|বাইল	পিত্ত
+bn	inflam\w*	burn|irritat	ইনফ্ল্যামেটরি|ইনফ্ল্যামারেটরি	ইনফ্লেমেটরি
+bn	inflam\w*	burn|irritat	জ্বালা	প্রদাহ
+bn	penis|penile		পেনিল|পেনিস	পেনাইল
+bn	intellectual	scien	বৈজ্ঞানিক|বুদ্ধিজীবী	বৌদ্ধিক
+bn	hereditary	trib	উপজাতীয়|হেরেডিটারি	বংশগত
+bn	cornea\w*		কর্নেল|কর্নিল	কর্নিয়াল
+bn	gallbladder		গালব্লাডার|গ্যালব্লাডার|গ্যালব্ল্যাডার|গ্যালব্লাস্টার|গালব্লাস্টার	পিত্তথলি
+bn	limbs?		গাড়ি	অঙ্গ
+bn	orbit\w*		কক্ষপথের	অক্ষিকোটরের
+bn	orbit\w*		কক্ষপথে|কক্ষপথ	অক্ষিকোটর
+bn	mandib\w*|jaw		ম্যান্ডেবলের	চোয়ালের
+bn	mandib\w*|jaw		ম্যান্ডেবল|ম্যানিবুলার	চোয়াল
+bn	palsy		প্যালসির|প্যারিসির	পলসির
+bn	palsy		প্যালসিয়া|প্যালসি|প্যারিসি	পলসি
+bn	squamous		স্কোয়ামস	স্কোয়ামাস
+bn	lungs?		লাং	ফুসফুস
+bn	stool|fecal		ফেকাল|স্টুল	মল
+bn	esophag\w*		এসফেজিয়াল	এসোফেজিয়াল
+bn	drugs?	abuse|addict|misuse|depend|illicit|opioid	মাদকদ্রব্যের|মাদকের	ওষুধের
+bn	drugs?	abuse|addict|misuse|depend|illicit|opioid	মাদকদ্রব্য|মাদক	ওষুধ
+bn	gingiva\w*		জিঙ্গিভাল|গিংভাল	জিঞ্জিভাল
+bn	placent\w*		প্লেসেন্টাল	প্লাসেন্টাল
+bn	vagina\w*		ভ্যাজিনাল|ভ্যাগিনাল	যোনি
+bn	bowel		বোয়েল|বৌল|বৌয়েল	অন্ত্র
+bn	contractures?	contracting	চুক্তিগুলির|চুক্তিগুলি|কনট্রাক্টর|চুক্তির|চুক্তি	সংকোচন
+bn	follicular		কলিকুলার	ফলিকুলার
+bn	vessels?		জাহাজগুলির|জাহাজের	রক্তনালীর
+bn	vessels?		জাহাজগুলি|জাহাজ	রক্তনালী
+bn	signet	signal	বুকমার্ক|সিগার	সিগনেট
+bn	arrest		গ্রেপ্তার|গ্রেফতার	বন্ধ হওয়া
+bn	pupil\w*		ছাত্রদের|ছাত্র|পুতুল	চোখের মণি
+bn	abduction		অপহরণ	অ্যাবডাকশন
+bn	polydactyly		পলিডাকটিলি	পলিড্যাক্টিলি
+bn	cleft	split	ক্লিফ্ট	ক্লেফ্ট
+bn	cleft	split	স্প্লিট	ফাটা
+bn	palate	throat|neck|goit	গলার|গলা	তালু
+ar	phalan\w*		الكتائب|كتائب|كتيبة	السلاميات
+ar	halluc\w*|hallux		والهلوسة|الهلوسة	الإبهام
+ar	drugs?	abuse|addict|misuse|depend|illicit|opioid	المخدرات	الأدوية
+ar	orbit\w*		المدارية|مدارية|المداري|مداري	الحجاجي
+ar	arrest		اعتقال	توقف
+ar	joints?	combin|common|shar|united|jointly	المشتركة|المشترك	المفصلي
+ar	vessels?		السفن|سفن|سفينة	الأوعية
+ar	contractures?	contracting	العقود|عقود	التقفعات
+ar	rod	penis|penile|road	رود|القضيب|قضيب	العصي
+ar	seizures?		المضبوطات|مضبوطات	نوبات الصرع
+ar	pupil\w*		التلاميذ|تلاميذ|تلميذ|الطلاب	الحدقة
+ar	coloboma\w*	colon|colorect	ورم القولون|سرطان القولون	الثلامة
+ar	metaphys\w*	metasta|metaphor	النقائل|نقائل	الكراديس
+ar	signet	signal	إشارة|التوقيع|سيغنيت	خاتم
+ar	aort\w*		أورطي	أبهري
+ar	susceptibility	allerg|sensitiv	الحساسية|حساسية	القابلية للإصابة
+hi	dominant	key|gene that	कुंजी	प्रभावी
+bn	dominant	key	কী	প্রকট
+ar	nails?		مسمار|المسمار|مسامير|المسامير	الأظافر
+ar	(?<!heat )strokes?	volume	ضربة	سكتة
+ar	uter\w*		أوتيرين	الرحم
+hi	aort\w*		महाकाव्य	महाधमनी
+ar	orbit\w*		المدار|مدار	الحجاج
+ar	seizures?		والمضبوطات|ومضبوطات	ونوبات الصرع
+ar	seizures?		بالمضبوطات|بمضبوطات	بنوبات الصرع

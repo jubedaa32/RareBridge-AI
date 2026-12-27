@@ -123,3 +123,20 @@ ventricular septal	tabique|septal|interventricular	室间隔	वेंट्र�
 susceptibility	susceptib|predisposici	易感	संवेदनशीलता|प्रवृत्ति|संभावना|ग्रहणशील	قابلية|استعداد|القابلية	সংবেদনশীলতা|প্রবণতা|ঝুঁকি
 squamous	escamos	鳞	स्क्वैमस|स्क्वामस|शल्की	حرشفي	স্কোয়ামাস|স্কোয়ামাস|আঁশযুক্ত
 labor|labour	parto	分娩|产程|产	प्रसव	مخاض|ولادة|الولادة	প্রসব
+\w*calc[a]?emi[ac]\w*	calc|calci	钙	कैल्स|कैल्श|कैल्सि	كالس	ক্যালস|ক্যালশি|ক্যালসি
+\w*kal[a]?emi[ac]\w*	cali[eé]|pot[aá]s|calem	钾	कलेमि|केलेमि|कैलिमि|कैलेमि|कालेमि|पोटैश|पोटाश	بوتاس|كاليم|كالي	ক্যালেমি|ক্যালিমি|কালেমি|কেলেমি|ক্যালিয়েমি|পটাশ|পটাসি
+hyper(?:calc|kal|glyc|natr|tens|thyro|parathyro|ton|magnes|phosph|insulin|lipid|telor|gonad|activ|reflex|pigment|troph|plas)\w*	hiper|alt|exces|aument|elevad	高|过|亢|多|增|肥|强|厚|深	हाइपर|उच्च|अधिक|अति|बढ़|ऊंच	فرط|ارتفاع|زيادة|تضخم|مفرط|ضخام|تباعد|مرتفع|ضغط|هايبر|هيبر	হাইপার|উচ্চ|অতি|বৃদ্ধি|বেশি
+hypo(?:calc|kal|glyc|natr|tens|thyro|parathyro|ton|magnes|phosph|telor|gonad|activ|reflex|pigment|plas)\w*	hipo|baj|dismin|falta|insuf	低|减|不足|缺|少|发育不|弱|不全	हाइपो|निम्न|कम|अल्प|न्यून|घट	نقص|انخفاض|قصور|ضعف|هيبو|قلة|صغر|هايبو|ناقص|هبوط|منخفض	হাইপো|নিম্ন|কম|হ্রাস|অভাব|স্বল্প|ঘাটতি
+urethra|urethral	uretra	尿道	मूत्रमार्ग|मूत्र मार्ग|यूरेथ्र	الإحليل|إحليل|مجرى البول	মূত্রনালী|মূত্রনালি|ইউরেথ্র
+esophagus|esophageal	es[oó]f	食管|食道	ग्रासनली|अन्नप्रणाली|एसोफ|इसोफ|अन्ननली|ओसोफ	المريء|مريء|مريئ	খাদ্যনালী|খাদ্যনালি|ইসোফ|এসোফ|অন্ননালী|ওসোফ|খাদ্যনালি
+intestine|intestines|intestinal|bowel	intestin	肠	आंत|आँत|इंटेस्ट	أمعاء|معوي|معاء	অন্ত্র|আন্ত্রিক|ইনটেস্ট|ইন্টেস্ট
+placenta|placental	placent	胎盘	प्लेसेंटा|प्लेसेंट|अपरा|गर्भनाल	مشيم	প্লাসেন্টা|প্লাসেন্ট|গর্ভফুল|অমরা
+retina|retinal	retin	视网膜	रेटिना|रेटिन|दृष्टिपटल	شبكي	রেটিনা|রেটিন|অক্ষিপট
+throat|pharynx|pharyngeal	garganta|faring	咽|喉	गला|गले|ग्रसनी|फैरिन|फेरिन	حلق|بلعوم	গলা|ফ্যারিন|গলবিল|গ্রসনী
+nose|nasal	nariz|nasal	鼻	नाक|नासिका|नेज़ल|नासा|नेजल|नासल	أنف|الأنف	নাক|নাসা|নাসিকা|ন্যাসাল
+lymph node|lymph nodes	ganglio	淋巴结	लिम्फ नोड|लसीका|लिम्फ	العقد|عقدة|عقد|الغدد	লিম্ফ নোড|লসিকা|লিম্ফ
+syphilis|syphilitic	s[ií]fil	梅毒	सिफलिस|सिफिलिस|उपदंश	زهري|سفلس	সিফিলিস
+coloboma|colobomas|colobomatous	colobom	缺损	कोलोबोमा|कोलोबोम|कॉलोबोम	ثلام|كولوبوم	কোলোবোমা|কোলোবোম|কলোবোম
+metaphysis|metaphyses|metaphyseal	met[aá]fis	干骺	मेटाफ	كردوس|كراديس|الكراديس|ميتاف	মেটাফ
+polydactyly	polidactil	多指|多趾	पॉलीडैक्ट|पॉलीडाक्ट|पोलीडैक्ट|बहु|अतिरिक्त	تعدد الأصابع|تعدد|بوليدا|كثرة الأصابع|زائدة	পলিড্যাক্ট|পলিডাক্ট|পলিড্যাকট|অতিরিক্ত
+sepsis|septic	sepsis|séptic|septic	脓毒|败血|感染	सेप्सिस|सेप्टिक	إنتان|تعفن|تسمم	সেপসিস|সেপটিক
