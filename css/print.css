@@ -1,0 +1,9 @@
+/* Paper version. With the interpreter card or the doctor's sheet open, only that prints. */
+.site-header, .site-footer, .contents, .choice-row, .actions, .listen, .skip, .tools, #visit { display: none !important; }
+.disease-head, .show-card { padding: 0; background: none; color: #000; }
+.show-own { color: #000; }
+.disease-body { display: block; }
+.section { break-inside: avoid-page; margin-bottom: 1.5rem; }
+dialog .button { display: none; }
+body:has(dialog[open]) > :not(dialog) { display: none; }
+dialog[open] { position: static; width: 100%; max-height: none; overflow: visible; }

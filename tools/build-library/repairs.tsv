@@ -1,0 +1,382 @@
+lang	en	unless	wrong	right
+hi	recessive	develop|hypoplas|immatur|recession	मंदी|रिसेप्टिव|अविकसित|अवकाश|रिसेप्शन|रिसेसन	रिसेसिव
+hi	contractures?	contracting	अनुबंधों|संविदाओं	संकुचनों
+hi	contractures?	contracting	अनुबंध|संविदा	संकुचन
+hi	vessels?		जहाजों|पोतों	वाहिकाओं
+hi	vessels?		जहाज|पोत	वाहिका
+hi	arrest		गिरफ्तारी|गिरफ्तार	रुकावट
+hi	ring|signet		बुकमार्क	सिग्नेट
+hi	pupil\w*		छात्रों|छात्र	पुतली
+hi	abduction		अपहरण	एबडक्शन
+hi	joints?	combin|common|shar|united|jointly	संयुक्त	जोड़
+hi	seizures?		जब्ती|जब्त	दौरे
+hi	benign	malignan	बेनिन	बिनाइन
+hi	benign	malignan	लाभकारी	सौम्य
+hi	malignan\w*	benign|harm	दुर्भावनापूर्ण	घातक
+hi	aort\w*		एरोटिक|एरोटा|एर्टिक	महाधमनी
+hi	nails?		नेल|कील	नाखून
+hi	sarcoma\w*		सरकोमा	सारकोमा
+hi	muscle|muscles	nerv|ligament|neur	स्नायु|मस्कल	मांसपेशी
+hi	girdle		कमरबंद|पट्टा|गिर्डल	गर्डल
+hi	palat\w*	lock|rhythm	पैलेस|महल	तालु
+hi	metaphys\w*	metasta|metaphor	रूपक	मेटाफिसियल
+hi	discharge	function	निर्वहन	स्राव
+hi	deafness		बहरेपन	बहरापन
+hi	jaw|mandib\w*		मंडीबुलर|मैनीबल|मैनडिबल	जबड़ा
+hi	liver		लीवर	लिवर
+hi	hepatic		हिपेक्टिक	हेपेटिक
+hi	rod	penis|penile|road	रोड	रॉड
+hi	orbit\w*		कक्षाओं|कक्षाएं|कक्षा	नेत्र कोटर
+hi	plantar	plant |transplant|implant	रोपण|संयंत्र|प्लाटर	प्लांटर
+hi	lungs?		लंग|लुंग	फेफड़े
+hi	gaze	blur|fog|haz	धुंध	दृष्टि
+hi	arter\w*		कलाकृतियों	धमनियों
+hi	cutis laxa		लेक्सस|लेक्सा|लंगोट	लैक्सा
+hi	epilep\w*		मिर्गिक	मिर्गी
+hi	gum|gums|gingiva\w*		अदरक	मसूड़े
+hi	mandib\w*		मैनीक्योर	मैंडिबुलर
+bn	benign		বিনয়ী|সৌখিন	সৌম্য
+bn	benign	malignan	ক্ষতিকারক	সৌম্য
+bn	malignan\w*	benign|harm	ক্ষতিকারক	ম্যালিগন্যান্ট
+bn	seizures?		জব্দ|জখম	খিঁচুনি
+bn	stature	postur|habitus	মর্যাদা|অঙ্গবিন্যাস|স্ট্যাচুর|স্ট্যাচার|স্ট্যাচু	উচ্চতা
+bn	joints?	combin|common|shar|united|jointly	যৌথের|যুগ্মের	জয়েন্টের
+bn	joints?	combin|common|shar|united|jointly	যৌথ|যুগ্ম	জয়েন্ট
+bn	recessive	develop|hypoplas|immatur|recession	রিসিভ|রেসিভ|রেসিসিভ	রিসেসিভ
+bn	gait		গাইট|গ্যাট	হাঁটার ধরন
+bn	pancrea\w*		প্যানক্রিয়েটিক|প্যানক্রিটিক|প্যানক্রিরিয়া	প্যানক্রিয়াটিক
+bn	nasal		অনুনাসিক	নাসিকা
+bn	aort\w*		অ্যারোটিক|অ্যারোটা|অ্যারটিক|আর্কটিক|মহাজাগতিক	মহাধমনী
+bn	nails?		পেরেক	নখ
+bn	skin		স্কিন	ত্বক
+bn	palat\w*	lock|rhythm	তালা|প্রাসাদ	তালু
+bn	palat\w*	lock|rhythm	প্যালাটাল	প্যালেট
+bn	rect\w*		রেকটাল	রেক্টাল
+bn	rect\w*		রেকটমের	মলাশয়ের
+bn	rect\w*		রেকটম	মলাশয়
+bn	salivary		লবণাক্ত|লবণ|স্যালিভারি	লালা
+bn	soles?|plantar		সোলসের|সোলস	পায়ের তলা
+bn	plantar	plant |transplant|implant	উদ্ভিদ|প্ল্যাটার|প্লান্টার	প্ল্যান্টার
+bn	girdle		গাড়ি|গার্ডেল|গার্ডাল|বেল্ট|পটল	গার্ডল
+bn	bile	bill	বিলের|বিলে|বিল|বাইল	পিত্ত
+bn	inflam\w*	burn|irritat	ইনফ্ল্যামেটরি|ইনফ্ল্যামারেটরি	ইনফ্লেমেটরি
+bn	inflam\w*	burn|irritat	জ্বালা	প্রদাহ
+bn	penis|penile		পেনিল|পেনিস	পেনাইল
+bn	intellectual	scien	বৈজ্ঞানিক|বুদ্ধিজীবী	বৌদ্ধিক
+bn	hereditary	trib	উপজাতীয়|হেরেডিটারি	বংশগত
+bn	cornea\w*		কর্নেল|কর্নিল	কর্নিয়াল
+bn	gallbladder		গালব্লাডার|গ্যালব্লাডার|গ্যালব্ল্যাডার|গ্যালব্লাস্টার|গালব্লাস্টার	পিত্তথলি
+bn	limbs?		গাড়ি	অঙ্গ
+bn	orbit\w*		কক্ষপথের	অক্ষিকোটরের
+bn	orbit\w*		কক্ষপথে|কক্ষপথ	অক্ষিকোটর
+bn	mandib\w*|jaw		ম্যান্ডেবলের	চোয়ালের
+bn	mandib\w*|jaw		ম্যান্ডেবল|ম্যানিবুলার	চোয়াল
+bn	palsy		প্যালসির|প্যারিসির	পলসির
+bn	palsy		প্যালসিয়া|প্যালসি|প্যারিসি	পলসি
+bn	squamous		স্কোয়ামস	স্কোয়ামাস
+bn	lungs?		লাং	ফুসফুস
+bn	stool|fecal		ফেকাল|স্টুল	মল
+bn	esophag\w*		এসফেজিয়াল	এসোফেজিয়াল
+bn	drugs?	abuse|addict|misuse|depend|illicit|opioid	মাদকদ্রব্যের|মাদকের	ওষুধের
+bn	drugs?	abuse|addict|misuse|depend|illicit|opioid	মাদকদ্রব্য|মাদক	ওষুধ
+bn	gingiva\w*		জিঙ্গিভাল|গিংভাল	জিঞ্জিভাল
+bn	placent\w*		প্লেসেন্টাল	প্লাসেন্টাল
+bn	vagina\w*		ভ্যাজিনাল|ভ্যাগিনাল	যোনি
+bn	bowel		বোয়েল|বৌল|বৌয়েল	অন্ত্র
+bn	contractures?	contracting	চুক্তিগুলির|চুক্তিগুলি|কনট্রাক্টর|চুক্তির|চুক্তি	সংকোচন
+bn	follicular		কলিকুলার	ফলিকুলার
+bn	vessels?		জাহাজগুলির|জাহাজের	রক্তনালীর
+bn	vessels?		জাহাজগুলি|জাহাজ	রক্তনালী
+bn	signet	signal	বুকমার্ক|সিগার	সিগনেট
+bn	arrest		গ্রেপ্তার|গ্রেফতার	বন্ধ হওয়া
+bn	pupil\w*		ছাত্রদের|ছাত্র|পুতুল	চোখের মণি
+bn	abduction		অপহরণ	অ্যাবডাকশন
+bn	polydactyly		পলিডাকটিলি	পলিড্যাক্টিলি
+bn	cleft	split	ক্লিফ্ট	ক্লেফ্ট
+bn	cleft	split	স্প্লিট	ফাটা
+bn	palate	throat|neck|goit	গলার|গলা	তালু
+ar	phalan\w*		الكتائب|كتائب|كتيبة	السلاميات
+ar	halluc\w*|hallux		والهلوسة|الهلوسة	الإبهام
+ar	drugs?	abuse|addict|misuse|depend|illicit|opioid	المخدرات	الأدوية
+ar	orbit\w*		المدارية|مدارية|المداري|مداري	الحجاجي
+ar	arrest		اعتقال	توقف
+ar	joints?	combin|common|shar|united|jointly	المشتركة|المشترك	المفصلي
+ar	vessels?		السفن|سفن|سفينة	الأوعية
+ar	contractures?	contracting	العقود|عقود	التقفعات
+ar	rod	penis|penile|road	رود|القضيب|قضيب	العصي
+ar	seizures?		المضبوطات|مضبوطات	نوبات الصرع
+ar	pupil\w*		التلاميذ|تلاميذ|تلميذ|الطلاب	الحدقة
+ar	coloboma\w*	colon|colorect	ورم القولون|سرطان القولون	الثلامة
+ar	metaphys\w*	metasta|metaphor	النقائل|نقائل	الكراديس
+ar	signet	signal	إشارة|التوقيع|سيغنيت	خاتم
+ar	aort\w*		أورطي	أبهري
+ar	susceptibility	allerg|sensitiv	الحساسية|حساسية	القابلية للإصابة
+hi	dominant	key|gene that	कुंजी	प्रभावी
+bn	dominant	key	কী	প্রকট
+ar	nails?		مسمار|المسمار|مسامير|المسامير	الأظافر
+ar	(?<!heat )strokes?	volume	ضربة	سكتة
+ar	uter\w*		أوتيرين	الرحم
+hi	aort\w*		महाकाव्य	महाधमनी
+ar	orbit\w*		المدار|مدار	الحجاج
+ar	seizures?		والمضبوطات|ومضبوطات	ونوبات الصرع
+ar	seizures?		بالمضبوطات|بمضبوطات	بنوبات الصرع
+hi	gait		गैट|गेट	चाल
+bn	gait		গ্যাটের	হাঁটার ধরনের
+bn	\w*calc[a]?emi[ac]		হাইপারক্যালেমিক	হাইপারক্যালসেমিক
+bn	\w*calc[a]?emi[ac]		হাইপোক্যালেমিক	হাইপোক্যালসেমিক
+bn	\w*calc[a]?emi[ac]		হাইপারক্যালেমিয়া	হাইপারক্যালসেমিয়া
+bn	\w*calc[a]?emi[ac]		হাইপোক্যালেমিয়া|হাইপোকেলসিমিয়া	হাইপোক্যালসেমিয়া
+hi	mandib\w*		अनिवार्य	जबड़े
+bn	testis|testicular		টেসটিস	অণ্ডকোষ
+bn	limbs?		লম্ব	অঙ্গ
+es	nails?		clavo	uña
+es	nails?		clavos	uñas
+es	joints?		junta	articulación
+ar	pupil\w*		للتلميذ	للحدقة
+ar	pupil\w*		بتلاميذ	بحدقات
+ar	pupil\w*		للبؤبؤ	للحدقة
+ar	pupil\w*		البؤبؤ|بؤبؤ	الحدقة
+ar	joint contractures?		انقباضات مشتركة|انقباضات المفاصل|تقلصات مشتركة	تقفعات مفصلية
+ar	limb-girdle		للأطراف|الأطراف|أطرافه|في الأطراف	حزام الأطراف
+ar	limb-girdle		حزام حزام	حزام
+ar	coloboma\w*	colon|colorect	بأورام القولون|أورام القولون	ثلامات
+ar	abduct\w*|valgus|varus		اختطاف	تبعيد
+ar	susceptibility		زيادة التعرض ل	زيادة القابلية ل
+ar	short-limb		بالتقزم القصير الحاف|التقزم القصير الحاف	بالتقزم مع قصر الأطراف
+hi	recessive		मंदी	रिसेसिव
+hi	gait		चाल-चलन	चाल
+zh	deficien\w*		缺[欠憾]	缺乏
+zh	deficien\w*		(?<![短残])缺(?![陷乏失损如少血氧铁锌钙碘铜牙指趾口点乳磷])(症?)	缺乏\1
+zh	benign|malignant|neoplasms?|tumou?rs?		(?<=[良恶]性)瘤	肿瘤
+zh	spinal muscular atroph\w+		脊肌萎缩|脊肌肉萎缩|脊髓肌肉萎缩	脊髓性肌萎缩
+zh	optic atroph\w+		视萎缩	视神经萎缩
+zh	global developmental delay		全球性?发育	全面性发育
+zh	global		全球性?发育	全面性发育
+zh	charcot.marie.tooth.*		[查夏]尔?科-[马玛][里丽]-[图托]斯	夏科-马里-图思
+zh	cortex|cortical		皮癌	皮质癌
+zh	hypogonadotropic		^(?!.*(?:促性|激素|刺激|低性))(.*?)性腺功能减退症	\1低促性腺激素性性腺功能减退症
+zh	duplication\w*|microduplication		复制	重复
+zh	sclerosing poikiloderma		皮肤异色症	皮肤异色病
+zh	skin		(?<![牛银真表上角头外内硬干厚剥棘翻脑黄])皮(?=病|上的)	皮肤
+zh	cirrhosis		胆肝肝硬化	胆汁性肝硬化
+zh	glandular tumor|hamartoma		错构瘤瘤	错构瘤
+zh	hyperaldosteronism		高醛固酮血症	醛固酮增多症
+zh	gangliosidosis		神经节苷脂病|神经节苷沉积症	神经节苷脂贮积症
+zh	mucolipidosis		黏脂质沉积症|黏脂质病	黏脂贮积症
+zh	polymicrogyria		多微脑白质病变	多小脑回
+zh	kallmann		卡爾曼綜合症	卡尔曼综合征
+zh	hyperinsulin\w+		高胰岛素症	高胰岛素血症
+zh	breast	nipple	(?<![哺母泌催授产])乳(?=癌|[大导毛上黏肌神叶鳞黑平血纤横])	乳腺
+zh	gallbladder		胆(?=[腺黏神乳平血横脂淋黑肉癌息])	胆囊
+zh	skin|cutaneous		(?<![上表真外内头])皮(?=血管|脂肪|海绵|球瘤|基底|腺鳞|上皮样|肉瘤|淋巴|肥大|脑膜|乳头|平滑)	皮肤
+zh	pancrea\w+		胰(?=癌|淋巴|黏液|浆液|鳞|肉瘤|疾病|功能不全|胃泌|囊腺)	胰腺
+zh	spinal cord	chord	脊索|脊(?=[淋黑神脂])	脊髓
+zh	renal pelvis|kidney pelvis		肾骨盆|肾盆腔	肾盂
+zh	.*		([显隐])性性(?!腺|功能|别)	\1性
+zh	oculomotor		眼动(?=神经)	动眼
+zh	diabetes|diabetic	insipidus	糖尿(?![病症酸])	糖尿病
+zh	silver.russell		银-	西尔弗-
+zh	hypo(?:magnes|calc|natr|kal|phosphat)\w*emia		低([镁钙钠钾磷])血(?![症性])	低\1血症
+zh	stationary night blindness		静止性盲	静止性夜盲
+zh	(?:popliteal|multiple|antecubital) pterygium		翼状胬肉	翼状蹼
+zh	sex cord.*		性生精小管-|性腺索-|性带-	性索-
+zh	speech		(?<!言)(?<!国)语障碍	言语障碍
+zh	essential.*		遗传必需	遗传性特发性
+zh	epidermolysis bullosa		表皮松解 ?bullosa	大疱性表皮松解症
+zh	seizures.*familial|familial.*seizures		(?<=家族性)癫痫(?=，|$)	癫痫发作
+zh	beneath the diaphragm		腹膜下	膈下
+zh	myeloblasts?	medulloblast.*	髓母细胞	原始粒细胞
+zh	theca cells?		包衣细胞|卵泡细胞	卵泡膜细胞
+zh	developmental hypoplasia		发育性低增生|发育性低下|发育性低缺	发育不全
+zh	spinal cord		脊损伤	脊髓损伤
+zh	femoral necks?		股颈	股骨颈
+zh	femoral.*		股发育不良	股骨发育不良
+zh	missing radius		半径骨	桡骨
+zh	corynebacterium		柯林德氏杆菌	棒状杆菌
+zh	tendon reflexes		brisk tendon reflexes	腱反射活跃
+zh	proximal spinal muscular atrophy		脊部肌萎缩症	近端脊髓性肌萎缩症
+zh	bone fractures		脊肌萎缩症	脊髓性肌萎缩症
+zh	pelvic dysplasia.*		下肢肢体发育不良-关节挛缩综合征	骨盆发育不良-下肢关节挛缩综合征
+zh	charcot-marie-tooth		Charcot-Marie-Tooth ?病?|夏科-马里-图斯病?	夏科-马里-图思病
+hi	familial	families|family	परिवार के	पारिवारिक
+hi	familial	families|family	परिवार	पारिवारिक
+hi	splenic	spleno	सीरियाई	तिल्ली के
+hi	splenic		सीरियस|सीरेबल|सीरेब्रल|टिण	तिल्ली के
+hi	splenic		शानदार|स्प्लिनिक|स्प्लेनिक	तिल्ली संबंधी
+hi	cervix	uterine cervix	जननांग	गर्भाशय ग्रीवा
+hi	cervical (?:cancer|carcinoma|metaplasia|ectropion|squamous|intraepithelial)		जननांग|जननांगीय	गर्भाशय ग्रीवा
+hi	cervical (?:spine|ribs?|instability|vertebra\w*|dystonia|lymph\w*)	uter	गर्भाशयी	गर्दन की
+hi	cataracts?	matter	कैटाराक्ट|कैटारेक्ट|कैटारेक्ट्स|कैटरैक्ट्स|कैटरेक्ट|कटरा	मोतियाबिंद
+hi	palate	lip-palate	पैलेट	तालु
+hi	ankle	knee	एंकल	टखने का
+hi	anal	anus	एनाल|एनाली|अनाल|अंडकीय	गुदा का
+hi	anus		एनस|अनस	गुदा
+hi	obesity		ओबेसिटी	मोटापा
+hi	abscess	swell|swollen	अब्सेस|एब्सस|एब्सस्स	फोड़ा
+hi	muscular dystrophy		स्नायु	मांसपेशीय
+hi	adenocarcinoma		एंडोकार्सिनोमा	एडेनोकार्सिनोमा
+hi	pituitary	hypothalam	हाइपोथैलेमस	पीयूष ग्रंथि
+hi	knee	hip|hips	हिप	घुटने का
+hi	jaundice	cold|laxative	जुकाम|जुलाब	पीलिया
+hi	infarct(?:ion|s)?		इन्फार्क्ट्री|इन्फार्क्ट्रिक	इन्फार्क्शन (रक्त रुकने से ऊतक की मृत्यु)
+hi	immunodeficiency	immune|immunity	इम्युनोडेफिशिएंसी	प्रतिरक्षा की कमी
+hi	juvenile		यौवनावस्था|यौवान	किशोर
+hi	impaired		क्षतिग्र	कमजोर
+hi	mesothelioma		मेसोएज़ा	मेसोथेलियोमा
+hi	vertebrae?	ventric	वेंट्रिकल	कशेरुका
+hi	cholecystitis	hepatitis	यकृतशोथ	पित्ताशय की सूजन
+hi	angioedema		एंजाइनोएडेमा|अंगियोनेफाइड	एंजियोएडिमा
+hi	unicornuate		एकलिंगुआत	एक सींग वाला
+bn	familial	families|family	পরিবার|ফ্যামিলি|ফ্যামিলিয়াল	পারিবারিক
+bn	cataracts?	matter	মোমবাতি|অপার্শ্বকাঠিনী|ক্যাট্রাক্ট|ম্যাটার	ছানি
+bn	cataracts?	matter	মোমবাতির	ছানির
+bn	colonic		ঔপনিবেশিক|উপনিবেশিক	বৃহদন্ত্রের
+bn	colorectal	breast	স্তন	কোলোরেক্টাল
+bn	immunodeficiency	immune|immunity	অনাক্রম্যতা	রোগ প্রতিরোধ ক্ষমতার ঘাটতি
+bn	laryn(?:x|geal)	chest|thorac	থোরাসিক	স্বরযন্ত্রের
+bn	larynx	airway|bronch|trachea	শ্বাসনালী	স্বরযন্ত্রের
+bn	pituitary	hypothalam	হাইপোথ্যালামাস	পিটুইটারি গ্রন্থির
+bn	pituitary	hypothalam	পাইটুইট|পিটুটিয়ার	পিটুইটারি
+bn	eyelids?	lash|petal	আইলিড|চোখপাত|চোখের পাপড়ি|পাপড়ি	চোখের পাতা
+bn	eyelids?	lash|petal	আইলিডের|আইলিড এর|চোখপাতের|চোখের পাপড়ির|চোখের পাপড়ি এর|পাপড়ির	চোখের পাতার
+bn	ankle	knee	মডুলা|মডিল|মড়ালের|টাইজের|মোটা-ভুঁড়ির|অ্যাঙ্কল|অ্যাঙ্কেল|টাইপা অ্যাঙ্কল	গোড়ালির
+bn	abscess	swell|swollen	ফোলাভাব|ফোলা|ফোঁড়া	ফোড়া
+bn	ulcers?		অলসার|অল্সার|উলিয়া|অলসি|অ্যুলার	আলসার
+bn	o?edema	neurolog|neuropath	এডমা|এডেমা|এডিমা|ইডেমা|স্নায়ুরোগ	ইডিমা (পানি জমে ফোলা)
+bn	cysts?		ক্যাস্ট|সাইস্ট|cyst	সিস্ট
+bn	neonatal		নিওনেটাল|নিউনেটাল|নিউনাটাল|নিউনাল|নিউমেরিয়াল	নবজাতকের
+bn	anus		অ্যানাস|অনাস|অনাক|Anus	মলদ্বার
+bn	oculomotor	rect	মলদ্বার	অকুলোমোটর
+bn	fractures?	cleft|crack|fissure	ভগ্নাংশ|ফাটল|ফ্র্যাক্চার	হাড় ভাঙা
+bn	headache		হেডএইচ	মাথাব্যথা
+bn	obesity		অ্যাবসোলিউশন|অ্যাবসিয়া	স্থূলতা
+bn	muscular dystrophy		মাসলার	মাসকুলার
+bn	trachea		ট্র্যাকিয়া	শ্বাসনালি
+bn	epilepticus		ইপিলেপ্টিউস|ইপিলেক্টিউস|ইপিলেকটিউস	এপিলেপটিকাস
+bn	asthma		আস্থমা	হাঁপানি
+hi	whorl\w*	prostitut	वेश्या	भँवरदार
+hi	paranoid		पागल	पैरानॉयड (अत्यधिक शक वाला)
+bn	naive		বোকা|বদমেজাজি	নাইভ
+hi	\w*blasts?	explosi|blast injur	विस्फोटों	ब्लास्ट कोशिकाओं
+hi	\w*blasts?	explosi|blast injur	विस्फोटक कोशिकाओं|विस्फोट कोशिकाओं	ब्लास्ट कोशिकाओं
+hi	\w*blast\w*	explosi|blast injur	विस्फोटक|विस्फोट	ब्लास्ट
+hi	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus	बछड़ों|बछड़े की|बछड़ा|बछड़े	पिंडली की मांसपेशी
+hi	temporal	temporary|temporally|transient	अस्थायी	टेम्पोरल
+hi	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		संस्कृतियों|संस्कृति	कल्चर
+hi	mass(es)?	population|public	जनता	गाँठें
+hi	labou?r	manual	प्रसूति श्रम|श्रम	प्रसव
+hi	soles?|plantar	\bonly\b	एकमात्र	तलवे के
+hi	\w*lids?|palpebral		ढक्कन	पलक
+hi	\w*secret\w*	occult|secretly	गुप्त(?= होत| कर)	स्रावित
+hi	\w*secret\w*	occult|secretly	गुप्त|गोपनीय	स्रावी
+hi	joints?	combined|compound|conjoined	संयुक्त(?= गतिशीलता| हाइपरलैक्सिटी| शिथिलता| कैप्सूल)	जोड़ों की
+hi	colon|colonic	colony|colonies	उपनिवेशिक|उपनिवेश	बड़ी आंत के
+hi	\w*vill(ous|i|us)	notorious	कुख्यात|खलनायक	विलस
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণগুলির	ব্লাস্ট কোষগুলির
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণগুলি	ব্লাস্ট কোষগুলি
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণের|বিস্ফোরনের	ব্লাস্ট কোষের
+bn	\w*blast\w*	explosi|blast injur	বিস্ফোরণ	ব্লাস্ট
+bn	\w*nails?		পেরেকের	নখের
+bn	\w*nails?		পেরেক	নখ
+bn	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus	বাছুরের|বাছুর(?= পেশ)	পায়ের গুলের
+bn	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus	বাছুর	পায়ের গুল
+bn	temporal	temporary|temporally|transient	অস্থায়ী|সাময়িক	টেম্পোরাল
+bn	mass(es)?	population|public	জনসাধারণের	পিণ্ডের
+bn	mass(es)?	population|public	জনসাধারণ	পিণ্ড
+bn	labou?r	manual	শ্রমের	প্রসবের
+bn	labou?r	manual	প্রসব শ্রম|প্রসূতি শ্রম|শ্রম	প্রসব
+bn	soles?|plantar	\bonly\b	একমাত্রটি	তলাটি
+bn	soles?|plantar	\bonly\b	একমাত্র	তলার
+bn	\w*lids?|palpebral		ঢাকনাটির|ঢাকনার	চোখের পাতার
+bn	\w*lids?|palpebral		ঢাকনা	চোখের পাতা
+bn	\w*secret\w*	occult|secretly	গোপন(?= কর)	নিঃসরণ
+bn	\w*secret\w*	occult|secretly	গোপনীয়|গোপন	নিঃসরণকারী
+bn	\w*vill(ous|i|us)		কুৎসিত|দুষ্টু	ভিলাস
+bn	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		সংস্কৃতির	কালচারের
+bn	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		সংস্কৃতিতে	কালচারে
+bn	(sputum|stool|tissue|cell) cultures?|cultured|culture media|in culture		সংস্কৃতিক|সংস্কৃতি	কালচার
+ar	\w*blast\w*	explosi|blast injur	للانفجارات	للخلايا الأرومية
+ar	\w*blast\w*	explosi|blast injur	الانفجارات	الخلايا الأرومية
+ar	\w*blast\w*	explosi|blast injur	الانفجار	الأرومية
+ar	\w*blast\w*	explosi|blast injur	انفجار	أرومية
+ar	\w*nails?		بمسامير	بأظافر
+ar	\w*nails?		مسامير	أظافر
+ar	\w*nails?		المسمار	الظفر
+ar	\w*nails?		مسمار	ظفر
+ar	calf|calves	bovine|enzootic|lambs?|piglets?|rotavirus|ephemeral	العجول|العجل	ربلة الساق
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	والنخيل	وراحتي اليدين
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخيل	راحتي اليدين
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخيلية	الراحية
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخيلي	الراحي
+ar	palms?|palmar|palmo\w*	palm oil|Palm-Teller|palm tree	النخلة	راحة اليد
+ar	soles?|\w*plantar		والنعال|ونعال	وباطن القدمين
+ar	soles?|\w*plantar		النعال|نعال	باطن القدمين
+ar	soles?|\w*plantar	\bonly\b	والوحيد	وباطن القدم
+ar	pupils?|pupillary		تلميذ	حدقة
+ar	moles?	hydatidiform	الخلد	الشامات
+ar	hydatidiform		الخلد عداري الكامل	الرحى العدارية الكاملة
+ar	hydatidiform		الخلد الكامل	الرحى الكاملة
+ar	hydatidiform		الخلد عداري|الخلد هيداتيديفورم	الرحى العدارية
+ar	hydatidiform		الخلد	الرحى
+ar	joints?		استبدال مشترك	استبدال مفصل
+ar	joints?		مرض مشترك تنكسي	مرض مفصلي تنكسي
+ar	joints?		الكبسولة المشتركة	الكبسولة المفصلية
+ar	joints?		وانقباضات مشتركة	وتقفعات مفصلية
+zh	short palm		短棕榈树	手掌短
+zh	Pfeiffer-Palm		费伊弗-棕榈	费伊弗-帕尔姆
+ar	palmo\w*|\w*plantar		والخضاري	والأخمصي
+hi	anoctaminopathy\w*		Anoctaminopathy-5	एनोक्टामिनोपैथी-5
+bn	cataracts?		অপার্শ্বকাঠিনী|চক্ষা-ক্লাস্টার|চক্ষা-কাটা|চক্ষ্যকোঠরি|ক্যাট্রাক্ট	ছানি
+bn	trachea\w*		তরঙ্গনালী	শ্বাসনালী
+bn	laryn\w*	thora|chest	থোরাসিক	স্বরযন্ত্রের
+bn	laryn\w*	trache|windpipe|airway|bronch|respirat	শ্বাসনালী	স্বরযন্ত্র
+bn	immunodeficien\w*		অনুজীবনশীলতা-অপর্যাপ্ততা|অনুজীবনশীলতা	রোগপ্রতিরোধ ক্ষমতার অভাব
+bn	splenic		স্প্লেনিক	প্লীহার
+bn	eyelids?		পল্লাপ|চোখপেলক	চোখের পাতা
+bn	eyelids?	eyelash|lashes	চোখের পাপড়ি	চোখের পাতা
+bn	seizures?		সিজারিসের	খিঁচুনির
+bn	seizures?		সিজারের	খিঁচুনির
+bn	seizures?		সিজারিস|সিজার	খিঁচুনি
+bn	cleft palate|cleft lip/palate		ক্লেফ্ট প্যালেট	তালু কাটা
+bn	cleft lip/palate		প্যালেট	তালু
+bn	prostatitis		প্রোস্টাটাইটিস|প্রস্টেটাইটিস	প্রোস্টেটের প্রদাহ
+bn	cysts?		ক্যাস্ট	সিস্ট
+bn	neoplasms?		নিউপ্লাজম	টিউমার
+bn	systolic		সিস্টอล	সিস্টোলিক
+bn	benign		নিরীহ	সৌম্য
+bn	involv\w*|affect\w*	partial	আংশিকভাবে প্রভাবিত	প্রভাবিত
+bn	involv\w*|affect\w*		আচ্ছাদিত করে	আক্রান্ত করে
+bn	involv\w*|affect\w*	cover|line|lining|enclos|surround	আচ্ছাদিত	আক্রান্ত করা
+bn	involv\w*|affect\w*		আঁকড়ে ধরা|আঁতর্গত করা|আচ্ছন্ন করা|আঘাত করা	আক্রান্ত করা
+bn	(neoplasm|cancer|carcinoma|sarcoma|tumor|teratoma|lymphoma)( in situ)? involving		অন্তর্ভুক্ত করা	আক্রান্ত করা
+bn	abnormal\w*|unusual\w*		অস্বাভাবিকভাব	অস্বাভাবিকভাবে
+bn	larynx	ear|audit	কর্ণের	স্বরযন্ত্রের
+bn	eyelids?		পল্লাসে|পল্লাসের	চোখের পাতার
+bn	eyelids?		পল্লাসকে	চোখের পাতাকে
+bn	concentrations?|levels?	number|count|cell	সংখ্যা	মাত্রা
+bn	retinopath\w*		রেটিনোপাথিসিস	রেটিনোপ্যাথি
+bn	non-human animals?		অ-মানব প্রাণীদের	মানুষ ছাড়া অন্য প্রাণীদের
+bn	cleft palate		কাটা তালু	তালু কাটা
+bn	ureter		ইউরেটের	ইউরেটারের
+bn	trachea		ট্রেকায়	শ্বাসনালিতে
+bn	cavernous hemangioma		বিশাল	ক্যাভারনাস
+bn	\w+		এনসেফালitis	এনসেফালাইটিস
+bn	\w+		ভাইরোরেটিনোপathy	ভিট্রিওরেটিনোপ্যাথি
+bn	\w+		ডিস্ট্রোগ্লিক্যানোপathyা	ডিস্ট্রোগ্লাইকানোপ্যাথি
+bn	\w+		ডার্মোপathy	ডার্মোপ্যাথি
+bn	\w+		টিউবুলোপathy	টিউবুলোপ্যাথি
+bn	\w+		অপthalমেট্রিক	চক্ষু
+bn	\w+		রোসেনthal	রোজেনথাল
+bn	\w+		সিন-thetেজ	সিন্থেটেজ
+bn	\w+		পেজzi	পেজ্জি
+bn	\w+		মিউকোপolisাচারিডোসি	মিউকোপলিস্যাকারাইডোসিস
+bn	\w+		ইনফ্লুয়েনza	ইনফ্লুয়েঞ্জা
+bn	\w+		অ্যাসthma	অ্যাজমা
+bn	\w+		গা dark়	গাঢ়
+bn	\w+		দৃness়তার	দৃঢ়তার
+bn	\w+		কম পুরুষ্য	কম ঋতুস্রাব
+hi	\w+		अनomalी	विसंगति
+hi	\w+		SInusitis	साइनसाइटिस
+hi	\w+		आदेश के बैक्टीरिया के साथ संक्रमण Bifidobacterials	बिफिडोबैक्टीरियल्स गण के बैक्टीरिया का संक्रमण
+ar	\w+		nn(?=لم)	 
+ar	\w+		POF1\.nnلمناقشة	POF1. لمناقشة
