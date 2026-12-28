@@ -22,15 +22,16 @@ from pokka import PokkaTTS
 HERE = Path(__file__).parent
 AUDIO = HERE.parent.parent / 'data' / 'audio'
 VOICES = {'en': 'en-us-f2', 'es': 'es', 'zh': 'zh', 'hi': 'hi', 'ar': 'ar', 'bn': 'bn'}
-EARS = {'bn': 'SayedShaun/bengali-whisper-medium-ct2'}  # the general model is weak in Bengali
+EARS = {'en': 'deepdml/faster-whisper-large-v3-turbo-ct2', 'es': 'deepdml/faster-whisper-large-v3-turbo-ct2',  # faster
+        'bn': 'SayedShaun/bengali-whisper-medium-ct2'}  # the general model is weak in Bengali
 PROMPTS = {'zh': '以下是普通话的句子，用简体中文书写。'}  # otherwise it often writes traditional characters
 TAKES = 8
 GOOD = 0.97
 # Numbers written out as they are said, the emergency number digit by digit, and spaces that make
 # the Chinese voice pronounce a word clearly.
 SAID = {
-    'en': {'911': 'nine one one'},
-    'es': {'911': 'nueve uno uno', 'B12': 'be doce'},
+    'en': {'911': 'nine one one', ' (Galafold)': ', Galafold', ' (Fabrazyme)': ', Fabrazyme'},
+    'es': {'911': 'nueve uno uno', 'B12': 'be doce', 'α': 'alfa', 'Ictericia': 'La ictericia', 'Micrografia': 'Micrografía', ' (Galafold)': ', Galafold', ' (Fabrazyme)': ', Fabrazyme'},
     'zh': {'911': '九幺幺', 'B12': 'B十二', '留意变化': '留意 变化', '在熟悉的地方': '在 熟悉的地方，'},
     'hi': {'911': 'नौ एक एक', 'B12': 'बी बारह'},
     'ar': {'911': 'تسعة واحد واحد', 'B12': 'بي اثنا عشر'},
@@ -88,13 +89,15 @@ def main():
         name = EARS.get(lang, 'large-v3')
         ear = ears[name] = ears.get(name) or WhisperModel(name, device='cpu', compute_type='int8')
         best = (-1, None, '')
-        for take in range(TAKES):
+        for take in range(TAKES if len(text) > 30 or lang not in ('en', 'es') else 6):  # it cannot spell most medicines anyway
             wave, _ = tts.generate(said(text, lang), lang=lang, voice=VOICES[lang], temp=0.25 + 0.05 * take)
             save(wave, tts.SAMPLE_RATE, path.with_suffix('.tmp.mp3'))
-            segments, _ = ear.transcribe(load(path.with_suffix('.tmp.mp3')), language=lang, beam_size=2, without_timestamps=lang in EARS,
+            segments, _ = ear.transcribe(load(path.with_suffix('.tmp.mp3')), language=lang, beam_size=2, without_timestamps=lang == 'bn',
                                          initial_prompt=PROMPTS.get(lang))
             heard = ' '.join(s.text for s in segments).strip()
             score = max(likeness(text, heard), likeness(said(text, lang), heard))
+            if len(wave) / tts.SAMPLE_RATE < 0.05 * min(len(text), 14):  # cut short
+                score /= 4
             if score > best[0]:
                 best = (score, wave, heard)
             if score >= GOOD:

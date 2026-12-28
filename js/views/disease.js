@@ -19,8 +19,9 @@ function listenButton(body) {
       .map((n) => n.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean)
       .map((s) => (/[.!?؟।。：:]$/.test(s) ? s : `${s}${lang() === 'zh' ? '。' : '.'}`));
     status.textContent = '';
-    if (speak(parts, lang(), () => paint(false))) paint(true);
-    else status.textContent = t('noVoice');
+    const voice = speak(parts, lang(), () => { paint(false); status.textContent = ''; });
+    if (voice) paint(true);
+    if (voice !== 'recording') status.textContent = t(voice ? 'deviceVoice' : 'noVoice');
   }
   paint(false);
   return h('span', { class: 'listen' }, status, button);

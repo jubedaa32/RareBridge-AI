@@ -4,7 +4,7 @@
      node tools/audio/script.mjs index      lists the files in data/audio, after adding some
 
    Each line of the script names the file to save: data/audio/<language>/<file>.mp3 */
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { LANGUAGES } from '../../js/i18n/index.js';
 import { recordingId } from '../../js/lib/text.js';
 
@@ -26,6 +26,7 @@ export function lines(code, s, en) {
 
 if (process.argv[1] === new URL(import.meta.url).pathname) {
   const en = (await import('../../js/i18n/en.js')).default;
+  const pages = JSON.parse(readFileSync(new URL('pages.json', import.meta.url))); // Made by pages.mjs.
   const rows = [['language', 'file', 'recorded', 'text']];
   for (const code of Object.keys(LANGUAGES)) {
     const folder = new URL(`${code}/`, audio);
@@ -35,7 +36,8 @@ if (process.argv[1] === new URL(import.meta.url).pathname) {
       writeFileSync(new URL('index.json', folder), `${JSON.stringify(ids)}\n`);
       console.log(code, ids.length, 'recordings');
     }
-    for (const text of lines(code, (await import(`../../js/i18n/${code}.js`)).default, en)) {
+    const fixed = lines(code, (await import(`../../js/i18n/${code}.js`)).default, en);
+    for (const text of new Set([...fixed, ...(pages[code] || [])])) {
       const id = recordingId(text);
       rows.push([code, `${id}.mp3`, existsSync(new URL(`${id}.mp3`, folder)) ? 'yes' : 'no', text]);
     }

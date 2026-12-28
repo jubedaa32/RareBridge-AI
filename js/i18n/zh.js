@@ -16,7 +16,7 @@ export default {
   interpreter: '翻译求助卡', interpreterText: '在前台出示这张卡，请他们找会说您语言的人。',
   board: '告诉医生', boardText: '点选您想说的话，医生会看到英文。',
   boardIntro: '请点选所有您想说的话。', boardShow: '给医生看', boardEmpty: '请先至少选一句话。', boardBack: '修改选择', speakEnglish: '用英语读出来',
-  print: '打印', close: '关闭', share: '分享', shared: '链接已复制', listen: '朗读', stop: '停止', noVoice: '此设备没有这种语言的语音。',
+  print: '打印', close: '关闭', share: '分享', shared: '链接已复制', listen: '朗读', stop: '停止', noVoice: '此设备没有这种语言的语音。', deviceVoice: '这是本设备的电脑语音，这段文字还没有录音。',
   card: '您好。我英语不好。我说{language}。请帮我找一位医疗翻译。',
   phraseGroups: { feel: '我的感觉', know: '您需要知道的事', ask: '我想问或请求的事' },
   phrases: {

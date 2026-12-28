@@ -75,6 +75,7 @@ main > .wrap > .empty > * + * { margin-top: var(--s2); }
 .section-body > * + h3 { margin-top: var(--s2); }
 .section-body p { max-width: 68ch; }
 .listen { display: inline-flex; align-items: center; gap: var(--s1); }
+.listen .button { flex: none; }
 .prose { font-size: 1.125rem; line-height: 1.7; }
 .facts { display: grid; gap: var(--s1); }
 .facts > div { display: grid; grid-template-columns: 12rem 1fr; gap: 0 var(--s2); }

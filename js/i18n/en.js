@@ -16,7 +16,7 @@ export default {
   interpreter: 'Interpreter card', interpreterText: 'Show this card at the front desk to ask for someone who speaks your language.',
   board: 'Tell the doctor', boardText: 'Tap what you want to say. The doctor sees it in English.',
   boardIntro: 'Tap everything you want to say.', boardShow: 'Show the doctor', boardEmpty: 'Tap at least one sentence first.', boardBack: 'Change sentences', speakEnglish: 'Say it in English',
-  print: 'Print', close: 'Close', share: 'Share', shared: 'Link copied', listen: 'Listen', stop: 'Stop', noVoice: 'This device has no voice for this language.',
+  print: 'Print', close: 'Close', share: 'Share', shared: 'Link copied', listen: 'Listen', stop: 'Stop', noVoice: 'This device has no voice for this language.', deviceVoice: 'This device’s computer voice. There is no recording of this text yet.',
   card: 'Hello. I do not speak English well. I speak {language}. I need a medical interpreter, please.',
   phraseGroups: { feel: 'How I feel', know: 'What you should know', ask: 'What I want to ask' },
   phrases: {

@@ -1,0 +1,84 @@
+{
+ "en": {
+  "diabetes": {
+   "title": "Type 2 diabetes",
+   "text": "Diabetes mellitus type 2 (or T2D, type 2 DM, adult-onset diabetes) is a metabolic disorder where high levels of blood sugar (called hyperglycemia) can happen. If it is left untreated, it can cause heart attacks, strokes, blindness and kidney failure.",
+   "exact": true,
+   "url": "https://simple.wikipedia.org/wiki/Type_2_diabetes"
+  },
+  "hypertension": {
+   "title": "Hypertension",
+   "text": "Hypertension also known as high blood pressure is a chronic medical condition in which the blood pressure in the arteries is higher than it should be. This involves the heart working harder than normal to circulate blood through the blood vessels.",
+   "exact": false,
+   "url": "https://simple.wikipedia.org/wiki/Hypertension"
+  },
+  "asthma": {
+   "title": "Asthma",
+   "text": "Asthma (or asthma bronchiale) is an obstructive lung disease which affect the airways inside the lungs. It affects about 5-8 percent of the population. It has generally been accepted as an inflammatory disease. A person may have asthma or COPD. COPD may co-exist with asthma but usually people do not have both. COPD is generally a higher risk or more likely condition in people who are over 35 while asthma is usually discovered during childhood. There are a lot of risk factors for getting asthma. The exact reasons for each is not yet clearly understood.",
+   "exact": true,
+   "url": "https://simple.wikipedia.org/wiki/Asthma"
+  },
+  "parkinson": {
+   "title": "Parkinson's disease",
+   "text": "Parkinson's disease (or PD, sometimes simply \"Parkinson's\") is a disease that slowly damages the central nervous system. The central nervous system is made up of the brain and spine. When a person gets Parkinson's disease, the cells that make dopamine in a part of the brain die. Dopamine cells send information to other cells which makes us do the actions we do. Because of this, Parkinson's disease mainly affects the body's motor system. Parkinson's disease is a disease that gets worse over time. People normally get Parkinson's disease when they are over 50 years old.",
+   "exact": true,
+   "url": "https://simple.wikipedia.org/wiki/Parkinson's_disease"
+  },
+  "sickle": {
+   "title": "Sickle cell disease",
+   "text": "Sickle cell anaemia is a genetic disease. It affects red blood cells. It changes the cells from flexible disks into rigid crescents. When many red cells take this shape veins get blocked. This can cause damage to many organs. The organ damage increases with time and leads to an early death.",
+   "exact": true,
+   "url": "https://simple.wikipedia.org/wiki/Sickle_cell_disease"
+  },
+  "cf": {
+   "title": "Cystic fibrosis",
+   "text": "Cystic fibrosis, also known as mucoviscidosis, CF, and 65 roses, is an obstructive lung condition. It makes the body produce thick, sticky mucus, which builds up in the lungs, the digestive system, pancreas, and other parts of the body. It also affects the bones. People with cystic fibrosis need yearly checks for CF-related diabetes in addition to all of the problems it can cause. If both parents have the cystic fibrosis gene, and pass it into their child, the child will have cystic fibrosis by inheriting it. This is because CF is a genetic disease.",
+   "exact": true,
+   "url": "https://simple.wikipedia.org/wiki/Cystic_fibrosis"
+  }
+ },
+ "es": {
+  "diabetes": {
+   "title": "Diabetes mellitus tipo 2",
+   "text": "La diabetes mellitus tipo 2 (DM2) es un trastorno metabólico que se caracteriza por hiperglucemia (nivel alto de azúcar en la sangre) en el contexto de resistencia a la insulina y falta relativa de insulina; en contraste con la diabetes mellitus tipo 1, en la que hay una falta absoluta de insulina debido a la destrucción de los islotes pancreáticos. Los síntomas clásicos son sed excesiva, micción frecuente y hambre constante. La diabetes tipo 2 representa alrededor del 90 % de los casos de diabetes, con el otro 10 % debido principalmente a la diabetes mellitus tipo 1 y la diabetes gestacional.",
+   "exact": true,
+   "url": "https://es.wikipedia.org/wiki/Diabetes_mellitus_tipo_2"
+  },
+  "hypertension": {
+   "title": "Hipertensión arterial",
+   "text": "La hipertensión arterial (HTA) es una enfermedad crónica caracterizada por un incremento continuo de las cifras de la presión sanguínea por encima de los límites sobre los cuales aumenta el riesgo cardiovascular.",
+   "exact": false,
+   "url": "https://es.wikipedia.org/wiki/Hipertensi%C3%B3n_arterial"
+  },
+  "asthma": {
+   "title": "Asma",
+   "text": "El asma es una enfermedad del sistema respiratorio caracterizada por una inflamación crónica de la vía aérea, cuyas manifestaciones clínicas son heterogéneas y variables en el tiempo y consisten en sibilancias (pitos), dificultad respiratoria, opresión torácica y tos. El origen de la enfermedad es complejo e involucra la inflamación, la obstrucción intermitente y la hiperreactividad (incremento en la respuesta broncoconstrictora) de las vías respiratorias. La presencia de edema y secreción de mucosidad contribuye tanto con la obstrucción como con el aumento de reactividad.",
+   "exact": true,
+   "url": "https://es.wikipedia.org/wiki/Asma"
+  },
+  "parkinson": {
+   "title": "Enfermedad de Parkinson",
+   "text": "La enfermedad de Parkinson (EP), también denominada mal de Parkinson, parkinsonismo idiopático, parálisis agitante o simplemente párkinson, es una enfermedad neurodegenerativa crónica caracterizada por bradicinesia (movimiento lento), rigidez (aumento del tono muscular), temblor y pérdida del control postural. Esta enfermedad se debe a un déficit en la secreción de dopamina, neurotransmisor liberado por las terminaciones nerviosas de la sustancia negra.",
+   "exact": true,
+   "url": "https://es.wikipedia.org/wiki/Enfermedad_de_Parkinson"
+  },
+  "sickle": {
+   "title": "Anemia de células falciformes",
+   "text": "La anemia de células falciformes, llamada también drepanocitosis o anemia drepanocítica, es una enfermedad hereditaria de la sangre que afecta a la hemoglobina, la proteína encargada del transporte de oxígeno en los glóbulos rojos. Se caracteriza por la deformación de los eritrocitos, que adquieren una forma de hoz, lo que dificulta la circulación sanguínea y puede provocar obstrucciones vasculares, microinfartos en distintos órganos y hemólisis. Se trata de una anemia crónica y potencialmente grave que se diagnostica mediante el análisis de la hemoglobina.",
+   "exact": true,
+   "url": "https://es.wikipedia.org/wiki/Anemia_de_c%C3%A9lulas_falciformes"
+  },
+  "cf": {
+   "title": "Fibrosis quística",
+   "text": "La fibrosis quística (FQ) es una enfermedad genética de herencia autosómica recesiva que afecta principalmente a los pulmones y, en menor medida, al páncreas, hígado e intestino, provocando la acumulación de moco espeso y pegajoso en estas zonas y sudor con alto contenido de sal. Es uno de los tipos de enfermedad pulmonar crónica más común en niños y adultos jóvenes, y entraña riesgo de mortalidad, ya que los pacientes pueden sufrir infecciones pulmonares letales debido a Pseudomonas o Staphylococcus.",
+   "exact": true,
+   "url": "https://es.wikipedia.org/wiki/Fibrosis_qu%C3%ADstica"
+  },
+  "fabry": {
+   "title": "Enfermedad de Fabry",
+   "text": "La enfermedad de Fabry es una enfermedad de almacenamiento lisosómico hereditaria ligada al cromosoma X derivada de mutaciones en el gen que codifica la enzima α-galactosidasa. Fue descrita por Johannes Fabry y William Anderson en 1898. Se incluye dentro de las lipidosis o enfermedades por almacenamiento de lípidos.",
+   "exact": true,
+   "url": "https://es.wikipedia.org/wiki/Enfermedad_de_Fabry"
+  }
+ }
+}

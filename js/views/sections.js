@@ -4,7 +4,7 @@ import { firstSentences, truncate } from '../lib/text.js';
 import { lang, language, t } from '../i18n/index.js';
 import { activeLevel, isPlain } from '../state.js';
 import { isAlzheimer, isDementia, popularFor } from '../data/popular.js';
-import { condition, symptom } from '../services/library.js';
+import { condition, storedIntro, symptom } from '../services/library.js';
 import { fetchIntro } from '../services/wikipedia.js';
 import { registryUrl, searchTrials } from '../services/clinicalTrials.js';
 import { openBoard, openInterpreterCard } from './dialogs.js';
@@ -32,6 +32,8 @@ function definition(d, count) {
    this site, or Wikipedia in their language (Simple English for English readers). */
 async function plainIntro(d) {
   if (d.curated && lang() === 'en') return null;
+  const stored = await storedIntro(popularFor(d.name)?.key, lang());
+  if (stored?.title) return stored;
   const wikis = lang() === 'en' ? ['simple', 'en'] : [language().wiki];
   for (const wiki of wikis) {
     const intro = await fetchIntro(d.name, wiki).catch(() => null);
