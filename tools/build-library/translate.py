@@ -14,6 +14,7 @@ cause     The same, in place of another engine's try at it
 anatomy   Hindi and Bengali descriptions that only join a kind (kinds.tsv) to a body part (parts.tsv)
 short     Hindi and Bengali descriptions of up to 100 characters again by Hy
 rescue    shorter, with hy's translations
+retell    All other Bengali descriptions again by Hy, checked more strictly: Marian invents too many meanings
 shorter Descriptions without the sentences that fail, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
         at whatever the others got wrong, this time with the glossary in the request
@@ -319,7 +320,7 @@ def fill(english, text, lang, table):
 
 def usable(row, lang):
     """Whether a translation may be published. A shorter one was checked sentence by sentence."""
-    return bool(row['t']) if row['by'] in ('hand', 'shorter', 'rescue', 'template', 'cause', 'anatomy') else not problem(row['e'], row['t'], lang)
+    return bool(row['t']) if row['by'] in ('hand', 'shorter', 'rescue', 'template', 'cause', 'anatomy', 'retell') else not problem(row['e'], row['t'], lang)
 
 
 def load(folder, lang):
@@ -333,6 +334,10 @@ def load(folder, lang):
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texts.tsv'), encoding='utf8') as file:
         by_hand = [row for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE) if row['lang'] == lang]
     return [{'e': row['en'], 't': row['text'], 'by': 'hand', 'bad': None} for row in by_hand] + rows
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'intruders-bn.tsv'), encoding='utf8') as file:
+    INTRUDERS_BN = [(re.compile(rf"(?<![\u0980-\u09ff])({composed(row['bn'])})"), row) for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE)]
 
 
 SENTENCE = re.compile(r'.+?(?:[.!?](?=\s+[A-Z]|$)|$)')
@@ -624,11 +629,41 @@ def rescue(folder, lang):
     return shorter(folder, lang, hy(lang))
 
 
+def intruder(english, text):
+    """A disease or part of the body in a Bengali text that the English does not mention, or None."""
+    return next((row['bn'].split('|')[0] for own, row in INTRUDERS_BN if own.search(composed(text)) and not re.search(row['en'], english, re.I)), None)
+
+
+def retell(folder, lang):
+    """Hy for whole descriptions. Where three tries fail, the sentences that pass by themselves, with the first."""
+    table, pool = word_table(load(folder, lang), lang), concurrent.futures.ThreadPoolExecutor(32)
+
+    def attempt(english):
+        for temperature, hints in ((0.0, False), (0.0, True), (0.5, True)):
+            text = fill(english, ask(english, lang, temperature, hints), lang, table)
+            if not problem(english, text, lang) and not intruder(english, text):
+                return text
+        return ''
+
+    def one(english):
+        text = attempt(english)
+        if text:
+            return text
+        out = []
+        for sentence in (x.strip() for x in SENTENCE.findall(english)):
+            text = attempt(sentence) or attempt(re.sub(r'\s*\([^()]*\)', '', sentence))
+            if not text and not out:
+                return ''
+            out += [text] if text else []
+        return ' '.join(out)
+    return lambda batch: list(pool.map(one, batch))
+
+
 def main(folder, lang, part, engine, seconds=6900):
     path, good, tried, rows = f'{folder}/{lang}.jsonl', set(), set(), load(folder, lang)
     for row in rows:
         tried.add((row['e'], row['by']))
-        if usable(row, lang) and (engine not in ('terms', 'order') or not missing(row, lang)) and engine not in ('again', 'short', 'cause', 'anatomy'):
+        if usable(row, lang) and (engine not in ('terms', 'order') or not missing(row, lang)) and engine not in ('again', 'short', 'cause', 'anatomy', 'retell'):
             good.add(row['e'])
     if part == 'words':
         wanted = [w.lower() for row in rows if row['e'] not in good for w in leftovers(row['t'], len(row['e']) >= 130)]
@@ -646,17 +681,21 @@ def main(folder, lang, part, engine, seconds=6900):
     if engine == 'short':
         good = {row['e'] for row in rows if row['by'] in ('anatomy', 'cause') and usable(row, lang)}
         wanted = sorted((text for text in wanted if len(text) <= 100 and 'in which the cause of the disease is' not in text), key=len)
+    if engine == 'retell':  # The most studied conditions first.
+        good = {row['e'] for row in rows if row['by'] in ('hand', 'anatomy', 'cause', 'short') and usable(row, lang)}
+        studied = {shorten(d['description']): d['associatedTargets']['count'] for d in json.load(open(f'{folder}/sources/conditions.json'))}
+        wanted = sorted(wanted, key=lambda text: -studied.get(text, 0))
     todo = [t for t in dict.fromkeys(wanted) if t not in good and (t, engine) not in tried]
     print(lang, part, engine, 'to do', len(todo), 'characters', sum(map(len, todo)), flush=True)
     if not todo:
         return
-    run = globals()[engine](folder, lang) if engine in ('parts', 'template', 'cause', 'anatomy', 'shorter', 'rescue', 'terms') else globals()[engine](lang)
-    start, bad, chars, size = time.time(), 0, 0, 256
+    run = globals()[engine](folder, lang) if engine in ('parts', 'template', 'cause', 'anatomy', 'shorter', 'rescue', 'terms', 'retell') else globals()[engine](lang)
+    start, bad, chars, size = time.time(), 0, 0, 128 if engine == 'retell' else 256
     with open(path, 'a', encoding='utf8') as out:
         for i in range(0, len(todo), size):
             batch = todo[i:i + size]
             for english, text in zip(batch, run([tidy(t) for t in batch])):
-                why = ('empty' if not text else None) if engine in ('shorter', 'rescue', 'template', 'cause', 'anatomy') else problem(english, text, lang)
+                why = ('empty' if not text else None) if engine in ('shorter', 'rescue', 'template', 'cause', 'anatomy', 'retell') else problem(english, text, lang)
                 out.write(json.dumps({'e': english, 't': text, 'by': engine, 'bad': why}, ensure_ascii=False) + '\n')
                 bad += bool(why); chars += len(english)
             out.flush()

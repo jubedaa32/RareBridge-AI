@@ -76,6 +76,7 @@ medical reader. The lists they use can all be edited by hand:
 | `kinds.tsv`, `parts.tsv` | Hindi and Bengali kinds of disease and body parts, for descriptions such as "A benign neoplasm that involves the lip" |
 | `glossary.tsv` | Critical medical words with their accepted translations |
 | `words-ar.tsv`, `words-zh.tsv`, `words-hi-bn.tsv` | Words the models are told, and checked against |
+| `intruders-bn.tsv` | Diseases and body parts that may only be in a Bengali text when the English mentions them |
 | `repairs.tsv` | Wrong senses to replace, such as "vessel" as a ship |
 
 After a change, run `pack.py`. It also lists anything still missing.
