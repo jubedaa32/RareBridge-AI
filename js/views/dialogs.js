@@ -1,10 +1,9 @@
 import { h, icon } from '../lib/dom.js';
 import { language, t, tEnglish } from '../i18n/index.js';
 import { CORRECTION_ENDPOINT } from '../config.js';
-import { canSpeak, loadRecordings, speak, stopSpeaking } from '../services/speech.js';
+import { canSpeak, speak, stopSpeaking } from '../services/speech.js';
 
 function openDialog(title, ...content) {
-  loadRecordings('en');
   const dialog = h('dialog', { 'aria-labelledby': 'dialogTitle' },
     h('div', { class: 'dialog-head' },
       h('h2', { id: 'dialogTitle' }, title),

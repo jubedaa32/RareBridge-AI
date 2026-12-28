@@ -6,7 +6,7 @@ import { FABRY } from './data/fabry.js';
 import { isAlzheimer } from './data/popular.js';
 import { assemble } from './model/disease.js';
 import { fetchDisease, searchDiseases } from './services/openTargets.js';
-import { stopSpeaking } from './services/speech.js';
+import { loadRecordings, stopSpeaking } from './services/speech.js';
 import { openCorrection } from './views/dialogs.js';
 import { diseaseView } from './views/disease.js';
 import { homeView } from './views/home.js';
@@ -126,6 +126,7 @@ window.addEventListener('popstate', () => {
 
 async function start() {
   loadState();
+  loadRecordings('en'); // The visit tools speak English in every language.
   try { await setLanguage(state.lang); } catch { state.lang = 'en'; }
   await route();
 }
