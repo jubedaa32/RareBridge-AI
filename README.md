@@ -92,9 +92,24 @@ The recordings are **AI voices, not voice actors**, made once with `tools/audio/
 with the site. A speech recogniser checked every file. **They still need a fluent listener**:
 `tools/audio/checks.csv` puts the least certain ones first.
 
-`tools/audio/script.csv` lists every recorded text with its file name. They are the fixed texts: urgent
-signs, next steps, care tips, the Alzheimer's guide, the interpreter card and the doctor phrases.
-Descriptions, symptom and medicine names and Wikipedia introductions differ on every page and are not in it.
+`tools/audio/script.csv` lists every recorded text with its file name:
+
+- **All six languages:** urgent signs, next steps, care tips, the Alzheimer's guide, the interpreter card
+  and the doctor phrases.
+- **English and Spanish:** also the introduction, symptoms and medicines on the often searched condition
+  pages, for patients and caregivers. `tools/audio/pages.mjs` collects these. Their Wikipedia
+  introductions are stored in `data/intros.json`, so the text cannot drift away from its recording.
+
+Everything else is read by the device, and the page says so next to the button: other conditions, the
+student and professional pages, and any symptom or medicine list that changed since it was recorded.
+
+### Is the live site up to date?
+
+GitHub Pages publishes `main` about a minute after a merge. Browsers may keep the old files for up to
+10 minutes; a hard refresh (Ctrl+Shift+R, or Cmd+Shift+R on a Mac) skips that. The list of recordings is
+checked on every visit. To see which voice is used, press Listen: a note appears if it is the device's.
+In the browser's developer tools, Network, filter by `mp3`: a recording shows up there, a device voice
+does not.
 
 To use a human recording, save it under the same file name. After adding files, run
 `node tools/audio/script.mjs index`. A text that is edited later needs a new recording; until then the
@@ -116,3 +131,5 @@ RareBridge AI is for education only. It is not medical advice, and its text has 
 Recordings: [Pokka](https://huggingface.co/bgub/pokka) (Apache 2.0) with Kyutai Mimi (CC BY 4.0). Its
 voices come from CSTR VCTK (English), Google FLEURS-R (Spanish, Arabic), IISc SYSPIN (Hindi) and
 AI4Bharat Rasa (Bengali), all CC BY 4.0, and AISHELL-3 (Mandarin), Apache 2.0.
+Stored introductions (`data/intros.json`) and their recordings: Wikipedia contributors, CC BY-SA 4.0,
+shortened; each entry links to its article.

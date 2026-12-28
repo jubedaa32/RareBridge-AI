@@ -11,11 +11,12 @@ const player = globalThis.Audio && new Audio();
 export const canSpeak = Boolean(synth || player);
 synth?.getVoices(); // Starts loading the list, which some browsers do late.
 
-/* Loaded before the reader presses Listen: phones only allow sound that starts right at the tap. */
+/* 'no-cache' asks the server each time, so new recordings are used as soon as they are published.
+   Loaded before the reader presses Listen: phones only allow sound that starts right at the tap. */
 const recorded = {};
 export async function loadRecordings(lang) {
   recorded[lang] ??= new Set();
-  if (!recorded[lang].size) recorded[lang] = new Set(await fetchJson(new URL(`${lang}/index.json`, root).href).catch(() => []));
+  if (!recorded[lang].size) recorded[lang] = new Set(await fetchJson(new URL(`${lang}/index.json`, root).href, { cache: 'no-cache' }).catch(() => []));
 }
 
 let onStop = null;
@@ -58,7 +59,7 @@ function useDevice(text, tag, voice, stopped) {
 }
 
 /* Reads the texts one after another. All come from recordings or none do, so the voice does not
-   change halfway. Returns false when there is no recording and no voice for the language. */
+   change halfway. Returns 'recording' or 'device', or false when there is no recording and no voice for the language. */
 export function speak(texts, lang, stopped) {
   stopSpeaking();
   if (!texts.length) return false;
@@ -66,7 +67,7 @@ export function speak(texts, lang, stopped) {
   if (player && ids.every((id) => recorded[lang]?.has(id))) {
     onStop = stopped;
     playFiles(ids.map((id) => new URL(`${lang}/${id}.mp3`, root).href), stopped);
-    return true;
+    return 'recording';
   }
   if (!synth) return false;
   const tag = LANGUAGES[lang].speech;
@@ -75,7 +76,7 @@ export function speak(texts, lang, stopped) {
   if (!voice && voices.length) return false;
   onStop = stopped;
   useDevice(texts.join(' '), tag, voice, stopped);
-  return true;
+  return 'device';
 }
 
 const Recognition = globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition;
