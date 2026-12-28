@@ -33,7 +33,7 @@ function definition(d, count) {
 async function plainIntro(d) {
   if (d.curated && lang() === 'en') return null;
   const stored = await storedIntro(popularFor(d.name)?.key, lang());
-  if (stored?.title) return stored;
+  if (stored !== undefined) return stored;
   const wikis = lang() === 'en' ? ['simple', 'en'] : [language().wiki];
   for (const wiki of wikis) {
     const intro = await fetchIntro(d.name, wiki).catch(() => null);

@@ -1,7 +1,7 @@
 import { h, icon } from '../lib/dom.js';
 import { language, t, tEnglish } from '../i18n/index.js';
 import { CORRECTION_ENDPOINT } from '../config.js';
-import { canSpeak, speak, stopSpeaking } from '../services/speech.js';
+import { speak, stopSpeaking } from '../services/speech.js';
 
 function openDialog(title, ...content) {
   const dialog = h('dialog', { 'aria-labelledby': 'dialogTitle' },
@@ -17,7 +17,7 @@ function openDialog(title, ...content) {
 }
 
 const printButton = () => h('button', { type: 'button', class: 'button quiet', onclick: () => window.print() }, icon('print'), t('print'));
-const sayButton = (text) => canSpeak && h('button', { type: 'button', class: 'button', onclick: () => speak(text(), 'en', () => {}) }, icon('sound'), t('speakEnglish'));
+const sayButton = (text) => h('button', { type: 'button', class: 'button', onclick: () => speak(text(), 'en') }, icon('sound'), t('speakEnglish'));
 
 /* A card to hold up at a front desk: large English for staff, the reader's language below. */
 export function openInterpreterCard() {
