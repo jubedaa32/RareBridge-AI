@@ -9,9 +9,12 @@ differ are repeated and the closest one is kept. checks.csv lists the results, w
 recogniser also makes mistakes, so a fluent speaker should listen to the first lines."""
 import csv
 import difflib
+import fcntl
+import os
 import re
 import subprocess
 import sys
+import tempfile
 import unicodedata
 from pathlib import Path
 
@@ -22,24 +25,24 @@ from pokka import PokkaTTS
 HERE = Path(__file__).parent
 AUDIO = HERE.parent.parent / 'data' / 'audio'
 VOICES = {'en': 'en-us-f2', 'es': 'es', 'zh': 'zh', 'hi': 'hi', 'ar': 'ar', 'bn': 'bn'}
-EARS = {'en': 'deepdml/faster-whisper-large-v3-turbo-ct2', 'es': 'deepdml/faster-whisper-large-v3-turbo-ct2',  # faster
+EARS = {**dict.fromkeys(['en', 'es', 'zh', 'hi', 'ar'], 'deepdml/faster-whisper-large-v3-turbo-ct2'),  # faster
         'bn': 'SayedShaun/bengali-whisper-medium-ct2'}  # the general model is weak in Bengali
 PROMPTS = {'zh': '以下是普通话的句子，用简体中文书写。'}  # otherwise it often writes traditional characters
-TAKES = 8
+TAKES = 5
 GOOD = 0.97
 # Numbers written out as they are said, the emergency number digit by digit, and spaces that make
 # the Chinese voice pronounce a word clearly.
 SAID = {
     'en': {'911': 'nine one one', ' (Galafold)': ', Galafold', ' (Fabrazyme)': ', Fabrazyme'},
     'es': {'911': 'nueve uno uno', 'B12': 'be doce', 'α': 'alfa', 'Ictericia': 'La ictericia', 'Micrografia': 'Micrografía', ' (Galafold)': ', Galafold', ' (Fabrazyme)': ', Fabrazyme'},
-    'zh': {'911': '九幺幺', 'B12': 'B十二', '留意变化': '留意 变化', '在熟悉的地方': '在 熟悉的地方，'},
+    'zh': {'911': '九幺幺', 'B12': 'B十二', '1型': '一型', '2型': '二型', '收缩压': '收缩 压', '留意变化': '留意 变化', '在熟悉的地方': '在 熟悉的地方，'},
     'hi': {'911': 'नौ एक एक', 'B12': 'बी बारह'},
     'ar': {'911': 'تسعة واحد واحد', 'B12': 'بي اثنا عشر'},
     'bn': {'911': 'নয় এক এক', 'B12': 'বি বারো'}
 }
 
 
-def plain(text):
+def spelled(text):
     text = unicodedata.normalize('NFKC', text).lower()
     text = re.sub('[\u064b-\u0652\u0640]', '', text)  # Arabic vowel marks are optional
     text = re.sub('[أإآ]', 'ا', text).replace('ى', 'ي').replace('ة', 'ه')
@@ -47,7 +50,17 @@ def plain(text):
     return ''.join(c for c in text if unicodedata.category(c)[0] in 'LMN')
 
 
+# Hindi spellings that sound the same or nearly so: the recogniser mixes them up.
+SAME = str.maketrans({'ी': 'ि', 'ू': 'ु', 'ण': 'न', 'ँ': 'ं', 'ई': 'इ', 'ऊ': 'उ', 'ॉ': 'ा', 'ष': 'श'})
+
+
+def plain(text):
+    return spelled(text).translate(SAME)
+
+
 def said(text, lang):
+    if lang == 'zh':  # a pause between a symptom and how often it occurs
+        text = text.replace(' ', '，')
     for written, spoken in SAID[lang].items():
         text = text.replace(written, spoken)
     # Without a full stop the voice sometimes adds a sound at the end.
@@ -70,42 +83,98 @@ def load(path):
     return np.frombuffer(raw, dtype=np.float32)
 
 
+def matches(texts, heard):
+    """How well each text is found, in order, in one transcript of them all."""
+    wanted, got = [plain(t) for t in texts], plain(heard)
+    blocks = difflib.SequenceMatcher(None, ''.join(wanted), got, autojunk=False).get_matching_blocks()
+    scores, start = [], 0
+    for text in wanted:
+        end = start + len(text)
+        parts = [(max(m.a, start), min(m.a + m.size, end), m.b - m.a) for m in blocks if m.a < end and m.a + m.size > start]
+        found = sum(stop - begin for begin, stop, _ in parts)
+        span = parts[-1][1] + parts[-1][2] - parts[0][0] - parts[0][2] if parts else 0
+        scores.append(2 * found / ((len(text) + span) or 1))
+        start = end
+    return scores
+
+
+def right_length(wave, rate, text, lang):
+    """False when the voice was cut short, or rambled on."""
+    seconds = len(wave) / rate
+    return (0.12 if lang == 'zh' else 0.05) * min(len(text), 14) <= seconds <= (0.5 if lang == 'zh' else 0.2) * len(said(text, lang)) + 1.5
+
+
 def main():
     wanted = sys.argv[1:] or list(VOICES)
     with open(HERE / 'script.csv', encoding='utf-8-sig') as f:
-        rows = [r for r in csv.DictReader(f) if r['language'] in wanted]
+        rows = [r for r in csv.DictReader(f) if r['language'] in wanted and not (AUDIO / r['language'] / r['file']).exists()]
     checks = HERE / 'checks.csv'
-    done = {}
-    if checks.exists():
-        with open(checks, encoding='utf-8-sig') as f:
-            done = {(r['language'], r['file']): r for r in csv.DictReader(f)}
     tts = PokkaTTS.from_pretrained('bgub/pokka', variant='pokka', backend='cpu')
+    rate = tts.SAMPLE_RATE
     ears = {}
-    for n, row in enumerate(rows, 1):
-        lang, text = row['language'], row['text']
-        path = AUDIO / lang / row['file']
-        if path.exists():
-            continue
+
+    def listen(waves, lang):
         name = EARS.get(lang, 'large-v3')
-        ear = ears[name] = ears.get(name) or WhisperModel(name, device='cpu', compute_type='int8')
-        best = (-1, None, '')
-        for take in range(TAKES if len(text) > 30 or lang not in ('en', 'es') else 6):  # it cannot spell most medicines anyway
-            wave, _ = tts.generate(said(text, lang), lang=lang, voice=VOICES[lang], temp=0.25 + 0.05 * take)
-            save(wave, tts.SAMPLE_RATE, path.with_suffix('.tmp.mp3'))
-            segments, _ = ear.transcribe(load(path.with_suffix('.tmp.mp3')), language=lang, beam_size=2, without_timestamps=lang == 'bn',
-                                         initial_prompt=PROMPTS.get(lang))
-            heard = ' '.join(s.text for s in segments).strip()
-            score = max(likeness(text, heard), likeness(said(text, lang), heard))
-            if len(wave) / tts.SAMPLE_RATE < 0.05 * min(len(text), 14):  # cut short
-                score /= 4
-            if score > best[0]:
-                best = (score, wave, heard)
-            if score >= GOOD:
-                break
-        path.with_suffix('.tmp.mp3').unlink()
-        save(best[1], tts.SAMPLE_RATE, path)
-        done[lang, row['file']] = {'language': lang, 'file': row['file'], 'match': f'{best[0]:.2f}', 'text': text, 'heard': best[2]}
-        print(f'{n}/{len(rows)} {lang} {best[0]:.2f} takes={take + 1} {text[:60]} | {best[2][:60]}', flush=True)
+        ear = ears[name] = ears.get(name) or WhisperModel(name, device='cpu', compute_type='int8', cpu_threads=os.cpu_count())
+        gap = np.zeros(int(0.7 * rate), dtype=np.float32)
+        tape = Path(tempfile.gettempdir()) / f'generate-{os.getpid()}.mp3'
+        save(np.concatenate([part for wave in waves for part in (np.asarray(wave, dtype=np.float32), gap)]), rate, tape)
+        segments, _ = ear.transcribe(load(tape), language=lang, beam_size=2, without_timestamps=lang == 'bn', initial_prompt=PROMPTS.get(lang))
+        tape.unlink()
+        return ' '.join(s.text for s in segments).strip()
+
+    def take(text, lang, number):
+        return tts.generate(said(text, lang), lang=lang, voice=VOICES[lang], temp=0.25 + 0.05 * number)[0]
+
+    def keep(row, wave, score, heard):
+        save(wave, rate, AUDIO / row['language'] / row['file'])
+        note(checks, {'language': row['language'], 'file': row['file'], 'match': f'{score:.2f}', 'text': row['text'], 'heard': heard})
+        print(f"{row['language']} {score:.2f} {row['text'][:60]} | {heard[:60]}", flush=True)
+
+    def finish(group):
+        """The recogniser takes as long for one word as for 30 seconds, so short takes are checked together."""
+        if not group:
+            return
+        lang = group[0][0]['language']
+        heard = listen([wave for _, wave in group], lang)
+        scores = matches([said(row['text'], lang) for row, _ in group], heard)
+        for (row, wave), score in zip(group, scores):
+            text = row['text']
+            if score >= (0.92 if len(text) > 25 else GOOD) and right_length(wave, rate, text, lang):
+                keep(row, wave, score, f'(checked with {len(group) - 1} others)')
+                continue
+            best = (-1, None, '')
+            for number in range(TAKES if len(text) > 30 or lang == 'zh' else 3):
+                wave = wave if number == 0 else take(text, lang, number)
+                heard = listen([wave], lang)
+                score = max(likeness(text, heard), likeness(said(text, lang), heard)) / (1 if right_length(wave, rate, text, lang) else 4)
+                if score > best[0]:
+                    best = (score, wave, heard)
+                if score >= GOOD or (number and best[0] >= 0.9):  # small spelling differences are the recogniser's
+                    break
+            keep(row, best[1], best[0], best[2])
+
+    group, length = [], 0
+    for row in rows:
+        wave = take(row['text'], row['language'], 0)
+        seconds = len(wave) / rate + 0.7
+        if group and (length + seconds > 28 or group[0][0]['language'] != row['language']):
+            finish(group)
+            group, length = [], 0
+        group.append((row, wave))
+        length += seconds
+    finish(group)
+
+
+def note(checks, result):
+    """Adds a result to checks.csv. Several copies of this script may run at once, one per language."""
+    with open(checks.with_suffix('.lock'), 'w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        done = {}
+        if checks.exists():
+            with open(checks, encoding='utf-8-sig') as f:
+                done = {(r['language'], r['file']): r for r in csv.DictReader(f)}
+        done[result['language'], result['file']] = result
         with open(checks, 'w', encoding='utf-8-sig', newline='') as f:
             out = csv.DictWriter(f, ['language', 'file', 'match', 'text', 'heard'])
             out.writeheader()

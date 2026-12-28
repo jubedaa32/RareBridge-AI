@@ -20,7 +20,7 @@ export function sentences(t) {
 export const firstSentences = (text, count) => splitSentences(text).slice(0, count).join(' ');
 
 /* Sentence ends in every language the site offers, including । (Hindi, Bengali) and 。 (Chinese). */
-function splitSentences(text) {
+export function splitSentences(text) {
   return String(text || '').replace(/\s+/g, ' ').trim()
     .match(/.+?(?:[.!?؟।]+(?=\s|$)|[。！？]+|$)/g)?.map((s) => s.trim()).filter(Boolean) || [];
 }

@@ -1,9 +1,8 @@
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { LANGUAGES } from '../js/i18n/index.js';
 import { recordingId } from '../js/lib/text.js';
-import { bestVoice } from '../js/services/voices.js';
 
 test('the English interpreter card does not contradict itself', () => {
   assert.match(LANGUAGES.en.card, /I speak English/);
@@ -11,13 +10,9 @@ test('the English interpreter card does not contradict itself', () => {
   assert.doesNotMatch(LANGUAGES.en.card, /I do not speak English/);
 });
 
-test('a natural voice wins over the first one listed', () => {
-  const voice = (name, lang) => ({ name, lang });
-  const voices = [voice('Albert', 'en-US'), voice('Eddy (Spanish (Mexico))', 'es-MX'), voice('Samantha', 'en-US'), voice('Microsoft Ava Online (Natural)', 'en-US'), voice('Mónica', 'es_ES')];
-  assert.equal(bestVoice(voices, 'en-US').name, 'Microsoft Ava Online (Natural)');
-  assert.equal(bestVoice(voices.slice(0, 3), 'en-US').name, 'Samantha');
-  assert.equal(bestVoice(voices, 'es-US').name, 'Mónica');
-  assert.equal(bestVoice(voices, 'bn-BD'), null);
+test('the device voice is never used', () => {
+  const files = readdirSync(new URL('../js/', import.meta.url), { recursive: true }).filter((f) => f.endsWith('.js'));
+  for (const f of files) assert.doesNotMatch(readFileSync(new URL(`../js/${f}`, import.meta.url), 'utf8'), /speechSynthesis|SpeechSynthesisUtterance/, f);
 });
 
 test('a text finds its recording with or without the final stop', () => {

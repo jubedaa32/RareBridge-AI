@@ -16,7 +16,7 @@ export default {
   interpreter: 'Tarjeta para pedir intérprete', interpreterText: 'Muestre esta tarjeta en la recepción para pedir a alguien que hable su idioma.',
   board: 'Dígaselo al médico', boardText: 'Toque lo que quiere decir. El médico lo verá en inglés.',
   boardIntro: 'Toque todo lo que quiera decir.', boardShow: 'Mostrar al médico', boardEmpty: 'Primero toque al menos una frase.', boardBack: 'Cambiar las frases', speakEnglish: 'Decirlo en inglés',
-  print: 'Imprimir', close: 'Cerrar', share: 'Compartir', shared: 'Enlace copiado', listen: 'Escuchar', stop: 'Parar', noVoice: 'Este dispositivo no tiene voz para este idioma.', deviceVoice: 'Voz automática de este dispositivo. Este texto todavía no tiene grabación.',
+  print: 'Imprimir', close: 'Cerrar', share: 'Compartir', shared: 'Enlace copiado', listen: 'Escuchar', stop: 'Parar',
   card: 'Hola. No hablo bien inglés. Hablo {language}. Necesito un intérprete médico, por favor.',
   phraseGroups: { feel: 'Cómo me siento', know: 'Lo que debe saber', ask: 'Lo que quiero pedir o preguntar' },
   phrases: {

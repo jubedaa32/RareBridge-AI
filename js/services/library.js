@@ -23,7 +23,8 @@ export async function symptom(id, lang) {
   return id ? (await load(lang, `symptoms-${shardOf(id, SYMPTOM_FILES)}`))[id.replace(':', '_')] : undefined;
 }
 
-/* Wikipedia introductions of the often searched conditions, kept so that they match their recording. */
+/* Wikipedia introductions of the often searched conditions, kept so that they match their recording.
+   null means that Wikipedia has no suitable one, and the database description is shown. */
 export const storedIntro = async (key, lang) => (await fetchJson(new URL('../intros.json', root).href).catch(() => ({})))[lang]?.[key];
 
 /* Fixed English phrases: areas of medicine and the Fabry example. */

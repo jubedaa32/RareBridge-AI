@@ -8,23 +8,25 @@ import { audienceRow, levelRow } from './shell.js';
 import { translatedInto } from './translated.js';
 import { buildSection, READ_ALOUD, SECTIONS_FOR } from './sections.js';
 
+/* What Listen reads in a section, piece by piece: not the charts and table details. tools/audio/audit.mjs uses this too. */
+export const readable = (body) => [...body.querySelectorAll('p:not(.source), li, h3, th[scope="row"]')]
+  .filter((n) => !n.querySelector('p, li') && !n.closest('td, .bars')).map((n) => n.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean);
+
+/* Shown only while everything in the section has a recording. The text arrives bit by bit. */
 function listenButton(body) {
-  const status = h('span', { class: 'muted', role: 'status' });
-  const button = h('button', { type: 'button', class: 'button quiet small', onclick: toggle });
+  const button = h('button', { type: 'button', class: 'button quiet small', hidden: true, onclick: toggle });
   let playing = false;
   function paint(on) { playing = on; button.replaceChildren(icon(on ? 'stop' : 'sound'), t(on ? 'stop' : 'listen')); }
   function toggle() {
-    if (playing) { stopSpeaking(); return; }
-    const parts = [...body.querySelectorAll('p:not(.source), li, h3')].filter((n) => !n.querySelector('p, li'))
-      .map((n) => n.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean)
-      .map((s) => (/[.!?؟।。：:]$/.test(s) ? s : `${s}${lang() === 'zh' ? '。' : '.'}`));
-    status.textContent = '';
-    const voice = speak(parts, lang(), () => { paint(false); status.textContent = ''; });
-    if (voice) paint(true);
-    if (voice !== 'recording') status.textContent = t(voice ? 'deviceVoice' : 'noVoice');
+    if (playing) stopSpeaking();
+    else if (speak(readable(body), language, () => paint(false))) paint(true);
   }
+  const language = lang();
+  const check = () => { button.hidden = !playing && !canSpeak(readable(body), language); };
+  new MutationObserver(check).observe(body, { childList: true, characterData: true, subtree: true });
+  Promise.all([loadRecordings(language), loadRecordings('en')]).then(check);
   paint(false);
-  return h('span', { class: 'listen' }, status, button);
+  return h('span', { class: 'listen' }, button);
 }
 
 /* The name of the condition in the reader's language, from the best source we have. */
@@ -54,7 +56,6 @@ async function shareLink(button) {
 
 export function diseaseView(d, { change }) {
   const ids = SECTIONS_FOR[state.audience];
-  loadRecordings(lang());
   const name = h('h1', { tabindex: '-1' });
   paintName(name, d);
 
@@ -62,7 +63,7 @@ export function diseaseView(d, { change }) {
     const body = h('div', { class: 'section-body' });
     body.append(...[buildSection(id, d)].flat(Infinity).filter(Boolean));
     return h('section', { class: 'section', id, 'aria-labelledby': `${id}-title` },
-      h('div', { class: 'section-head' }, h('h2', { id: `${id}-title` }, t(`sections.${id}`)), canSpeak && READ_ALOUD.has(id) && listenButton(body)),
+      h('div', { class: 'section-head' }, h('h2', { id: `${id}-title` }, t(`sections.${id}`)), READ_ALOUD.has(id) && listenButton(body)),
       body);
   });
 

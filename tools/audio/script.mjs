@@ -6,7 +6,7 @@
    Each line of the script names the file to save: data/audio/<language>/<file>.mp3 */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { LANGUAGES } from '../../js/i18n/index.js';
-import { recordingId } from '../../js/lib/text.js';
+import { recordingId, splitSentences } from '../../js/lib/text.js';
 
 const audio = new URL('../../data/audio/', import.meta.url);
 
@@ -24,9 +24,19 @@ export function lines(code, s, en) {
   return [...new Set(texts.flat(2))];
 }
 
+/* Whole texts recorded earlier stay whole; new ones are recorded sentence by sentence, because
+   readers at different levels see the first few sentences of the same description. */
+const latin = (text) => /^[\x20-\x7e]+$/.test(text);
+export function pageTexts(pages, code) {
+  const exists = (l, text) => existsSync(new URL(`${l}/${recordingId(text)}.mp3`, audio));
+  const inEnglish = code !== 'en' && new Set(pages.en);
+  return pages[code].filter((text) => !(inEnglish && latin(text) && inEnglish.has(text) && !exists(code, text)))
+    .flatMap((text) => (exists(code, text) ? [text] : splitSentences(text)));
+}
+
 if (process.argv[1] === new URL(import.meta.url).pathname) {
   const en = (await import('../../js/i18n/en.js')).default;
-  const pages = JSON.parse(readFileSync(new URL('pages.json', import.meta.url))); // Made by pages.mjs.
+  const pages = JSON.parse(readFileSync(new URL('pages.json', import.meta.url))); // Made by audit.mjs.
   const rows = [['language', 'file', 'recorded', 'text']];
   for (const code of Object.keys(LANGUAGES)) {
     const folder = new URL(`${code}/`, audio);
@@ -37,7 +47,7 @@ if (process.argv[1] === new URL(import.meta.url).pathname) {
       console.log(code, ids.length, 'recordings');
     }
     const fixed = lines(code, (await import(`../../js/i18n/${code}.js`)).default, en);
-    for (const text of new Set([...fixed, ...(pages[code] || [])])) {
+    for (const text of new Set([...fixed, ...pageTexts(pages, code)])) {
       const id = recordingId(text);
       rows.push([code, `${id}.mp3`, existsSync(new URL(`${id}.mp3`, folder)) ? 'yes' : 'no', text]);
     }
