@@ -380,3 +380,41 @@ hi	\w+		SInusitis	साइनसाइटिस
 hi	\w+		आदेश के बैक्टीरिया के साथ संक्रमण Bifidobacterials	बिफिडोबैक्टीरियल्स गण के बैक्टीरिया का संक्रमण
 ar	\w+		nn(?=لم)	 
 ar	\w+		POF1\.nnلمناقشة	POF1. لمناقشة
+bn	tuberous sclerosis	tubercul	যক্ষ্মা(?= স্ক্লেরোসিস)	টিউবারাস
+bn	leber\w*	liver|hepat\w*	লিভার	লেবার
+bn	leber\w*	liver|hepat\w*	লিভারের	লেবারের
+bn	ce?cum	liver|hepat\w*	যকৃত এর|যকৃতের	সিকামের
+bn	ce?cum	liver|hepat\w*	যকৃত	সিকামকে (বৃহদন্ত্রের শুরুর অংশ)
+bn	mycosis fungoides	lungs?|pulmonary	ফুসফুসের	ফাংগোয়েডসের
+bn	mycosis fungoides	lungs?|pulmonary	ফুসফুস	ফাংগোয়েডস
+bn	thymoma	thyroid	থাইরয়েড	থাইমোমা
+bn	thymus	thyroid	থাইরয়েডের	থাইমাসের
+bn	thalamus	thyroid	থাইরয়েডের	থ্যালামাসের
+bn	esophagus	lungs?|pulmonary|trachea	ফুসফুসকে	খাদ্যনালীকে
+bn	furuncle	lungs?|pulmonary	ফুসফুসের	ফোঁড়া
+bn	rash	lungs?|pulmonary	ফুসফুসের	ফুসকুড়ির
+bn	cataract	epilep\w*|seizures?	মৃগীরোগ	ছানি
+bn	mast cells?	brain|cerebral	মস্তিষ্কের কোষ	মাস্ট কোষ
+bn	mast cells?	brain|cerebral	মস্তিষ্কের কোষগুলির	মাস্ট কোষগুলির
+bn	mast cells?	brain|cerebral	মস্তিষ্কের কোষগুলিতে	মাস্ট কোষগুলিতে
+bn	vertebral bodies	brain|cerebral	মস্তিষ্কের দেহ	কশেরুকার দেহ
+bn	foramen ovale	ovar\w*	ডিম্বাশয়ের	ওভালের
+bn	foramen ovale	ovar\w*	ডিম্বাশয়	ওভালে
+bn	ovoid	ovar\w*	ডিম্বাশয়	ডিম্বাকৃতি
+bn	ovum	ovar\w*	ডিম্বাশয়ের	ডিম্বাণুর
+bn	enucleated ovocyte	ovar\w*	নিউক্লিয়াসযুক্ত ডিম্বাশয়ের	নিউক্লিয়াসবিহীন ডিম্বাণুর
+bn	renal pelvis	uter\w*|cervi\w*	জরায়ু	পেলভিস
+bn	mucinous	breast|mammary	স্তন্যপায়ী	মিউসিনাস
+bn	pools of mucin|mucin		ময়মনসিংহের	মিউসিনের
+bn	thoracic aort\w*	breast|mammary	স্তন্যপায়ী	বক্ষের
+bn	thorax	breast|mammary	ছোট স্তন	ছোট বুক
+bn	thorax	breast|mammary	সংকীর্ণ স্তন্যপান	সংকীর্ণ বুক
+bn	occlusion		অবকাশের	বন্ধ হয়ে যাওয়ার
+bn	occlusion		অবকাশ ঘটে	বন্ধ হয়ে যায়
+bn	maternally.inherited		মাতৃত্বকালীনভাবে	মায়ের কাছ থেকে
+bn	germline	germs|bacteri\w*	জীবাণুজনিত	জার্মলাইন (বংশগত)
+bn	epithelial		উপাধি	এপিথেলিয়াল
+bn	generalized		সাধারণ শরীরে	সারা শরীরে
+bn	gravidarum|choreic|chorea		হাঁপানি গতি	ঝাঁকুনির মতো নড়াচড়া
+bn	pregnancy	asthma	হাঁপানি গতি	ঝাঁকুনির মতো নড়াচড়া
+hi	leber\w*	liver|hepat\w*	यकृत|लिवर|लीवर|जिगर	लेबर
