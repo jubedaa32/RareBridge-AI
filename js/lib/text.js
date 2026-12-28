@@ -64,3 +64,12 @@ export function sameCondition(a, b) {
   const x = new Set(words(a)); const y = new Set(words(b));
   return x.size > 0 && x.size === y.size && [...x].every((w) => y.has(w));
 }
+
+/* The name of the recording of a text: the same words always give the same file (FNV-1a, 64 bits).
+   A changed text gets a new name, so an outdated recording is never played. */
+export function recordingId(text) {
+  const plain = String(text).normalize('NFC').replace(/\s+/g, ' ').trim().replace(/[.!?؟।。：:]+$/, '');
+  let hash = 0xcbf29ce484222325n;
+  for (const byte of new TextEncoder().encode(plain)) hash = BigInt.asUintN(64, (hash ^ BigInt(byte)) * 0x100000001b3n);
+  return hash.toString(16).padStart(16, '0');
+}

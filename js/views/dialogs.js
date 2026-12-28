@@ -1,9 +1,10 @@
 import { h, icon } from '../lib/dom.js';
 import { language, t, tEnglish } from '../i18n/index.js';
 import { CORRECTION_ENDPOINT } from '../config.js';
-import { canSpeak, speak, stopSpeaking } from '../services/speech.js';
+import { canSpeak, loadRecordings, speak, stopSpeaking } from '../services/speech.js';
 
 function openDialog(title, ...content) {
+  loadRecordings('en');
   const dialog = h('dialog', { 'aria-labelledby': 'dialogTitle' },
     h('div', { class: 'dialog-head' },
       h('h2', { id: 'dialogTitle' }, title),
@@ -17,18 +18,18 @@ function openDialog(title, ...content) {
 }
 
 const printButton = () => h('button', { type: 'button', class: 'button quiet', onclick: () => window.print() }, icon('print'), t('print'));
-const sayButton = (text) => canSpeak && h('button', { type: 'button', class: 'button', onclick: () => speak(text(), 'en-US', () => {}) }, icon('sound'), t('speakEnglish'));
+const sayButton = (text) => canSpeak && h('button', { type: 'button', class: 'button', onclick: () => speak(text(), 'en', () => {}) }, icon('sound'), t('speakEnglish'));
 
 /* A card to hold up at a front desk: large English for staff, the reader's language below. */
 export function openInterpreterCard() {
-  const { name, english, dialects, dir = 'ltr' } = language();
+  const { name, english, dialects, dir = 'ltr', card: ownCard } = language();
   const card = h('div', { class: 'show-card' });
   let spoken = '';
   function draw(own, inEnglish) {
-    spoken = tEnglish('card', { language: inEnglish });
+    spoken = ownCard || tEnglish('card', { language: inEnglish });
     card.replaceChildren(
       h('p', { class: 'show-english', lang: 'en', dir: 'ltr' }, spoken),
-      english === 'English' ? '' : h('p', { class: 'show-own', dir }, t('card', { language: own })));
+      ownCard ? '' : h('p', { class: 'show-own', dir }, t('card', { language: own })));
   }
   const choices = dialects || [[name, english]];
   draw(...choices[0]);
@@ -41,7 +42,7 @@ export function openInterpreterCard() {
       }
     }, own))),
     card,
-    h('div', { class: 'actions' }, sayButton(() => spoken), printButton()));
+    h('div', { class: 'actions' }, sayButton(() => [spoken]), printButton()));
 }
 
 /* The reader taps sentences in their language, and the doctor gets them in English. */
@@ -78,7 +79,7 @@ export function openBoard() {
       h('ol', { class: 'show-card' }, [...chosen].map((key) => h('li', null,
         h('span', { class: 'show-english', lang: 'en', dir: 'ltr' }, english(key)),
         language().english !== 'English' && h('span', { class: 'show-own' }, t(`phrases.${key}`))))),
-      h('div', { class: 'actions' }, sayButton(() => [...chosen].map(english).join(' ')), printButton(),
+      h('div', { class: 'actions' }, sayButton(() => [...chosen].map(english)), printButton(),
         h('button', { type: 'button', class: 'button quiet', onclick: choose }, t('boardBack'))));
     area.parentNode.scrollTop = 0;
   }

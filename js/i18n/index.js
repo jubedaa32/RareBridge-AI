@@ -3,7 +3,9 @@
 import en from './en.js';
 
 export const LANGUAGES = {
-  en: { name: 'English', english: 'English', speech: 'en-US', wiki: 'simple' },
+  en: { name: 'English', english: 'English', speech: 'en-US', wiki: 'simple',
+    // The usual card says "I do not speak English well". An English speaker needs one for the opposite situation.
+    card: 'Hello. I speak English. I need a medical interpreter, please, to talk with someone who does not speak English.' },
   es: { name: 'Español', english: 'Spanish', speech: 'es-US', wiki: 'es' },
   zh: { name: '中文（简体）', english: 'Chinese', speech: 'zh-CN', wiki: 'zh', machine: 'zh-CN', html: 'zh-Hans', dialects: [['普通话', 'Mandarin Chinese'], ['粤语', 'Cantonese Chinese']] },
   hi: { name: 'हिन्दी', english: 'Hindi', speech: 'hi-IN', wiki: 'hi' },

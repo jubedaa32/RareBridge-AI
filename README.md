@@ -39,6 +39,7 @@ js/model/         Turns database records into a page model
 js/data/          Fabry example page, list of often searched conditions
 js/views/         Builds what is on screen
 data/i18n/        Translations of every condition, made by tools/build-library
+data/audio/       Recordings that the Listen buttons play
 tools/            Rebuilds data/i18n (not needed to run the site)
 tests/            Unit tests, including one that fails when a condition lacks a translation
 ```
@@ -82,6 +83,23 @@ After a change, run `pack.py`. It also lists anything still missing.
 To add a language, copy `js/i18n/en.js`, translate it, and add it to both lists in `js/i18n/index.js`.
 The tests fail if a string is missing.
 
+## Recordings
+
+The Listen buttons and "Say it in English" play `data/audio/<language>/<file>.mp3` when every text in
+that part has a recording. Otherwise the most natural voice on the reader's device reads it.
+
+The recordings are **AI voices, not voice actors**, made once with `tools/audio/generate.py` and stored
+with the site. A speech recogniser checked every file. **They still need a fluent listener**:
+`tools/audio/checks.csv` puts the least certain ones first.
+
+`tools/audio/script.csv` lists every recorded text with its file name. They are the fixed texts: urgent
+signs, next steps, care tips, the Alzheimer's guide, the interpreter card and the doctor phrases.
+Descriptions, symptom and medicine names and Wikipedia introductions differ on every page and are not in it.
+
+To use a human recording, save it under the same file name. After adding files, run
+`node tools/audio/script.mjs index`. A text that is edited later needs a new recording; until then the
+device reads it.
+
 ## Links
 
 `?disease=<Open Targets id>` or `?q=<English name>` opens a condition. Add `lang=bn` and
@@ -95,3 +113,6 @@ Machine translation: Helsinki-NLP OPUS-MT (CC BY 4.0, Apache 2.0) and Tencent Hy
 Some Arabic medical terms: Wikidata (CC0).
 
 RareBridge AI is for education only. It is not medical advice, and its text has not been clinically reviewed.
+Recordings: [Pokka](https://huggingface.co/bgub/pokka) (Apache 2.0) with Kyutai Mimi (CC BY 4.0). Its
+voices come from CSTR VCTK (English), Google FLEURS-R (Spanish, Arabic), IISc SYSPIN (Hindi) and
+AI4Bharat Rasa (Bengali), all CC BY 4.0, and AISHELL-3 (Mandarin), Apache 2.0.

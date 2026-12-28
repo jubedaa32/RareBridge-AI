@@ -1,42 +1,80 @@
-/* Reading aloud and voice search. Both depend on what the browser offers. */
-import { chunkText } from '../lib/text.js';
+/* Reading aloud and voice search. Reading aloud plays the recordings in data/audio.
+   A text without a recording is read by the best voice this device has. */
+import { LANGUAGES } from '../i18n/index.js';
+import { fetchJson } from '../lib/http.js';
+import { chunkText, recordingId } from '../lib/text.js';
+import { bestVoice } from './voices.js';
 
+const root = new URL('../../data/audio/', import.meta.url);
 const synth = globalThis.speechSynthesis;
-export const canSpeak = Boolean(synth);
+const player = globalThis.Audio && new Audio();
+export const canSpeak = Boolean(synth || player);
 synth?.getVoices(); // Starts loading the list, which some browsers do late.
+
+/* Loaded before the reader presses Listen: phones only allow sound that starts right at the tap. */
+const recorded = {};
+export async function loadRecordings(lang) {
+  recorded[lang] ??= new Set();
+  if (!recorded[lang].size) recorded[lang] = new Set(await fetchJson(new URL(`${lang}/index.json`, root).href).catch(() => []));
+}
 
 let onStop = null;
 
-function findVoice(tag) {
-  const voices = synth.getVoices();
-  const base = tag.split('-')[0];
-  return voices.find((v) => v.lang.replace('_', '-') === tag)
-    || voices.find((v) => v.lang.split(/[-_]/)[0] === base);
-}
-
 export function stopSpeaking() {
   synth?.cancel();
-  onStop?.();
+  player?.pause();
+  const stopped = onStop;
   onStop = null;
+  stopped?.();
 }
 
-/* Returns false when this device has no voice for the language. */
-export function speak(text, tag, stopped) {
-  stopSpeaking();
-  const voice = findVoice(tag);
-  if (!voice && synth.getVoices().length) return false;
-  onStop = stopped;
+function playFiles(files, stopped) {
+  const finish = () => { if (onStop === stopped) stopSpeaking(); };
+  const next = () => {
+    if (onStop !== stopped) return;
+    const file = files.shift();
+    if (!file) { finish(); return; }
+    player.src = file;
+    player.play().catch(finish);
+  };
+  player.onended = next;
+  player.onerror = finish;
+  next();
+}
+
+function useDevice(text, tag, voice, stopped) {
   // Chrome goes silent on long passages, so they are spoken in short pieces.
-  const parts = chunkText(text, 180);
-  parts.forEach((part, i) => {
-    const u = new SpeechSynthesisUtterance(part);
+  const pieces = chunkText(text, 180);
+  const finish = () => { if (onStop === stopped) { onStop = null; stopped(); } };
+  pieces.forEach((piece, i) => {
+    const u = new SpeechSynthesisUtterance(piece);
     u.lang = tag;
     if (voice) u.voice = voice;
     u.rate = 0.9;
-    if (i === parts.length - 1) u.onend = () => { if (onStop === stopped) { onStop = null; stopped(); } };
-    u.onerror = () => { if (onStop === stopped) { onStop = null; stopped(); } };
+    if (i === pieces.length - 1) u.onend = finish;
+    u.onerror = finish;
     synth.speak(u);
   });
+}
+
+/* Reads the texts one after another. All come from recordings or none do, so the voice does not
+   change halfway. Returns false when there is no recording and no voice for the language. */
+export function speak(texts, lang, stopped) {
+  stopSpeaking();
+  if (!texts.length) return false;
+  const ids = texts.map(recordingId);
+  if (player && ids.every((id) => recorded[lang]?.has(id))) {
+    onStop = stopped;
+    playFiles(ids.map((id) => new URL(`${lang}/${id}.mp3`, root).href), stopped);
+    return true;
+  }
+  if (!synth) return false;
+  const tag = LANGUAGES[lang].speech;
+  const voices = synth.getVoices();
+  const voice = bestVoice(voices, tag);
+  if (!voice && voices.length) return false;
+  onStop = stopped;
+  useDevice(texts.join(' '), tag, voice, stopped);
   return true;
 }
 
