@@ -127,7 +127,7 @@ checked on every visit. In the browser's developer tools, Network, filter by `mp
 
 Open Targets, Human Phenotype Ontology, Europe PMC, ClinicalTrials.gov, Wikipedia and Wikidata.
 Spanish rare disease names and definitions: Orphadata, © Orphanet (INSERM), CC BY 4.0, shortened.
-Machine translation: Helsinki-NLP OPUS-MT (CC BY 4.0, Apache 2.0) and Tencent Hy-MT3 (Apache 2.0).
+Machine translation: Helsinki-NLP OPUS-MT (CC BY 4.0, Apache 2.0), Tencent Hy-MT3 (Apache 2.0) and, for the Bengali descriptions, AI4Bharat IndicTrans2 (MIT, the CTranslate2 copy by Adalat AI).
 Some Arabic medical terms: Wikidata (CC0).
 
 RareBridge AI is for education only. It is not medical advice, and its text has not been clinically reviewed.

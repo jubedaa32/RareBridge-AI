@@ -440,7 +440,7 @@ bn	limb-girdle		অঙ্গ-গর্ডল	লিম্ব-গার্ডল
 bn	short[- ]stature		স্বল্প[- ]অবস্থা|স্বল্প মর্যাদা|ছোট মর্যাদা	খর্বকায়তা
 bn	short[- ]stature		স্বল্প মর্যাদার	খর্বকায়তার
 bn	short[- ]stature		শর্ট স্টিচ	খর্বকায়তা
-bn	brain ?stem		মস্তিষ্কের স্টেম	মস্তিষ্ককাণ্ড
+bn	brainstem		মস্তিষ্কের স্টেম	মস্তিষ্ককাণ্ড
 bn	syndromes?	symptom|sign|manifest|complain|feature	উপসর্গ	সিন্ড্রোম
 bn	syndromes?	symptom|sign|manifest|complain|feature	উপসর্গের	সিন্ড্রোমের
 bn	syndromes?	symptom|sign|manifest|complain|feature	উপসর্গটি	সিন্ড্রোমটি
@@ -577,3 +577,36 @@ bn	secondary	school	মাধ্যমিক	গৌণ
 bn	advanced	improv|develop|high|elevat|raised	উন্নত	অগ্রসর
 bn	failure to thrive		উন্নতি করতে ব্যর্থতা	ঠিকমতো বেড়ে না ওঠা
 bn	failure to thrive		উন্নতি করতে ব্যর্থতার	ঠিকমতো বেড়ে না ওঠার
+bn	flora		উদ্ভিদের	অণুজীবের
+bn	digits?	numb|count	অঙ্কের	আঙুলের
+bn	digits?	numb|count	অঙ্ক	আঙুল
+bn	orbit\w*		কক্ষীয়	অক্ষিকোটরের
+bn	orbit\w*		কক্ষপথকে	অক্ষিকোটরকে
+bn	orbit\w*		কক্ষপথের	অক্ষিকোটরের
+bn	orbit\w*		কক্ষপথ	অক্ষিকোটর
+bn	eyelash\w*	eyelid|lids?	চোখের পাতার	চোখের পাপড়ির
+bn	eyelash\w*	eyelid|lids?	চোখের পাতা	চোখের পাপড়ি
+bn	pharynx	gland	গ্রন্থিটিকে	গলবিলকে
+bn	pharynx	gland	গ্রন্থি	গলবিল
+bn	aqueducts?		জলসেচটি	নালিটি
+bn	aqueducts?		জলসেচ	নালি
+bn	(?:clotting|coagulation|growth) factors?		কারণগুলির	ফ্যাক্টরগুলির
+bn	(?:clotting|coagulation|growth) factors?		কারণগুলি	ফ্যাক্টরগুলি
+bn	(?:clotting|coagulation|growth) factors?	caused|causes	কারণের	ফ্যাক্টরের
+bn	infancy to (?:early )?childhood		শৈশব থেকে শৈশব	শিশুকাল থেকে শৈশব
+bn	nausea		বমি বমি ভাব(,? এবং |, )বমি বমি ভাব	বমি বমি ভাব\2বমি
+bn	intracellular	intercellular	আন্তঃকোষীয়	অন্তঃকোষীয়
+bn	thickening	density|concentrat|dense	ঘনত্ব	পুরু হয়ে যাওয়া
+bn	thickening	density|concentrat|dense	ঘনত্বের	পুরু হয়ে যাওয়ার
+bn	thickened	density|concentrat|dense|hair	ঘন	পুরু
+bn	aspiration		আকাঙ্ক্ষা	শ্বাসনালীতে খাবার ঢুকে যাওয়া
+bn	aspiration		আকাঙ্ক্ষার	শ্বাসনালীতে খাবার ঢুকে যাওয়ার
+bn	objective	purpose|goal|aim	উদ্দেশ্য	বস্তুনিষ্ঠ
+bn	crops of	harvest|farm	ফসলের	গুচ্ছের
+bn	crops of	harvest|farm	ফসল	গুচ্ছ
+bn	unsupplemented		অনুপূরক	পুষ্টি যোগ না করা
+bn	epilep\w+ syndromes?		মৃগীরোগের (?:লক্ষণ|উপসর্গ)	মৃগীরোগ সিন্ড্রোম
+bn	vulva\w*	vagin	যোনি	ভালভা
+bn	vulva\w*	vagin	যোনির	ভালভার
+bn	vulva\w*	vagin	যোনিতে	ভালভায়
+bn	vulva\w*	vagin	যোনিকে	ভালভাকে
