@@ -14,7 +14,7 @@ cause     The same, in place of another engine's try at it
 anatomy   Hindi and Bengali descriptions that only join a kind (kinds.tsv) to a body part (parts.tsv)
 short     Hindi and Bengali descriptions of up to 100 characters again by Hy
 rescue    shorter, with hy's translations
-retell    All other Bengali descriptions again by Hy, checked more strictly: Marian invents too many meanings
+retell    All other Bengali descriptions again by Hy, told the terms in terms-bn.tsv and checked for them
 shorter Descriptions without the sentences that fail, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
         at whatever the others got wrong, this time with the glossary in the request
@@ -340,6 +340,10 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'intruders-bn
     INTRUDERS_BN = [(re.compile(rf"(?<![\u0980-\u09ff])({composed(row['bn'])})"), row) for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE)]
 
 
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'terms-bn.tsv'), encoding='utf8') as file:
+    TERMS_BN = [(re.compile(rf"(?<![\w-])(?:{row['en']})(?![\w-])", re.I), row['tell'], re.compile(composed(row['bn']))) for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE)]
+
+
 SENTENCE = re.compile(r'.+?(?:[.!?](?=\s+[A-Z]|$)|$)')
 
 
@@ -634,14 +638,29 @@ def intruder(english, text):
     return next((row['bn'].split('|')[0] for own, row in INTRUDERS_BN if own.search(composed(text)) and not re.search(row['en'], english, re.I)), None)
 
 
+def told_bn(english):
+    """The Bengali to give the model for the terms in a text: these first, then the glossary's."""
+    found = {m[0]: tell for pattern, tell, _ in TERMS_BN if (m := pattern.search(english))}
+    for pattern, row in GLOSSARY:
+        if row['bn'] and '\\w' not in row['en'] and (m := pattern.search(english)):
+            found.setdefault(m[0], row['bn'].split('|')[0])
+    return dict(list(found.items())[:14])
+
+
+def lost_term(english, text):
+    """A term of the English that is not in the Bengali text, or None: "dwarfism" once became "gigantism"."""
+    text = composed(text)
+    return next((m[0] for pattern, _, right in TERMS_BN if (m := pattern.search(english)) and not right.search(text)), None)
+
+
 def retell(folder, lang):
     """Hy for whole descriptions. Where three tries fail, the sentences that pass by themselves, with the first."""
     table, pool = word_table(load(folder, lang), lang), concurrent.futures.ThreadPoolExecutor(32)
 
     def attempt(english):
-        for temperature, hints in ((0.0, False), (0.0, True), (0.5, True)):
+        for temperature, hints in ((0.0, told_bn(english)), (0.0, False), (0.5, told_bn(english))):
             text = fill(english, ask(english, lang, temperature, hints), lang, table)
-            if not problem(english, text, lang) and not intruder(english, text):
+            if not problem(english, text, lang) and not intruder(english, text) and not lost_term(english, text):
                 return text
         return ''
 
