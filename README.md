@@ -77,7 +77,7 @@ medical reader. The lists they use can all be edited by hand:
 | `glossary.tsv` | Critical medical words with their accepted translations |
 | `words-ar.tsv`, `words-zh.tsv`, `words-hi-bn.tsv` | Words the models are told, and checked against |
 | `intruders-bn.tsv` | Diseases and body parts that may only be in a Bengali text when the English mentions them |
-| `terms-bn.tsv` | Bengali for the terms a description must keep, given to the model and then checked |
+| `terms-bn.tsv` | Bengali for the terms a description must keep, checked in every new one |
 | `repairs.tsv` | Wrong senses to replace, such as "vessel" as a ship |
 
 After a change, run `pack.py`. It also lists anything still missing.

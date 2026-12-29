@@ -7,7 +7,7 @@ The file split must match js/services/library.js. Prints what is still missing.
 import csv, json, os, re, sys
 from translate import LANGUAGES, WORDS_AR, load, missing, shorten, usable
 
-BEST = ('hand', 'anatomy', 'cause', 'short', 'retell')  # The rest in the order they ran.
+BEST = ('hand', 'anatomy', 'cause', 'indic', 'short')  # The rest in the order they ran.
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'data', 'i18n')
 DISEASE_FILES, SYMPTOM_FILES = 128, 16

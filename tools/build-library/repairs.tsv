@@ -418,3 +418,8 @@ bn	generalized		সাধারণ শরীরে	সারা শরীরে
 bn	gravidarum|choreic|chorea		হাঁপানি গতি	ঝাঁকুনির মতো নড়াচড়া
 bn	pregnancy	asthma	হাঁপানি গতি	ঝাঁকুনির মতো নড়াচড়া
 hi	leber\w*	liver|hepat\w*	यकृत|लिवर|लीवर|जिगर	लेबर
+bn	genu valg\w*		আসল ভালগাম|জেনুইন ভ্যালগাম	জেনু ভালগাম (হাঁটু ভেতরে বাঁকা)
+bn	intra(?:- and extra)?hepatic	pregnan\w*	অন্তঃসত্ত্বা	লিভারের ভেতরের
+bn	nasal bridge|depressed	depression|mood|sad\w*	বিষণ্ণ	বসা
+bn	orbit\w*		কক্ষপথের	অক্ষিকোটরের
+bn	orbit\w*		কক্ষপথ	অক্ষিকোটর
