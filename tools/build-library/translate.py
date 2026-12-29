@@ -77,6 +77,9 @@ words = lambda text: [w for w in re.split(r'[\s\-/,()،.–;:]+', text) if w and
 SIGNS = {'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'epsilon', 'κ': 'kappa', 'μ': 'micro', 'µ': 'micro', 'æ': 'ae', '≥': 'at least ',
          '≤': 'at most ', '~': 'about ', '‘': "'", '’': "'", '\ufffd': '', '#': '', '_': ' '}
 
+SHOUTED = set('BRAIN NERVE HEART LIVER STEM LARGE CORD BLOOD CELLS COMA SKULL PAIN FEVER COLON EDEMA CELL LEFT SMALL BONE BILE VEIN RIGHT TRACT VEINS RATE TYPE ULCER SPACE DUCT RENAL DUCTS WALL LYMPH '
+              'NODES FLUID HUMAN TUMOR VALVE DEATH NODE STATE SINUS CILIA WORMS ACUTE SHORT CHILD HAND TICS ADULT RENIN AGING DISC NODAL GLAND ACID LUNG HEAT LOSS BASAL RAYS HEEL FOOT AORTA VIRUS MOTOR ORAL ORBIT NASAL UPPER'.split())
+
 
 def tidy(text):
     """The English as the models like it: only signs they can write, and no MeSH-style CAPITAL WORDS."""
@@ -84,7 +87,7 @@ def tidy(text):
     text = re.sub('|'.join(SIGNS), lambda m: SIGNS[m[0]], text)
     text = re.sub(r'([ACGT]) ?> ?([ACGT])\b', r'\1 to \2', text)
     text = re.sub(r'> ?=? ?(?=\d)', 'more than ', re.sub(r'< ?=? ?(?=\d)', 'less than ', text))
-    ordinary = lambda word: len(word) > 5 or any(pattern.fullmatch(word) for pattern, _ in GLOSSARY)
+    ordinary = lambda word: len(word) > 5 or word in SHOUTED or any(pattern.fullmatch(word) for pattern, _ in GLOSSARY)
     return re.sub(r'(?<!\()\b[A-Z]{4,}\b', lambda m: m[0].lower() if ordinary(m[0]) else m[0], text)
 
 
@@ -109,6 +112,7 @@ def repair(english, text, lang):
         text = re.sub(r'(?<=[\u4e00-\u9fff]) (?=[\u4e00-\u9fff])', '', text)
         text = re.sub('([腺宫肺肾脑鼻乳瘤肉膜胞栓牙全能并])\\1', DOUBLED, text)
     if lang == 'bn':
+        text = re.sub(r"(?<=[\u0980-\u09ff]) ?' ?স(?=\s)", "'স", text)  # "Parinaud's"
         text = text.replace('\u043e\u043b', 'ল')  # Two Cyrillic letters one model puts inside "poly".
         # "Harmful" is this model's word for both; the other word in the sentence tells which is meant.
         both, benign = re.search('benign', english, re.I) and re.search('malignan', english, re.I), re.search(composed('সৌম্য|বিনয়ী|সৌখিন'), text)
@@ -641,6 +645,9 @@ def intruder(english, text):
 def lost_term(english, text):
     """A term of the English that is not in the Bengali text, or None: "dwarfism" once became "gigantism"."""
     text = composed(text)
+    # "Due to aldolase A deficiency" once became "due to aldolase": each one has to be there.
+    if len(re.findall(r'deficien|deficit', english, re.I)) > len(re.findall(composed('ঘাটতি|অভাব|স্বল্প|অপর্যাপ্ত|অপ্রতুল|ডেফিসি|কমতি|হ্রাস|কম(?!ব)|হীন'), text)):
+        return 'deficiency'
     return next((m[0] for pattern, _, right in TERMS_BN if (m := pattern.search(english)) and not right.search(text)), None)
 
 
@@ -650,7 +657,7 @@ def unfit(english, text, lang):
 
 
 def indic(lang):
-    """IndicTrans2, one sentence at a time: the first of its five best answers that passes the checks, else the first."""
+    """IndicTrans2, one sentence at a time: the best answer that passes the checks, else the best."""
     import ctranslate2, sentencepiece
     folder, tags = 'dl/it2', {'bn': ('ben_Beng', 0x80)}[lang]
     source = sentencepiece.SentencePieceProcessor(model_file=f'{folder}/model.SRC')
@@ -673,10 +680,18 @@ def indic(lang):
             text = re.sub(r'ঃ(?=\s|$)', ':', text)
         return repair(english, re.sub(r'\s+', ' ', text).strip(), lang)
 
-    def translate(batch):
-        out = model.translate_batch([split(x) for x in batch], beam_size=5, num_hypotheses=5, max_batch_size=1024, batch_type='tokens', max_decoding_length=256)
+    def attempt(batch, beams):
+        out = model.translate_batch([split(x) for x in batch], beam_size=beams, num_hypotheses=beams, max_batch_size=5120 // beams, batch_type='tokens', max_decoding_length=256)
         answers = [[join(x, h) for h in o.hypotheses] for x, o in zip(batch, out)]
-        return [next((text for text in own if not unfit(x, text, lang)), own[0]) for x, own in zip(batch, answers)]
+        return [(next((text for text in own if not unfit(x, text, lang)), None), own[0]) for x, own in zip(batch, answers)]
+
+    def translate(batch):
+        """Where no answer passes, more answers to a plainer sentence: words joined by a slash are often left in English."""
+        first = attempt(batch, 5)
+        failed = [i for i, (good, _) in enumerate(first) if not good]
+        plainer = [re.sub(r'(?<=[a-z]{3})/(?=[a-z]{3})', ' or ', batch[i]) for i in failed]
+        again = dict(zip(failed, attempt(plainer, 12) if failed else []))
+        return [good or (again[i][0] and not unfit(batch[i], again[i][0], lang) and again[i][0]) or best for i, (good, best) in enumerate(first)]
     return by_sentence(translate)
 
 

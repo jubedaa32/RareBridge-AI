@@ -423,3 +423,157 @@ bn	intra(?:- and extra)?hepatic	pregnan\w*	অন্তঃসত্ত্বা	
 bn	nasal bridge|depressed	depression|mood|sad\w*	বিষণ্ণ	বসা
 bn	orbit\w*		কক্ষপথের	অক্ষিকোটরের
 bn	orbit\w*		কক্ষপথ	অক্ষিকোটর
+bn	mutations?	transform	রূপান্তর	মিউটেশন
+bn	mutations?	transform	রূপান্তরের	মিউটেশনের
+bn	mutations?	transform	রূপান্তরগুলি	মিউটেশনগুলি
+bn	recessive		অপ্রতিরোধ্য	প্রচ্ছন্ন
+bn	recessive		অপ্রতিরোধ্যভাবে	প্রচ্ছন্নভাবে
+bn	metasta\w+	transform	রূপান্তরিত হয় না	ছড়িয়ে পড়ে না
+bn	metasta\w+	transform	রূপান্তরিত হয়	ছড়িয়ে পড়ে
+bn	metasta\w+	transform	রূপান্তরিত হতে	ছড়িয়ে পড়তে
+bn	metasta\w+	transform	রূপান্তরিত হওয়ার	ছড়িয়ে পড়ার
+bn	pupils?		চোখের পুতুল	চোখের মণি
+bn	pupils?		চোখের পুতুলকে	চোখের মণিকে
+bn	pupils?		(?:চোখের )?পুতুলের	চোখের মণির
+bn	bruising	wound	সহজে? ক্ষত	সহজে কালশিটে পড়া
+bn	limb-girdle		অঙ্গ-গর্ডল	লিম্ব-গার্ডল
+bn	short[- ]stature		স্বল্প[- ]অবস্থা|স্বল্প মর্যাদা|ছোট মর্যাদা	খর্বকায়তা
+bn	short[- ]stature		স্বল্প মর্যাদার	খর্বকায়তার
+bn	short[- ]stature		শর্ট স্টিচ	খর্বকায়তা
+bn	brain ?stem		মস্তিষ্কের স্টেম	মস্তিষ্ককাণ্ড
+bn	syndromes?	symptom|sign|manifest|complain|feature	উপসর্গ	সিন্ড্রোম
+bn	syndromes?	symptom|sign|manifest|complain|feature	উপসর্গের	সিন্ড্রোমের
+bn	syndromes?	symptom|sign|manifest|complain|feature	উপসর্গটি	সিন্ড্রোমটি
+bn	hereditary syndrome|inherited syndrome		উত্তরাধিকারসূত্রে প্রাপ্ত (?:লক্ষণ|উপসর্গ)	বংশগত সিন্ড্রোম
+bn	cleft lip		ভাঙা ঠোঁট	কাটা ঠোঁট
+bn	cleft palate		ভাঙা তালু	কাটা তালু
+bn	cleft palate		ফাটল তালু	কাটা তালু
+bn	cleft lip		ফাটল ঠোঁট	কাটা ঠোঁট
+bn	germ[- ]cells?	bacter|infect|microb	জীবাণু	জনন
+bn	digits?	numb|digit span|count	সংখ্যা	আঙুল
+bn	digits?	numb|digit span|count	সংখ্যার	আঙুলের
+bn	digits?	numb|digit span|count	সংখ্যাটি	আঙুলটি
+bn	digits?	numb|digit span|count	সংখ্যাগুলি	আঙুলগুলি
+bn	digits?	numb|digit span|count	সংখ্যাগুলির	আঙুলগুলির
+bn	digits?	numb|digit span|count	সংখ্যাকে	আঙুলকে
+bn	voluntary	volunteer	স্বেচ্ছাসেবী	ঐচ্ছিক
+bn	sympathetic		সহানুভূতিশীল	সিমপ্যাথেটিক
+bn	sheaths?		ম্যান	আবরণ
+bn	sheaths?		ম্যানের	আবরণের
+bn	sheaths?		ম্যানটি	আবরণটি
+bn	sheaths?		ম্যানগুলি	আবরণগুলি
+bn	sheaths?		ম্যানগুলির	আবরণগুলির
+bn	sheaths?		ম্যানকে	আবরণকে
+bn	deposit\w*		আমানত	জমা পদার্থ
+bn	deposit\w*		আমানতের	জমা পদার্থের
+bn	deposit\w*		আমানতটি	জমা পদার্থটি
+bn	deposit\w*		আমানতগুলি	জমা পদার্থগুলি
+bn	deposit\w*		আমানতগুলির	জমা পদার্থগুলির
+bn	deposit\w*		আমানতকে	জমা পদার্থকে
+bn	intractable		অপ্রয়োজনীয়|অপ্রতিরোধ্য	নিয়ন্ত্রণ করা কঠিন এমন
+bn	refractory		অবাধ্য	প্রতিরোধী
+bn	penetrance	infiltrat|inva[ds]	অনুপ্রবেশ	পেনিট্রেন্স
+bn	penetrance	infiltrat|inva[ds]	অনুপ্রবেশের	পেনিট্রেন্সের
+bn	penetrance	infiltrat|inva[ds]	অনুপ্রবেশটি	পেনিট্রেন্সটি
+bn	penetrance	infiltrat|inva[ds]	অনুপ্রবেশগুলি	পেনিট্রেন্সগুলি
+bn	penetrance	infiltrat|inva[ds]	অনুপ্রবেশগুলির	পেনিট্রেন্সগুলির
+bn	penetrance	infiltrat|inva[ds]	অনুপ্রবেশকে	পেনিট্রেন্সকে
+bn	flexion	flexib	নমনীয়তা	ভাঁজ
+bn	flexion	flexib	নমনীয়তার	ভাঁজের
+bn	flexion	flexib	নমনীয়তাটি	ভাঁজটি
+bn	flexion	flexib	নমনীয়তাগুলি	ভাঁজগুলি
+bn	flexion	flexib	নমনীয়তাগুলির	ভাঁজগুলির
+bn	flexion	flexib	নমনীয়তাকে	ভাঁজকে
+bn	nares		নাড়	নাসারন্ধ্র
+bn	anteverted	previous|prior	পূর্ববর্তী	সামনের দিকে বাঁকানো
+bn	anterior	previous|prior|former|preced|anteverted	পূর্ববর্তী	সামনের
+bn	consanguineous	blood|bleed|anemi|non-?consang	রক্তবাহী|রক্তাক্ত|রক্তহীন	রক্তসম্পর্কীয়
+bn	nuclear		পারমাণবিক	নিউক্লিয়ার
+bn	wasting		অপচয়	ক্ষয়
+bn	wasting		অপচয়ের	ক্ষয়ের
+bn	wasting		অপচয়টি	ক্ষয়টি
+bn	wasting		অপচয়গুলি	ক্ষয়গুলি
+bn	wasting		অপচয়গুলির	ক্ষয়গুলির
+bn	wasting		অপচয়কে	ক্ষয়কে
+bn	dysfunction\w*	unemploy	কর্মহীনতা	অকার্যকারিতা
+bn	dysfunction\w*	unemploy	কর্মহীনতার	অকার্যকারিতার
+bn	dysfunction\w*	unemploy	কর্মহীনতাটি	অকার্যকারিতাটি
+bn	dysfunction\w*	unemploy	কর্মহীনতাগুলি	অকার্যকারিতাগুলি
+bn	dysfunction\w*	unemploy	কর্মহীনতাগুলির	অকার্যকারিতাগুলির
+bn	dysfunction\w*	unemploy	কর্মহীনতাকে	অকার্যকারিতাকে
+bn	movements?		আন্দোলন	নড়াচড়া
+bn	movements?		আন্দোলনের	নড়াচড়ার
+bn	movements?		আন্দোলনটি	নড়াচড়াটি
+bn	movements?		আন্দোলনগুলি	নড়াচড়াগুলি
+bn	movements?		আন্দোলনগুলির	নড়াচড়াগুলির
+bn	movements?		আন্দোলনকে	নড়াচড়াকে
+bn	mass|masses	(?:body|muscle|bone|birth|lean|fat) mass|weight|mass of	ভর	পিণ্ড
+bn	mass|masses	(?:body|muscle|bone|birth|lean|fat) mass|weight|mass of	ভরের	পিণ্ডের
+bn	mass|masses	(?:body|muscle|bone|birth|lean|fat) mass|weight|mass of	ভরটি	পিণ্ডটি
+bn	mass|masses	(?:body|muscle|bone|birth|lean|fat) mass|weight|mass of	ভরগুলি	পিণ্ডগুলি
+bn	mass|masses	(?:body|muscle|bone|birth|lean|fat) mass|weight|mass of	ভরগুলির	পিণ্ডগুলির
+bn	mass|masses	(?:body|muscle|bone|birth|lean|fat) mass|weight|mass of	ভরকে	পিণ্ডকে
+bn	obstructive	prevent|inhibit	প্রতিরোধক	বাধাজনিত
+bn	transmi\w+(?=.{0,90}(?:autosom|x-linked|recessive|dominant|inherit|trait))|(?:autosom|x-linked|recessive|dominant|inherit|trait)\w*.{0,90}transmi\w+	infect|virus|viral|bacter|parasit|mosquit|tick|sexual	সংক্রমণ	উত্তরাধিকার
+bn	transmi\w+(?=.{0,90}(?:autosom|x-linked|recessive|dominant|inherit|trait))|(?:autosom|x-linked|recessive|dominant|inherit|trait)\w*.{0,90}transmi\w+	infect|virus|viral|bacter|parasit|mosquit|tick|sexual	সংক্রমণের	উত্তরাধিকারের
+bn	transmi\w+(?=.{0,90}(?:autosom|x-linked|recessive|dominant|inherit|trait))|(?:autosom|x-linked|recessive|dominant|inherit|trait)\w*.{0,90}transmi\w+	infect|virus|viral|bacter|parasit|mosquit|tick|sexual	সংক্রমণটি	উত্তরাধিকারটি
+bn	transmi\w+(?=.{0,90}(?:autosom|x-linked|recessive|dominant|inherit|trait))|(?:autosom|x-linked|recessive|dominant|inherit|trait)\w*.{0,90}transmi\w+	infect|virus|viral|bacter|parasit|mosquit|tick|sexual	সংক্রমণগুলি	উত্তরাধিকারগুলি
+bn	transmi\w+(?=.{0,90}(?:autosom|x-linked|recessive|dominant|inherit|trait))|(?:autosom|x-linked|recessive|dominant|inherit|trait)\w*.{0,90}transmi\w+	infect|virus|viral|bacter|parasit|mosquit|tick|sexual	সংক্রমণগুলির	উত্তরাধিকারগুলির
+bn	transmi\w+(?=.{0,90}(?:autosom|x-linked|recessive|dominant|inherit|trait))|(?:autosom|x-linked|recessive|dominant|inherit|trait)\w*.{0,90}transmi\w+	infect|virus|viral|bacter|parasit|mosquit|tick|sexual	সংক্রমণকে	উত্তরাধিকারকে
+bn	transmi\w+(?=.{0,90}(?:autosom|x-linked|recessive|dominant|inherit|trait))|(?:autosom|x-linked|recessive|dominant|inherit|trait)\w*.{0,90}transmi\w+	infect|virus|viral|bacter|parasit|mosquit|tick|sexual	সংক্রামিত	সঞ্চারিত
+bn	global(?:ly)?	world	বিশ্বব্যাপী|বৈশ্বিক	সার্বিক
+bn	developmental		উন্নয়নমূলক	বিকাশগত
+bn	(?:cranial|sagittal|coronal|metopic|lambdoid|skull)\b.*\bsutures?|sutures?\b.*\b(?:cranial|sagittal|coronal|metopic|lambdoid|skull)	surg	সেলাই	খুলির জোড়া
+bn	(?:cranial|sagittal|coronal|metopic|lambdoid|skull)\b.*\bsutures?|sutures?\b.*\b(?:cranial|sagittal|coronal|metopic|lambdoid|skull)	surg	সেলাইয়ের	খুলির জোড়ার
+bn	(?:cranial|sagittal|coronal|metopic|lambdoid|skull)\b.*\bsutures?|sutures?\b.*\b(?:cranial|sagittal|coronal|metopic|lambdoid|skull)	surg	সেলাইগুলির	খুলির জোড়াগুলির
+bn	indolent		অলস	ধীরগতির
+bn	homozyg\w+	homogen|similar	সমজাতীয়	হোমোজাইগাস
+bn	homozyg\w+	homogen|similar	সমজাতীয়তার	হোমোজাইগোসিটির
+bn	homozyg\w+	homogen|similar	সমজাতীয়তা	হোমোজাইগোসিটি
+bn	trunk	brain ?stem|nerve trunk|arter	(?:শুঁড়|কাণ্ড)	ধড়
+bn	trunk	brain ?stem|nerve trunk|arter	(?:শুঁড়|কাণ্ড)ের	ধড়ের
+bn	trunk	brain ?stem|nerve trunk|arter	(?:শুঁড়|কাণ্ড)টি	ধড়টি
+bn	trunk	brain ?stem|nerve trunk|arter	(?:শুঁড়|কাণ্ড)গুলি	ধড়গুলি
+bn	trunk	brain ?stem|nerve trunk|arter	(?:শুঁড়|কাণ্ড)গুলির	ধড়গুলির
+bn	trunk	brain ?stem|nerve trunk|arter	(?:শুঁড়|কাণ্ড)কে	ধড়কে
+bn	trunk	brain ?stem|nerve trunk|arter	(?:শুঁড়|কাণ্ড)ে	ধড়ে
+bn	calf|calves	cattle|bovine	গুলের	পায়ের গুলির
+bn	hydatidiform moles?		তিল	মোল
+bn	hydatidiform moles?		তিলের	মোলের
+bn	hydatidiform moles?		তিলটি	মোলটি
+bn	hydatidiform moles?		তিলগুলি	মোলগুলি
+bn	hydatidiform moles?		তিলগুলির	মোলগুলির
+bn	hydatidiform moles?		তিলকে	মোলকে
+bn	horns?		শিং	হর্ন
+bn	horns?		শিংয়ের	হর্নের
+bn	tone		পেশীর? স্বর	পেশীর টান
+bn	tone		পেশীর? স্বরের	পেশীর টানের
+bn	tone	voice|vocal|speech|sound	স্বর	টান
+bn	tone	voice|vocal|speech|sound	স্বরের	টানের
+bn	islets?		দ্বীপপুঞ্জ	আইলেট
+bn	islets?		দ্বীপপুঞ্জের	আইলেটের
+bn	islets?		দ্বীপপুঞ্জটি	আইলেটটি
+bn	islets?		দ্বীপপুঞ্জগুলি	আইলেটগুলি
+bn	islets?		দ্বীপপুঞ্জগুলির	আইলেটগুলির
+bn	islets?		দ্বীপপুঞ্জকে	আইলেটকে
+bn	startle		চমকপ্রদ	চমকে ওঠার
+bn	beaked		ঠোঁটযুক্ত|বেকড	পাখির ঠোঁটের মতো
+bn	widow'?s peak		বিধবার শিখর	কপালের মাঝে নেমে আসা চুলের রেখা
+bn	vermilion		সিন্দুরের|সিঁদুরের	ঠোঁটের লাল অংশের
+bn	fusion|fused	combin|mix	সংমিশ্রণ	একীভবন
+bn	fusion|fused	combin|mix	সংমিশ্রণের	একীভবনের
+bn	fusion|fused	combin|mix	সংমিশ্রণটি	একীভবনটি
+bn	fusion|fused	combin|mix	সংমিশ্রণগুলি	একীভবনগুলি
+bn	fusion|fused	combin|mix	সংমিশ্রণগুলির	একীভবনগুলির
+bn	fusion|fused	combin|mix	সংমিশ্রণকে	একীভবনকে
+bn	prominent		বিশিষ্ট	স্পষ্ট
+bn	speech	lecture	বক্তৃতা বিলম্ব	কথা বলায় বিলম্ব
+bn	speech	lecture	বক্তৃতার বিলম্ব	কথা বলায় বিলম্ব
+bn	speech	lecture	বক্তৃতা	কথা বলা
+bn	speech	lecture	বক্তৃতার	কথা বলার
+bn	speech	lecture	বক্তৃতাকে	কথা বলাকে
+bn	speech	lecture	বক্তৃতায়	কথা বলায়
+bn	secondary	school	মাধ্যমিক	গৌণ
+bn	advanced	improv|develop|high|elevat|raised	উন্নত	অগ্রসর
+bn	failure to thrive		উন্নতি করতে ব্যর্থতা	ঠিকমতো বেড়ে না ওঠা
+bn	failure to thrive		উন্নতি করতে ব্যর্থতার	ঠিকমতো বেড়ে না ওঠার
