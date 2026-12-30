@@ -14,6 +14,7 @@ cause     The same, in place of another engine's try at it
 anatomy   Hindi and Bengali descriptions that only join a kind (kinds.tsv) to a body part (parts.tsv)
 short     Hindi and Bengali descriptions of up to 100 characters again by Hy
 rescue    shorter, with hy's translations
+indic     Bengali descriptions by IndicTrans2 (MIT, the ctranslate2 copy in dl/it2), also checked with intruders-bn.tsv and terms-bn.tsv
 shorter Descriptions without the sentences that fail, for what is left at the end
 hy      tencent/Hy-MT3-1.8B-GGUF (Apache-2.0) on a llama.cpp server: Chinese, and a second try
         at whatever the others got wrong, this time with the glossary in the request
@@ -76,6 +77,9 @@ words = lambda text: [w for w in re.split(r'[\s\-/,()،.–;:]+', text) if w and
 SIGNS = {'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'epsilon', 'κ': 'kappa', 'μ': 'micro', 'µ': 'micro', 'æ': 'ae', '≥': 'at least ',
          '≤': 'at most ', '~': 'about ', '‘': "'", '’': "'", '\ufffd': '', '#': '', '_': ' '}
 
+SHOUTED = set('BRAIN NERVE HEART LIVER STEM LARGE CORD BLOOD CELLS COMA SKULL PAIN FEVER COLON EDEMA CELL LEFT SMALL BONE BILE VEIN RIGHT TRACT VEINS RATE TYPE ULCER SPACE DUCT RENAL DUCTS WALL LYMPH '
+              'NODES FLUID HUMAN TUMOR VALVE DEATH NODE STATE SINUS CILIA WORMS ACUTE SHORT CHILD HAND TICS ADULT RENIN AGING DISC NODAL GLAND ACID LUNG HEAT LOSS BASAL RAYS HEEL FOOT AORTA VIRUS MOTOR ORAL ORBIT NASAL UPPER'.split())
+
 
 def tidy(text):
     """The English as the models like it: only signs they can write, and no MeSH-style CAPITAL WORDS."""
@@ -83,7 +87,7 @@ def tidy(text):
     text = re.sub('|'.join(SIGNS), lambda m: SIGNS[m[0]], text)
     text = re.sub(r'([ACGT]) ?> ?([ACGT])\b', r'\1 to \2', text)
     text = re.sub(r'> ?=? ?(?=\d)', 'more than ', re.sub(r'< ?=? ?(?=\d)', 'less than ', text))
-    ordinary = lambda word: len(word) > 5 or any(pattern.fullmatch(word) for pattern, _ in GLOSSARY)
+    ordinary = lambda word: len(word) > 5 or word in SHOUTED or any(pattern.fullmatch(word) for pattern, _ in GLOSSARY)
     return re.sub(r'(?<!\()\b[A-Z]{4,}\b', lambda m: m[0].lower() if ordinary(m[0]) else m[0], text)
 
 
@@ -108,6 +112,7 @@ def repair(english, text, lang):
         text = re.sub(r'(?<=[\u4e00-\u9fff]) (?=[\u4e00-\u9fff])', '', text)
         text = re.sub('([腺宫肺肾脑鼻乳瘤肉膜胞栓牙全能并])\\1', DOUBLED, text)
     if lang == 'bn':
+        text = re.sub(r"(?<=[\u0980-\u09ff]) ?' ?স(?=\s)", "'স", text)  # "Parinaud's"
         text = text.replace('\u043e\u043b', 'ল')  # Two Cyrillic letters one model puts inside "poly".
         # "Harmful" is this model's word for both; the other word in the sentence tells which is meant.
         both, benign = re.search('benign', english, re.I) and re.search('malignan', english, re.I), re.search(composed('সৌম্য|বিনয়ী|সৌখিন'), text)
@@ -319,7 +324,7 @@ def fill(english, text, lang, table):
 
 def usable(row, lang):
     """Whether a translation may be published. A shorter one was checked sentence by sentence."""
-    return bool(row['t']) if row['by'] in ('hand', 'shorter', 'rescue', 'template', 'cause', 'anatomy') else not problem(row['e'], row['t'], lang)
+    return bool(row['t']) if row['by'] in ('hand', 'shorter', 'rescue', 'template', 'cause', 'anatomy') else not (unfit if row['by'] == 'indic' else problem)(row['e'], row['t'], lang)
 
 
 def load(folder, lang):
@@ -333,6 +338,14 @@ def load(folder, lang):
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texts.tsv'), encoding='utf8') as file:
         by_hand = [row for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE) if row['lang'] == lang]
     return [{'e': row['en'], 't': row['text'], 'by': 'hand', 'bad': None} for row in by_hand] + rows
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'intruders-bn.tsv'), encoding='utf8') as file:
+    INTRUDERS_BN = [(re.compile(rf"(?<![\u0980-\u09ff])({composed(row['bn'])})"), row) for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE)]
+
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'terms-bn.tsv'), encoding='utf8') as file:
+    TERMS_BN = [(re.compile(rf"(?<![\w-])(?:{row['en']})(?![\w-])", re.I), row['tell'], re.compile(composed(row['bn']))) for row in csv.DictReader(file, delimiter='\t', quoting=csv.QUOTE_NONE)]
 
 
 SENTENCE = re.compile(r'.+?(?:[.!?](?=\s+[A-Z]|$)|$)')
@@ -624,11 +637,69 @@ def rescue(folder, lang):
     return shorter(folder, lang, hy(lang))
 
 
+def intruder(english, text):
+    """A disease or part of the body in a Bengali text that the English does not mention, or None."""
+    return next((row['bn'].split('|')[0] for own, row in INTRUDERS_BN if own.search(composed(text)) and not re.search(row['en'], english, re.I)), None)
+
+
+def lost_term(english, text):
+    """A term of the English that is not in the Bengali text, or None: "dwarfism" once became "gigantism"."""
+    text = composed(text)
+    # "Due to aldolase A deficiency" once became "due to aldolase": each one has to be there.
+    if len(re.findall(r'deficien|deficit', english, re.I)) > len(re.findall(composed('ঘাটতি|অভাব|স্বল্প|অপর্যাপ্ত|অপ্রতুল|ডেফিসি|কমতি|হ্রাস|কম(?!ব)|হীন'), text)):
+        return 'deficiency'
+    return next((m[0] for pattern, _, right in TERMS_BN if (m := pattern.search(english)) and not right.search(text)), None)
+
+
+def unfit(english, text, lang):
+    """The checks, with the two that only Bengali has."""
+    return problem(english, text, lang) or (lang == 'bn' and ((x := intruder(english, text)) and f'added: {x}' or (x := lost_term(english, text)) and f'lost: {x}')) or None
+
+
+def indic(lang):
+    """IndicTrans2, one sentence at a time: the best answer that passes the checks, else the best."""
+    import ctranslate2, sentencepiece
+    folder, tags = 'dl/it2', {'bn': ('ben_Beng', 0x80)}[lang]
+    source = sentencepiece.SentencePieceProcessor(model_file=f'{folder}/model.SRC')
+    model = ctranslate2.Translator(folder, device='cpu', inter_threads=1, intra_threads=4, compute_type='int8')
+
+    def split(text):
+        text = re.sub('[’‘]', "'", re.sub('[“”]', '"', text)).replace('–', '-')
+        text = re.sub(r"(?<=\w)'(?=s\b)", " '", re.sub(r',(?!\d)', ' , ', re.sub(r"([^\w\s.',\-/])", r' \1 ', text)))
+        return ['eng_Latn', tags[0]] + source.encode(re.sub(r'\s+', ' ', re.sub(r'\.$', ' .', text.strip())).strip(), out_type=str)[:250]
+
+    def join(english, pieces):
+        """The model writes every language in Devanagari; the Indian scripts sit at the same places in Unicode."""
+        text = ''.join(chr(ord(c) + tags[1]) if '\u0900' <= c <= '\u097f' and c not in '।॥' else c for c in ''.join(pieces).replace('▁', ' ')).replace('\u09b5', 'ব')
+        text = re.sub(r'([(\[])\s+', r'\1', re.sub(r'\s+([,.;:!?।)\]%])', r'\1', text))
+        for mark in '-/':
+            if f' {mark} ' not in english:
+                text = re.sub(rf' ?{mark} ?', mark, text)
+        text = re.sub(r'(?:(?<!\S)|(?<=\())(?:[\u0980-\u09ff]{1,4}\. ?){2,}(?=[\u0980-\u09ff\d]{1,4}\b|\d|\))', lambda m: re.sub(r'\. ?', '', m[0]), text)  # Spelled out: "সি. ও. এল. 2".
+        if ':' in english:
+            text = re.sub(r'ঃ(?=\s|$)', ':', text)
+        return repair(english, re.sub(r'\s+', ' ', text).strip(), lang)
+
+    def attempt(batch, beams):
+        out = model.translate_batch([split(x) for x in batch], beam_size=beams, num_hypotheses=beams, max_batch_size=5120 // beams, batch_type='tokens', max_decoding_length=256)
+        answers = [[join(x, h) for h in o.hypotheses] for x, o in zip(batch, out)]
+        return [(next((text for text in own if not unfit(x, text, lang)), None), own[0]) for x, own in zip(batch, answers)]
+
+    def translate(batch):
+        """Where no answer passes, more answers to a plainer sentence: words joined by a slash are often left in English."""
+        first = attempt(batch, 5)
+        failed = [i for i, (good, _) in enumerate(first) if not good]
+        plainer = [re.sub(r'(?<=[a-z]{3})/(?=[a-z]{3})', ' or ', batch[i]) for i in failed]
+        again = dict(zip(failed, attempt(plainer, 12) if failed else []))
+        return [good or (again[i][0] and not unfit(batch[i], again[i][0], lang) and again[i][0]) or best for i, (good, best) in enumerate(first)]
+    return by_sentence(translate)
+
+
 def main(folder, lang, part, engine, seconds=6900):
     path, good, tried, rows = f'{folder}/{lang}.jsonl', set(), set(), load(folder, lang)
     for row in rows:
         tried.add((row['e'], row['by']))
-        if usable(row, lang) and (engine not in ('terms', 'order') or not missing(row, lang)) and engine not in ('again', 'short', 'cause', 'anatomy'):
+        if usable(row, lang) and (engine not in ('terms', 'order') or not missing(row, lang)) and engine not in ('again', 'short', 'cause', 'anatomy', 'indic'):
             good.add(row['e'])
     if part == 'words':
         wanted = [w.lower() for row in rows if row['e'] not in good for w in leftovers(row['t'], len(row['e']) >= 130)]
@@ -646,6 +717,10 @@ def main(folder, lang, part, engine, seconds=6900):
     if engine == 'short':
         good = {row['e'] for row in rows if row['by'] in ('anatomy', 'cause') and usable(row, lang)}
         wanted = sorted((text for text in wanted if len(text) <= 100 and 'in which the cause of the disease is' not in text), key=len)
+    if engine == 'indic':  # The most studied conditions first.
+        good = {row['e'] for row in rows if row['by'] in ('hand', 'anatomy', 'cause') and usable(row, lang)}
+        studied = {shorten(d['description']): d['associatedTargets']['count'] for d in json.load(open(f'{folder}/sources/conditions.json'))}
+        wanted = sorted(wanted, key=lambda text: -studied.get(text, 0))
     todo = [t for t in dict.fromkeys(wanted) if t not in good and (t, engine) not in tried]
     print(lang, part, engine, 'to do', len(todo), 'characters', sum(map(len, todo)), flush=True)
     if not todo:
@@ -656,7 +731,7 @@ def main(folder, lang, part, engine, seconds=6900):
         for i in range(0, len(todo), size):
             batch = todo[i:i + size]
             for english, text in zip(batch, run([tidy(t) for t in batch])):
-                why = ('empty' if not text else None) if engine in ('shorter', 'rescue', 'template', 'cause', 'anatomy') else problem(english, text, lang)
+                why = ('empty' if not text else None) if engine in ('shorter', 'rescue', 'template', 'cause', 'anatomy') else (unfit if engine == 'indic' else problem)(english, text, lang)
                 out.write(json.dumps({'e': english, 't': text, 'by': engine, 'bad': why}, ensure_ascii=False) + '\n')
                 bad += bool(why); chars += len(english)
             out.flush()

@@ -1,0 +1,55 @@
+bn	en
+যক্ষ্ম|যক্ষা	tubercul(?!i\b)|\bTB\b|mycobac|scrofula|lupus vulg|pott|phthisis
+রেবি[সজ]|জলাতঙ্ক	rabi|hydrophob
+গুটিবসন্ত|স্মলপক্স	smallpox|variola
+জলবসন্ত|চিকেনপক্স	varicel|chickenpox|zoster
+ম্যালেরিয়া	malari|plasmod|blackwater
+কুষ্ঠ|লেপ্রসি	lepr|hansen
+ক্যান্সার|ক্যানসার	cancer|carcin|malig|tumou?r|neoplas|sarcoma|oma\b|leuk|lymphom
+লিউকেমিয়া	leuk|AML|ALL\b|CLL|CML
+লিম্ফোমা	lymphom|hodgkin|mycosis|sezary|MALT
+মেলানোমা	melanom|FAMMM
+ডায়াবেটিস|বহুমূত্র	diabet|MODY|insulin
+স্ট্রোক	stroke|cerebrovasc|infarct|CADASIL|isch
+মৃগী	epilep|seizure|convuls|spasm|ictal|lennox|west synd|dravet
+হাঁপানি	asthma|wheez
+সিফিলিস	syphil|chancre|treponem|tabes|lues
+এইচআইভি|এইডস	HIV|AIDS|immunodef
+জন্ডিস	jaundice|icter|bilirub|cholesta
+বন্ধ্যা	infertil|steril|azoosp|sperm
+গর্ভপাত	abort|miscarr|pregnancy loss|terminat
+আত্মহত্যা	suicid
+ধর্ষণ	rape|sexual assault
+বাছুর	calf|calves|cattle|bovine
+জিনিয়াস|প্রতিভা	genius|talent
+কিডনি|বৃক্ক	kidney|renal|nephr|glomer|urem|pyel|urinary|dialys
+লিভার|যকৃ[তৎ]	liver|hepat|cirrho|bili|portal
+প্লীহা	spleen|splen
+ফুসফুস	lung|pulmon|pneum|bronch|alveol|respir|pleur|airway
+মস্তিষ্ক	brain|cereb|enceph|mening|cephal|cortic|cortex|neuro|crani|mental|leukodys|gli|cognit|lob|callos|intellect
+অগ্ন্যাশয়	pancrea|insulin|islet
+প্রোস্টেট	prostat
+ডিম্বাশয়	ovar|oophor|gonad|theca|granulosa
+জরায়ু	uter|womb|cervi|endomet|myomet|gestat|pregnan
+স্তন	breast|mamm|nipple|lactat|mastit|areol|suck|nurs
+অণ্ডকোষ|অন্ডকোষ|শুক্রাশয়	test[ie]|scrot|orchi|gonad|epididym|semin
+থাইরয়েড	thyr|goit|graves|hashim
+পাকস্থলী	stomach|gastr|peptic|pylor
+কোলন	colon|colorec|colit|bowel|polypos|intest
+মূত্রাশয়|মূত্রথলি	bladder|cyst|vesic|urin|urothel
+পিত্ত	bil[ei]|gall|chol|ampull
+রেটিনা	retin|macul|rod|cone|chorio|photorec|fund
+ত্বক|চর্ম	skin|derm|cutan|cutis|kerat|epiderm|ichth|erythem|rash|eczem|psori|lichen|pigment|sebac|wart|tag|sweat|xero|rubor|purp|nev|urtic|scar|bullo|pemph|melan|kera|follic|hidr|subcut|scalp|hairline
+কৃমি	worm|helminth|asca|nemat|filar|schisto|taenia|parasit|strongy|trich|cestod|trema|fluk|toxoc|hooky|echino|cystic|onch|loia|gnath|trichin|enterob
+কুকুর	dog|canine
+বিড়াল	cat\b|cats|feline
+ঘোড়া	horse|equin
+পাখি	bird|avian|poultry|psittac|chicken|fowl|beak
+মাছের	fish|ichth
+উদ্ভিদ|গাছপালা	plant|watercress|vegetation|soil|wood
+আগুন	fire|burn
+নেকড়ে	wolf
+মাকড়সা	spider|arach
+সংকট	crisis|crises|critical|distress
+পুরুষাঙ্গ|লিঙ্গ	penis|penile|male|sex|gender|phall|genital|glans|balan|prepu|erect|priap|hypospad|epispad
+যোনি	vagin|vulv|genital
